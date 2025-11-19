@@ -1,0 +1,967 @@
+{
+	"skills": [
+		{
+			"answers": [
+				{
+					"id": 1,
+					"type": "text",
+					"value": "dfdfgdfg"
+				},
+				{
+					"id": 2,
+					"type": "text",
+					"value": "dfgdfg"
+				}
+			],
+			"page": 1
+		},
+		{
+			"answers": [
+				{
+					"id": 0,
+					"type": "title",
+					"value": ""
+				},
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Kerään asiakaspalautetta ja tiedän, miksi asiakkaat arvostavat tuotettani tai palveluani."
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Ymmärrän tunteiden, järjen ja asiakkaan saaman hyödyn merkityksen myynnissä."
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "En tiedä, kuinka voisin olla aktiivisesti yhteydessä asiakkaisiini."
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Osaan seurata ja mitata markkinoinnin kohdentumista ja tiedän, kuinka paljon panostusta yksi myyntitapahtuma vaatii."
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Käytän ketterästi erityyppisiä markkinontikanavia erilaisten asiakkaitteni tavoittamiseen."
+					}
+				},
+				{
+					"id": 6,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "En tiedä, mitä hyötyjä ja haittoja sosiaalisen median käytöstä olisi yritykselleni."
+					}
+				},
+				{
+					"id": 7,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Tarvitsen parempaa tietoa siitä, miten tuotteeni tai palveluni eroaa kilpailijoista."
+					}
+				},
+				{
+					"id": 8,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Ymmärrän, minkälaista asiakaskokemusta asiakas arvostaa, kun asioi yritykseni kanssa. "
+					}
+				}
+			],
+			"page": 2
+		},
+		{
+			"answers": [
+				{
+					"id": 0,
+					"type": "title",
+					"value": ""
+				},
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Analysoin ja suunnittelen yritykseni toimintaa kirjanpidon, raportoinnin ja tilipäätöksen avulla."
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Talouden tunnusluvut ovat minulle vieraita."
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa budjetoinnista."
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Suunnittelen ja seuraan taloutta sähköisen taloushallinnnon järjestelmien ja tekoälyn avulla."
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Tarvitsen perustietoa yritysverotuksesta."
+					}
+				},
+				{
+					"id": 6,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Hallitsen yritysrahoituksen suunnitteluun ja hakemiseen liittyvät menettelyt."
+					}
+				},
+				{
+					"id": 7,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Osaan arvioida jonkin investoinnin kannattavuutta ja oikea-aikaisuutta yritykselleni."
+					}
+				}
+			],
+			"page": 3
+		},
+		{
+			"answers": [
+				{
+					"id": 0,
+					"type": "title",
+					"value": ""
+				},
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Päivitän säännöllisesti tietoturvaosaamistani ja osaan ehkäistä väärinkäyttöä tietoturvallisten toimintatapojen sekä tietoturvatyökalujen avulla."
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Tiedän asiakastietoon liittyvät keskeiset tietosuojaa koskevat lait ja ohjeet."
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Pystyn tarvittaessa toteuttamaan tietosuojarekisteriin rekisteröidyn henkilön oikeuksia."
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Osaan noudattaa keskeisiä tekijänoikeus- ja lisenssisääntöjä yrityksessäni."
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Käytössäni on valmissopimuspohjia, joita sovelletaan eri tarkoituksiin."
+					}
+				}
+			],
+			"page": 4
+		},
+		{
+			"answers": [
+				{
+					"id": 0,
+					"type": "title",
+					"value": ""
+				},
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa palvelujen tai tuotteiden kehittämisestä."
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Tarvittaessa osaan vaihtaa yritykseni toimintamallia tai -malleja."
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Olen suunnannäyttäjä alallani."
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Jatkuva strategiatyö auttaa yritystäni selkiyttämään ja viestimään, mitä yritykseni tekee."
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa riskien ennakoinnista."
+					}
+				},
+				{
+					"id": 6,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Tunnen erilaisia vaihtoehtoja yrityksestä luopumiseen."
+					}
+				},
+				{
+					"id": 7,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Minun pitäisi verkostoitua lisää."
+					}
+				},
+				{
+					"id": 8,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Pyrin jatkuvasti löytämään ympäristöystävällisempiä ja energiatehokkaampia ratkaisuja."
+					}
+				},
+				{
+					"id": 9,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin tietoa siitä, miten voisin yritystoiminnassani edistää taloudellista ja sosiaalista vastuullisuutta."
+					}
+				},
+				{
+					"id": 10,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Kehitän aktiivisesti yritystäni automatiikan, robotiikan ja/tai tekoälyn avulla."
+					}
+				}
+			],
+			"page": 5
+		},
+		{
+			"answers": [
+				{
+					"id": 0,
+					"type": "title",
+					"value": ""
+				},
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa siitä, miten voisin osallistaa ihmisiä yrityksen asioiden pohtimiseen."
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa henkilöstösuunnittelusta."
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa työhyvinvoinnin kehittämisestä."
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin tietoa työmme riskeistä, työturvallisuudesta ja työterveyshuollon toiminnasta."
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa kehityskeskusteluista tai muista sparraavista keskusteluista."
+					}
+				},
+				{
+					"id": 6,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Kaipaisin lisää tietoa tasa-arvosta ja yhdenvertaisuudesta."
+					}
+				},
+				{
+					"id": 7,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Tarvitsen tietoa työnantajan oikeuksista ja velvollisuuksista."
+					}
+				}
+			],
+			"page": 6
+		},
+		{
+			"answers": [
+				{
+					"id": 0,
+					"type": "title",
+					"value": ""
+				},
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Osaan rakentaa yritystoimintaani vahvuuksieni varaan."
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Osaan saavuttaa itselleni asettamani tavoitteet."
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Tarkastelen säännöllisesti omia tietojen ja taitojen päivitystarpeitani ja kehitän osaamistani monipuolisesti."
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "test"
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "test"
+					}
+				},
+				{
+					"id": 6,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "test"
+					}
+				},
+				{
+					"id": 7,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "test"
+					}
+				},
+				{
+					"id": 8,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "test"
+					}
+				}
+			],
+			"page": 7
+		}
+	],
+
+	"time": [
+		{
+			"answers": [
+				{
+					"id": 1,
+					"type": "pieslider",
+					"value": [
+						{
+							"id": 1,
+							"range": 1,
+							"text": "Työ"
+						},
+						{
+							"id": 2,
+							"range": 5,
+							"text": "Uni"
+						},
+						{
+							"id": 3,
+							"range": 18,
+							"text": "Muu aika [esim. Perhe, harrastukset, lepo, kotityöt]"
+						}
+					]
+				}
+			],
+			"page": 1
+		},
+		{
+			"answers": [
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Ei, kaikki on hyvin juuri nyt"
+					}
+				}
+			],
+			"page": 2
+		},
+		{
+			"answers": [
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Lähikuukausina tai aikaisemmin"
+					}
+				},
+				{
+					"id": 4,
+					"type": "date",
+					"value": "2022-03-25T12:54:00.323Z"
+				},
+				{
+					"id": 5,
+					"type": "pieslider",
+					"value": [
+						{
+							"id": 1,
+							"range": 4,
+							"text": "Työ"
+						},
+						{
+							"id": 2,
+							"range": 4,
+							"text": "Uni"
+						},
+						{
+							"id": 3,
+							"range": 4,
+							"text": "Muu aika [esim. Perhe, harrastukset, lepo, kotityöt]"
+						}
+					]
+				}
+			],
+			"page": 3
+		},
+		{
+			"answers": [
+				{
+					"id": 6,
+					"type": "tableradiobox",
+					"value": [
+						"{\"row\":\"Asiakastyöt *\",\"text\":\"alle 1 tunti\",\"id\":2}",
+						"{\"row\":\"Hallinnolliset työt *\",\"text\":\"5-6 tuntia\",\"id\":5}",
+						"{\"row\":\"Myynti ja markkinointi *\",\"text\":\"1-2 tuntia\",\"id\":3}",
+						"{\"row\":\"Osaamisen kehittäminen *\",\"text\":\"alle 1 tunti\",\"id\":2}",
+						"{\"row\":\"Oman työn suunnittelu *\",\"text\":\"5-6 tuntia\",\"id\":5}",
+						"{\"row\":\"Työtehtävien väliset siirtymät ja/tai keskeytykset*\",\"text\":\"yli 6 tuntia\",\"id\":6}",
+						"{\"row\":\"Tauot ja palautuminen  (esim. ruokatauko, kahvitauko, sometauko, jumppa) *\",\"text\":\"alle 1 tunti\",\"id\":2}",
+						"{\"row\":\"Muu toiminta\",\"text\":\"3-4 tuntia\",\"id\":4}"
+					]
+				},
+				{
+					"id": 7,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Ei, kaikki on hyvin juuri nyt"
+					}
+				}
+			],
+			"page": 4
+		},
+		{
+			"answers": [
+				{
+					"id": 8,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "Myöhemmin kuin viiden vuoden kuluttua"
+					}
+				},
+				{
+					"id": 9,
+					"type": "date",
+					"value": "2022-03-25T12:54:00.324Z"
+				}
+			],
+			"page": 5
+		},
+		{
+			"answers": [
+				{
+					"id": 10,
+					"type": "tableradiobox",
+					"value": [
+						"{\"row\":\"Asiakastyöt *\",\"text\":\"Ei kulu aikaa\",\"id\":1}",
+						"{\"row\":\"Hallinnolliset työt *\",\"text\":\"yli 6 tuntia\",\"id\":6}",
+						"{\"row\":\"Myynti ja markkinointi *\",\"text\":\"1-2 tuntia\",\"id\":3}",
+						"{\"row\":\"Osaamisen kehittäminen *\",\"text\":\"alle 1 tunti\",\"id\":2}",
+						"{\"row\":\"Oman työn suunnittelu *\",\"text\":\"5-6 tuntia\",\"id\":5}",
+						"{\"row\":\"Työtehtävien väliset siirtymät ja/tai keskeytykset*\",\"text\":\"yli 6 tuntia\",\"id\":6}",
+						"{\"row\":\"Tauot ja palautuminen  (esim. ruokatauko, kahvitauko, sometauko, jumppa) *\",\"text\":\"alle 1 tunti\",\"id\":2}",
+						"{\"row\":\"Muu toiminta\",\"text\":\"5-6 tuntia\",\"id\":5}"
+					]
+				},
+				{
+					"id": 11,
+					"type": "checkbox",
+					"value": [
+						{
+							"id": 1,
+							"isChecked": false,
+							"text": "Päivätasolla"
+						},
+						{
+							"id": 2,
+							"isChecked": false,
+							"text": "Viikkotasolla"
+						},
+						{
+							"id": 3,
+							"isChecked": true,
+							"text": "Kvartaalitasolla"
+						},
+						{
+							"id": 4,
+							"isChecked": false,
+							"text": "Vuositasolla"
+						},
+						{
+							"id": 5,
+							"isChecked": true,
+							"text": "Suunnittelen töitä fiiliksen mukaan"
+						},
+						{
+							"id": 6,
+							"isChecked": false,
+							"text": "En suunnittele. Teen työtehtäviä sitä mukaan, kun niitä ilmaantuu"
+						}
+					]
+				}
+			],
+			"page": 6
+		}
+	],
+
+	"health": [
+		{
+			"answers": [
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "2-3 kertaa viikossa"
+					}
+				},
+				{
+					"id": 2,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "61-90 min/vko"
+					}
+				},
+				{
+					"id": 3,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "0-30 min/vko"
+					}
+				},
+				{
+					"id": 4,
+					"type": "radio",
+					"value": {
+						"id": 5,
+						"text": "Joka päivä tai lähes joka päivä"
+					}
+				},
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 4,
+						"text": "4-5 kertaa viikossa"
+					}
+				}
+			],
+			"page": 1
+		},
+		{
+			"answers": [
+				{
+					"id": 6,
+					"type": "text",
+					"value": "earternmngmg"
+				},
+				{
+					"id": 7,
+					"type": "text",
+					"value": "fhfghwa"
+				},
+				{
+					"id": 8,
+					"type": "text",
+					"value": "utyij6sdfbcvbl"
+				},
+				{
+					"id": 9,
+					"type": "text",
+					"value": "k.-öl-hgui"
+				},
+				{
+					"id": 10,
+					"type": "text",
+					"value": "sds343a"
+				}
+			],
+			"page": 2
+		},
+		{
+			"answers": [
+				{
+					"id": 11,
+					"type": "checkbox",
+					"value": [
+						{
+							"id": 1,
+							"isChecked": false,
+							"text": "Lihaskunto ja liikkeenhallinta"
+						},
+						{
+							"id": 2,
+							"isChecked": false,
+							"text": "Rasittava liikkuminen"
+						},
+						{
+							"id": 3,
+							"isChecked": false,
+							"text": "Reipas liikkuminen"
+						},
+						{
+							"id": 4,
+							"isChecked": false,
+							"text": "Kevyt liikkuminen"
+						},
+						{
+							"id": 5,
+							"isChecked": false,
+							"text": "Tauot paikallaanoloon"
+						}
+					]
+				}
+			],
+			"page": 3
+		},
+		{
+			"answers": [
+				{
+					"id": 12,
+					"type": "radio",
+					"value": {
+						"id": 6,
+						"text": "7(+) krt/vko"
+					}
+				},
+				{
+					"id": 13,
+					"type": "text",
+					"value": ""
+				},
+				{
+					"id": 14,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "0-30 min/vko"
+					}
+				},
+				{
+					"id": 15,
+					"type": "text",
+					"value": ""
+				},
+				{
+					"id": 16,
+					"type": "radio",
+					"value": {
+						"id": 6,
+						"text": "150+ min/vko"
+					}
+				},
+				{
+					"id": 17,
+					"type": "text",
+					"value": ""
+				},
+				{
+					"id": 18,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Kerran viikossa"
+					}
+				},
+				{
+					"id": 19,
+					"type": "text",
+					"value": ""
+				},
+				{
+					"id": 20,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "1 krt/vko"
+					}
+				},
+				{
+					"id": 21,
+					"type": "text",
+					"value": ""
+				}
+			],
+			"page": 4
+		}
+	],
+
+	"develop": [
+		{
+			"answers": [
+				{
+					"id": 1,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Kyllä"
+					}
+				}
+			],
+			"page": 1
+		},
+		{
+			"answers": [
+				{
+					"id": 2,
+					"type": "date",
+					"value": "no"
+				},
+				{
+					"id": 3,
+					"type": "text",
+					"value": "dfgujuj"
+				},
+				{
+					"id": 4,
+					"type": "text",
+					"value": "ujujyu"
+				}
+			],
+			"page": 2
+		},
+		{
+			"answers": [
+				{
+					"id": 5,
+					"type": "radio",
+					"value": {
+						"id": 1,
+						"text": "Erinomaisella tasolla"
+					}
+				},
+				{
+					"id": 6,
+					"type": "radio",
+					"value": {
+						"id": 5,
+						"text": "Heikolla tasolla"
+					}
+				},
+				{
+					"id": 7,
+					"type": "range",
+					"value": 5
+				},
+				{
+					"id": 8,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Riittävällä tasolla"
+					}
+				},
+				{
+					"id": 9,
+					"type": "radio",
+					"value": {
+						"id": 2,
+						"text": "Teen yleensä töistäni aikataulun, jota pyrin noudattamaan."
+					}
+				},
+				{
+					"id": 10,
+					"type": "text",
+					"value": "yujy"
+				},
+				{
+					"id": 11,
+					"type": "radio",
+					"value": {
+						"id": 3,
+						"text": "Osaan käyttää useita digitaalisia työkaluja sekä hyödyntää niiden ominaisuuksia."
+					}
+				}
+			],
+			"page": 3
+		},
+		{
+			"answers": [
+				{
+					"id": 12,
+					"type": "multiple-text",
+					"value": [
+						{
+							"id": 0,
+							"innerFields": [
+								{
+									"id": 0,
+									"value": "44yrth"
+								},
+								{
+									"id": 1,
+									"value": "ghjghbvnd"
+								},
+								{
+									"id": 2,
+									"value": "edgy thy"
+								}
+							]
+						},
+						{
+							"id": 1,
+							"innerFields": [
+								{
+									"id": 0,
+									"value": "dry HGH"
+								},
+								{
+									"id": 1,
+									"value": "Erfurt'sad"
+								},
+								{
+									"id": 2,
+									"value": "gadfly"
+								}
+							]
+						},
+						{
+							"id": 2,
+							"innerFields": [
+								{
+									"id": 0,
+									"value": ""
+								},
+								{
+									"id": 1,
+									"value": ""
+								},
+								{
+									"id": 2,
+									"value": ""
+								}
+							]
+						}
+					]
+				}
+			],
+			"page": 4
+		},
+		{
+			"answers": [
+				{
+					"id": 18,
+					"type": "text",
+					"value": "assdg"
+				}
+			],
+			"page": 5
+		}
+	]
+}

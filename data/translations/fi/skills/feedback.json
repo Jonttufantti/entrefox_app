@@ -1,0 +1,88 @@
+{
+	"marketing": {
+		"id_1": "Onnittele itseäsi, myynti ja markkinointiosaamisesi on huipputasoa! Viime vuosina olemme nähneet, että maailma voi muuttua nopeastikin, joten myynnin ja markkinoinnin osaamista kannattaa päivittää jatkuvasti. Erityisesti sosiaalinen media on jatkuvassa muutoksessa, mutta nautit uuden oppimisesta, joten muutos on sinulle innostava haaste.",
+		"id_2": "Onnittele itseäsi, myynti ja markkinointiosaamisesi on hyvää tasoa! Viime vuosina olemme nähneet, että maailma voi muuttua nopeastikin, joten myynnin ja markkinoinnin osaamista kannattaa päivittääjatkuvasti. Erityisesti sosiaalinen media on jatkuvassa muutoksessa, ja osaamisen ylläpitäminen on tärkeää ennakoinnin kannalta.",
+		"id_3": "Vastaustesi perusteella tarvitset jonkin verran lisää tietoa ja osaamista myyntiin ja markkinointiin liittyen. Viime vuosina olemme nähneet, että maailma voi muuttua nopeastikin, joten myynnin ja markkinoinnin osaamista kannattaa päivittää jatkuvasti. Omat osaamistarpeet kannattaa suhteuttaa liiketoiminnan tavoitteisiin. Kannattaa miettiä, mitkä tiedot ja taidot ovat yrityksesi kannalta tärkeimpiä ja keskittyä niihin. Rakenna olemassa olevan osaamisen ympärille ja hyödynnä verkostoja, joissa olet jo mukana. Ehkä osaat paljon enemmän kuin miltä tuntuu? Kaikkea ei tarvitsekaan osata itse: myyntiin ja markkinointiin liittyvää osaamista voi myös ostaa tai ulkoistaa. Usein se kannattaa, jotta voi itse keskittyä yrityksen ydintoimintoihin.",
+		"id_4": "Vastaustesi perusteella tarvitset selvästi lisää tietoa ja osaamista myyntiin ja markkinointiin liittyen. Tämän asian tunnistaminen on jo ensimmäinen askel kohti osaamisen parantamista: ajattelethan asiaa itsemyötätuntoisesti. Omat osaamistarpeet kannattaa suhteuttaa liiketoiminnan tavoitteisiin. On hyvä miettiä, mitkä tiedot ja taidot ovat yrityksesi kannalta tärkeimpiä ja keskittyä niihin. Rakenna olemassa olevan osaamisen ympärille ja hyödynnä verkostoja, joissa olet jo mukana. Kysy rohkeasti neuvoa yrittäjäjärjestöstä ja oman kuntasi yritysneuvojilta. Kaikkea ei tarvitsekaan osata itse: myyntiin ja markkinointiin liittyvää osaamista voi myös ostaa tai ulkoistaa. Usein se kannattaa, jotta voi itse keskittyä yrityksen ydintoimintoihin."
+	},
+	"economic": {
+		"id_1": "Hienoa! Talousjohtamisesi on ammattimaista, pätevää ja rutinoitunutta. Se on yrityksesi kilpailuetu.",
+		"id_2": "Onnittelut! Yrityksesi taloudenpito on kunnossa. Sinulla on hyvä käsitys yrityksesi taloudellisesta tilanteesta. Talousjohtamisesi on ammattimaista.",
+		"id_3": [
+			"Hyvä! Yrityksesi taloudenpito on kunnossa. Sinulla on hyvät perustiedot yrityksesi taloudesta ja taloushallinnosta. Hanki auktorisoitu kirjanpitäjä, ellei yritykselläsi vielä ole. Lisätukea voit saada myös",
+			"<a href='https://www.yrityskummit.fi/fi/etusivu'>yrityskummilta.</a>",
+			"Jos unelmiesi toteuttaminen vaatii rahaa, voit olla yhteydessä esimerkiksi yrittäjäjärjestöön tai alueesi yritysneuvojaan."
+		],
+		"id_4": [
+			"Voit saada yrityksesi talousasioihin apua alueesi yritysneuvojalta. Lisätukea voit saada myös",
+			"<a href='https://www.yrityskummit.fi/fi/etusivu'>yrityskummilta.</a>",
+			"Hanki auktorisoitu kirjanpitäjä, ellei yritykselläsi vielä ole. Varmista ainakin, että huolehdit veroihin liittyvistä velvollisuuksistasi (",
+			"<a href='https://vero.fi/yritykset-ja-yhteisot/'>Yritykset ja yhteisöt - vero.fi</a>",
+			")."
+		]
+	},
+	"legal": {
+		"id_1": "Lakitietoutesi on huippuluokkaa! Tiedät perin pohjin sopimusasioiden ja tekijänoikeuksien lakikiemurat. Yritykselläsi on käytössä tarkkaan laadittuja sopimuksia eri tilanteisiin. Tunnet myös hyvin tietosuoja-asetuksen lainsäädännön ja rekisterinpitäjän velvollisuudet sekä oikeudet. Pidät huolen yrityksesi tietoturvasta, käytössäsi on päivitetyimmät tietoturvatyökalut ja toivottavasti myös otat säännöllisesti varmuuskopioita yritystoimintasi keskeisistä tiedoista. Erinomaista!",
+		"id_2": "Hienoa! Tunnet hyvin yrittäjän lainsäädännön ja pystyt soveltamaan osaamistasi yritystoimintaasi. Yritykselläsi on todennäköisesti käytössä tarkkaan laadittuja sopimuksia eri tilanteisiin ja olet aina varmistanut käyttämiesi materiaalien tekijänoikeudet. Olet tutustunut tarkkaan EU:n tietosuoja-asetukseen ja asiakastietorekisterisi on hyvin suojattu mahdollisilta tietoturvahyökkäyksiltä. Pidät muutenkin huolen yrityksesi tietoturvasta ja toivottavasti myös otat säännöllisesti varmuuskopioita yritystoimintasi keskeisistä tiedoista. Muista kuitenkin ylläpitää ja päivittää tietämystäsi!",
+		"id_3": [
+			"Sinulla on perustietoa yrittäjyyteen liittyvistä lakiasioista ja todennäköisesti olet jo soveltanut tietouttasi yrityksesi toiminnassa. Sopimusasiat ovat yritykselläsi toivottavasti perustasolla kunnossa ja yrityksesi sopimukset vähintään yleisten sopimusehtojen mukaiset, tarkista kuitenkin",
+			"<a href='https://www.yrittajat.fi/neuvontapalvelut/yrittajan-abc/yritystoiminnan-abc/sopimusten-tekeminen-316603'>Suomen Yrittäjien opas sopimusten tekemiseen.</a>",
+			"Mikäli tarvitset apua sopimusten laatimisessa, voit ottaa yhteyttä asianajotoimistoon. Kerätessäsi asiakastietoja varmista, että noudatat EU:n tietosuoja-asetusta ja olet tietoinen, mitä velvollisuuksia sinulle kuuluu rekisterinpitäjänä. Jos haluat enemmän tietoa tietosuoja-asetuksesta, tutustu",
+			"<a href='https://www.yrittajat.fi/opas/yrittajan-tietosuojaopas-611932'>Yrittäjien tietosuojaoppaaseen.</a>",
+			"Pidäthän huolta myös yrityksesi tietoturvasta, jotta olet varautunut mahdollisiin tietoturvahyökkäyksiin ja pystyt huolehtimaan sekä omasta että asiakkaidesi turvallisuudesta internetissä. Yrityksen tietoturvasta voit lukea lisää",
+			"<a href='https://kauppakamari.fi/wp-content/uploads/2020/06/tietoturvaopas-yrityksille.pdf'>Kauppakamarin Tietoturvaoppaasta yrityksille.</a>",
+			"Tutustu myös tekijänoikeuksien ja lisenssisääntöjen lainsäädäntöön",
+			"<a href='https://www.yrittajat.fi/opas/tekijanoikeuksien-abc-aloittavalle-yrittajalle-611971'>Yrittäjien tekijänoikeuksien ABC:ssä</a>",
+			"ja varmista, että sinun käyttämiesi materiaalien tekijänoikeudet ovat kunnossa."
+		],
+
+		"id_4": [
+			"Vastuullasi on varmistaa, että yritykselläsi on vähintään asiakkaisiisi ja yhteistyökumppaneihisi liittyvät sopimukset kunnossa ja tiedät, mitä velvollisuuksia sinulla on näiden sopimusten perusteella. Mikäli tarvitset apua sopimusten laatimisessa, voit ottaa yhteyttä asianajotoimistoon. Jos keräät asiakastietoja, muistathan, että sinun täytyy noudattaa EU:n tietosuoja-asetusta ja tarvittaessa ylläpitää tietosuojaselostetta. Jos haluat tietää lisää, mitä sinun kuuluu tehdä rekisterinpitäjänä, tutustu",
+			"<a href='https://www.yrittajat.fi/opas/yrittajan-tietosuojaopas-611932'>Yrittäjien tietosuojaoppaaseen.</a> ",
+			"Yrityksesi tietoturvasta kannattaa huolehtia ainakin perustasolla, mutta tarkempikin huolehtiminen tietoturvasta ei ole pahitteeksi, koska näin varmistat sekä omasi että asiakkaidesi turvallisuuden internetissä. Yrityksen tietoturvasta voit lukea lisää",
+			"<a href='https://kauppakamari.fi/wp-content/uploads/2020/06/tietoturvaopas-yrityksille.pdf'>Kauppakamarin Tietoturvaoppaasta yrityksille.</a>",
+			"Tutustu myös tekijänoikeuksien ja lisenssisääntöjen lainsäädäntöön",
+			"<a href='https://www.yrittajat.fi/opas/tekijanoikeuksien-abc-aloittavalle-yrittajalle-611971'>Yrittäjien tekijänoikeuksien ABC:ssä</a>",
+			"ja varmista, että sinun käyttämiesi materiaalien tekijänoikeudet ovat kunnossa."
+		]
+	},
+	"development": {
+		"id_1": "Olet yritysjohtajana edelläkävijä. Kehität liiketoimintaa vastuullisesti, uusinta teknologiaa ja verkostoja hyödyntäen. Näin monipuolisen intohimoinen innovaattori ja kehittäjä nauttii uusista haasteista, joita tämän tason ylläpitäminen tuottaa.",
+		"id_2": [
+			"Onnittelut! Yrityksesi strateginen johtaminen, vastuullisuus ja innovatiivisuus ovat sangen hyvällä tasolla. Sinulla on näkemys tulevaisuudesta ja seuraat, mitä maailmassa tapahtuu. Kehität yritystäsi kunnianhimoisesti ja tiedostavasti/valveutuneesti. Voit vielä tutustua tulevaisuuden megatrendeihin esimerkiksi",
+			"<a href='https://www.sitra.fi/aiheet/megatrendit/#megatrendit-2020'>Sitran megatrendit</a>"
+		],
+		"id_3": "Hyvä! Seuraat monipuolisesti toimintaympäristöäsi. Sinulla on tietoa ja suunnitelmia. Tartu toimeen ja uusiin ideoihin ja kehittämissuuntiin rohkeasti. Kokeile itsellesi uusia toimintatapoja, ensin pienesti. Jos uusi tyyli näyttää toimivalta, voit laajentaa.",
+		"id_4": [
+			"Hakeudu muiden yrittäjien seuraan saadaksesi uusia ideoita ja vertaistukea. Oletko harkinnut",
+			"<a href='https://www.yrityskummit.fi/fi/etusivu'>yrityskummia?</a>",
+			"Pohdi, mitkä ovat asiakkaan tarpeet ja toiveet nyt ja tulevaisuudessa. Miten päivität tietojasi? Asiakkaidesi vaatimukset ja odotukset voivat muuttua, vaikka itse haluaisit jatkaa samalla linjalla vuosikymmenestä toiseen. Kysy asiakkailta, mitä he toivoisivat."
+		]
+	},
+	"leadership": {
+		"id_1": "Erinomaista! Olet edistyksellinen yritysjohtaja. Osaaminen, hyvinvointi ja tasa-arvo ovat yrityksesi menestyksen ytimessä, mikä luo ylivertaista kilpailuetua. Tällä tasolla on haastavaa pysyä, joten jatkakaa laadukasta viestintää ja yhteistyötä.",
+		"id_2": "Erinomaista! Yrityksesi henkilöstöjohtaminen on hyvällä tasolla. Huolehdit kaikkien hyvinvoinnista ja työturvallisuudesta. Osaat myös yhdistää kaikkien ammattitaitoa ja yksilöllisiä mielenkiinnon kohteita yrityksesi ja työprosessien kehittämiseen. Yhteistä suunnittelua, keskustelua ja innostusta ei kuitenkaan ole koskaan liikaa. Jatkakaa hyvää viestintää ja yhteistyötä.",
+		"id_3": [
+			"Hienoa! Sinulla on jo paljon tietoa henkilöstöjohtamiseen liittyvistä asioista. Lakisääteiset työhyvinvointiin ja työturvallisuuteen liittyvät asiat ovat yrityksessäsi varmaan kunnossa - tämän voit tarkistaa",
+			"<a href='https://tyosuojelu.julkaisuverkossa.fi/opas_tyonantajuuteen/#/article/1/page/1'>Työsuojeluhallinnon oppaasta työnantajuuteen: Tervettä ja turvallista työtä.</a>",
+			"Ideoita siihen, miten saat ihmisiä aktiivisemmin mukaan työn suunnitteluun ja toiminnan kehittämiseen, löydät esim.",
+			"<a href='https://www.jamk.fi/globalassets/tutkimus-ja-kehitys--research-and-development/tki-projektien-lohkot-ja-tiedostot/osaava-pk/tyokirja-finale-_saavutettava-nettiin.pdf'> Onnistutaan yhdessä -työkirjasta</a>",
+			"tai",
+			"<a href='https://www.ttl.fi/johtotahti/'>Johtotähti -oppaasta.</a>"
+		],
+		"id_4": [
+			"Työnantajana olet vastuussa vähintään lakisääteisten velvoitteiden toteutumisesta: työsopimus, palkanmaksu, työajan suunnittelu ja seuranta, vuosilomat, työterveyshuolto, työturvallisuus. Näistä löytyy hyviä oppaita esim.",
+			"<a href='https://tyosuojelu.julkaisuverkossa.fi/opas_tyonantajuuteen/#/article/1/page/1'>Työsuojeluhallinnon opas työnantajuuteen: Tervettä ja turvallista työtä.</a>",
+			"Jos taas toivot ideoita siihen, miten saat ihmisiä aktiivisemmin mukaan työn suunnitteluun ja toiminnan kehittämiseen, voit tutustua esim.",
+			"<a href='https://www.jamk.fi/globalassets/tutkimus-ja-kehitys--research-and-development/tki-projektien-lohkot-ja-tiedostot/osaava-pk/tyokirja-finale-_saavutettava-nettiin.pdf'> Onnistutaan yhdessä -työkirjaan</a>",
+			"tai",
+			"<a href='https://www.ttl.fi/johtotahti/'>Johtotähti -oppaaseen.</a>"
+		]
+	},
+	"selfInspection": {
+		"id_1": "Nyt voit onnitella itseäsi. Sinulla on oman työn johtamiseen liittyvät taidot erinomaisesti hallussa. Osaat tietoisesti suunnata toimintaa tavoitteiden saavuttamiseksi, ottaa vastuuta itsestäsi ja omasta työstä. Osaat myös tunnistaa työhön vaikuttavia tunnetiloja ja ohjata tunteita paremman jäljen saavuttamiseksi. On kuitenkin hyvä muistaa, että itsensä johtamisen taidot vaativat jatkuvaa harjoitusta ja ylläpitoa. Toisinaan on hyvä harjoittaa niin vastuullisuutta mutta myös armollisuutta itseä kohtaan.",
+		"id_2": "Nyt voit onnitella itseäsi. Sinulla on oman työn johtamiseen liittyvät taidot hyvin hallussa. Osaat tietoisesti suunnata toimintaa tavoitteiden saavuttamiseksi, ottaa vastuuta itsestäsi ja omasta työstä. Osaat myös tunnistaa työhön vaikuttavia tunnetiloja ja ohjata tunteita paremman jäljen saavuttamiseksi. On kuitenkin hyvä muistaa, että itsensä johtamisen taidot vaativat jatkuvaa harjoitusta ja ylläpitoa. Toisinaan on hyvä harjoittaa niin vastuullisuutta mutta myös armollisuutta itseä kohtaan.",
+		"id_3": "Oman työn johtaminen on yksi yrittäjyyden keskeisistä, mutta myös haasteellisimmista taidoista. Kysymys on paitsi työssä suoriutumisesta myös itsensä tuntemisesta. Omia kehittämistarpeita ei tule pelästyä, sillä myös oman työn ja itsen johtamista voi harjoittaa. Oppimisen lähtökohta on, että pystyt tunnistamaan omia vahvuuksia ja samalla kehittämistarpeita. Olemassa olevan osaamisen ympärille on helppo rakentaa. Tärkeää on myös, että suhteutat oman työn johtamisen kehittämistarpeesi yrityksesi toimintaan. Minkä asian muuttaminen on silloin tärkeintä? Kaikkea ei tarvitse eikä voi osata, ja itseään voi myös oppia johtamaan monin eri tavoin – ja ennen kaikkea itselle sopivalla tavalla.",
+		"id_4": "Oman työn johtaminen on yksi yrittäjyyden keskeisistä, mutta myös haasteellisimmista taidoista. Kysymys on paitsi työssä suoriutumisesta myös itsensä tuntemisesta, jota ei toden totta opita koulunpenkillä. Älä siis pelästy jos oman työn johtamisen taidoissa on vielä kehitettävää. Itsetuntemusta ja oman työn johtamista voi harjoittaa ja nämä taidot myös karttuvat iän/yrittäjyyden myötä. Oppimisen lähtökohta on, että pystyt tunnistamaan omia vahvuuksia ja samalla kehittämistarpeita. Olemassa olevan osaamisen ympärille on helppo rakentaa. Tärkeää on myös, että osaamistarpeet tulevat suhteutetuiksi yrityksesi osaamistavoitteisiin. Kaikkea ei tarvitse eikä voi osata, ja itseään voi myös oppia johtamaan monin eri tavoin – ja ennen kaikkea itselle sopivalla tavalla."
+	}
+}

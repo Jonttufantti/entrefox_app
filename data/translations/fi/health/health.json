@@ -1,0 +1,439 @@
+{
+	"summary": [
+		{
+			"id": 1,
+			"title": "",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet arvioinut nykytilaasi liikkumisesta sekä tulevaisuuden suunnittelmiasi"
+						},
+						{
+							"id": 2,
+							"text": "Yhteenvedosta voit tarkastella liikkumisen nykytilaasi, UKK:n suosituksia sekä tulevaisuuden tavoitetilaasi. Lisäksi olemme koonneet vinkkejä ja linkkejä terveuskuntosi ylläpitämiseen"
+						},
+						{
+							"id": 3,
+							"text": "EntreFoxin terveyskunnon sivulle.",
+							"link": "https://entrefox.fi/terveyskunnon-nelj%C3%A4-ulottuvuutta/"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 2,
+			"title": "Lihaskunto ja liikkeenhallinta",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Lihaskuntoa ja liikkeenhallintaa olet kertonut harrastavasi",
+							"answer": [1, 1]
+						},
+						{
+							"id": 2,
+							"text": "UKK:n suositusten mukaan lihaskuntoa ja liikkeenhallintaa kannattaa tehdä 2 kertaa viikossa hyvän terveyskunnon ylläpitämiseksi."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "chart-bar",
+					"content": [
+						{ "id": 1, "answer": [1, 1] },
+						{
+							"id": 2,
+							"text": "2 kertaa viikossa"
+						}
+					]
+				},
+				{
+					"id": 3,
+					"type": "sticky-note",
+					"content": [
+						{
+							"id": 1,
+							"text": "Lihaskuntoa ja liikkeenhallintaa ylläpidät tällä hetkellä:",
+							"answer": [2, 6]
+						}
+					]
+				},
+				{
+					"id": 4,
+					"type": "health-paper",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua:",
+							"answer": [4, 12]
+						},
+						{
+							"id": 2,
+							"text": "ja tavoitteen saavutat:",
+							"answer": [4, 13]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 3,
+			"title": "Rasittava liikkuminen",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Rasittavaa liikkumista kerroit harrastavasi",
+							"answer": [1, 2]
+						},
+						{
+							"id": 2,
+							"text": "UKK:n suositusten mukaan rasittavaa liikkumista kannattaa tehdä 1 h 15 min viikossa hyvän terveyskunnon ylläpitämiseksi."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "chart-bar",
+					"content": [
+						{ "id": 1, "answer": [1, 2] },
+
+						{
+							"id": 2,
+							"text": "75 min/vko"
+						}
+					]
+				},
+				{
+					"id": 3,
+					"type": "sticky-note",
+					"content": [
+						{
+							"id": 1,
+							"text": "Rasittavaa liikkumista harrastat tällä hetkellä:",
+							"answer": [2, 7]
+						}
+					]
+				},
+				{
+					"id": 4,
+					"type": "health-paper",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua:",
+							"answer": [4, 14]
+						},
+						{
+							"id": 2,
+							"text": "ja tavoitteen saavutat:",
+							"answer": [4, 15]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 4,
+			"title": "Reipas liikkuminen",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Reipasta liikkumista kerroit harrastavasi",
+							"answer": [1, 3]
+						},
+						{
+							"id": 2,
+							"text": "UKK:n suositusten mukaan reipasta liikkumista kannattaa tehdä 2 h 30 min viikossa hyvän terveyskunnon ylläpitämiseksi."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "chart-bar",
+					"content": [
+						{ "id": 1, "answer": [1, 3] },
+						{
+							"id": 2,
+							"text": "150 min/vko"
+						}
+					]
+				},
+				{
+					"id": 3,
+					"type": "sticky-note",
+					"content": [
+						{
+							"id": 1,
+							"text": "Reipasta liikkumista harrastat tällä hetkellä:",
+							"answer": [2, 8]
+						}
+					]
+				},
+				{
+					"id": 4,
+					"type": "health-paper",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua:",
+							"answer": [4, 16]
+						},
+						{
+							"id": 2,
+							"text": "ja tavoitteen saavutat:",
+							"answer": [4, 17]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 5,
+			"title": "Kevyt liikkuminen",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Kevyttä liikkumista olet kertonut harrastavasi",
+							"answer": [1, 4]
+						},
+						{
+							"id": 2,
+							"text": "UKK:n suositusten mukaan lihaskuntoa ja liikkeenhallintaa kannattaa tehdä 2 kertaa viikossa hyvän terveyskunnon ylläpitämiseksi."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "chart-bar",
+					"content": [
+						{ "id": 1, "answer": [1, 4] },
+						{
+							"id": 2,
+							"text": "2 kertaa viikossa"
+						}
+					]
+				},
+				{
+					"id": 3,
+					"type": "sticky-note",
+					"content": [
+						{
+							"id": 1,
+							"text": "Kevyttä liikuntaa harrastat tällä hetkellä:",
+							"answer": [2, 9]
+						}
+					]
+				},
+				{
+					"id": 4,
+					"type": "health-paper",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua:",
+							"answer": [4, 18]
+						},
+						{
+							"id": 2,
+							"text": "ja tavoitteen saavutat:",
+							"answer": [4, 19]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 6,
+			"title": "Tauot paikallaanoloon",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Liikunnan ohella tauot paikallaanoloon virkistävät mieltä ja kehoa. Olet kertonut pitäväsi taukoja",
+							"answer": [1, 5]
+						},
+						{
+							"id": 2,
+							"text": "UKK:n suositusten mukaan taukoja paikallaanoloon kannattaa pitää aina kun voi."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "chart-bar",
+					"content": [
+						{ "id": 1, "answer": [1, 5] },
+						{
+							"id": 2,
+							"text": "Aina kuin voi"
+						}
+					]
+				},
+				{
+					"id": 3,
+					"type": "sticky-note",
+					"content": [
+						{
+							"id": 1,
+							"text": "Paikallaanolon tasapainoksi taukoja pidät tällä hetkellä:",
+							"answer": [2, 10]
+						}
+					]
+				},
+				{
+					"id": 4,
+					"type": "health-paper",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua:",
+							"answer": [4, 20]
+						},
+						{
+							"id": 2,
+							"text": "ja tavoitteen saavutat:",
+							"answer": [4, 21]
+						}
+					]
+				}
+			]
+		}
+	],
+
+	"main_title": "Yrittäjän terveyskunnon kehittämisen kysely",
+	"description": "Täytä yrittäjän terveyskunnonkysely",
+	"summary_title": {
+		"entrepreneur": "Yrittäjän",
+		"summary": "terveyskunnon kehittämisen koonti"
+	},
+	"summary_description": {
+		"id_1": "Olet arvioinut nykytilaasi liikkumisesta sekä tulevaisuuden suunnittelmiasi",
+		"id_2": "Yhteenvedosta voit tarkastella liikkumisen nykytilaasi, UKK:n suosituksia sekä tulevaisuuden tavoitetilaasi. Lisäksi olemme koonneet vinkkejä ja linkkejä terveuskuntosi ylläpitämiseen",
+		"id_3": "EntreFoxin terveyskunnon sivulle."
+	},
+
+	"current": "Nykytila",
+	"recommendation": "Suositus",
+	"times_per": {
+		"week": "[krt/vko]",
+		"minute": "[min/vko]",
+		"week_text": "2 kertaa viikossa",
+		"always_text": "Aina kuin voi",
+		"minutes_text": "150 min/vko",
+		"half_minutes_text": "75 min/vko"
+	},
+	"muscle": {
+		"id_1": "Lihaskunto ja liikkeenhallinta",
+		"id_2": "Lihaskuntoa ja liikkeenhallintaa olet kertonut harrastavasi",
+		"id_3": "UKK:n suositusten mukaan lihaskuntoa ja liikkeenhallintaa kannattaa tehdä 2 kertaa viikossa hyvän terveyskunnon ylläpitämiseksi.",
+		"id_4": "Lihaskuntoa ja liikkeenhallintaa ylläpidät tällä hetkellä",
+		"id_5": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua",
+		"id_6": "ja tavoitteen saavutat"
+	},
+
+	"strenuous_move": {
+		"id_1": "Rasittava liikkuminen",
+		"id_2": "Rasittavaa liikkumista kerroit harrastavasi",
+		"id_3": "UKK:n suositusten mukaan rasittavaa liikkumista kannattaa tehdä 1 h 15 min viikossa hyvän terveyskunnon ylläpitämiseksi.",
+		"id_4": "Rasittavaa liikkumista harrastat tällä hetkellä"
+	},
+
+	"brisk_move": {
+		"id_1": "Reipas liikkuminen",
+		"id_2": "Reipasta liikkumista kerroit harrastavasi",
+		"id_3": "UKK:n suositusten mukaan reipasta liikkumista kannattaa tehdä 2 h 30 min viikossa hyvän terveyskunnon ylläpitämiseksi.",
+		"id_4": "Reipasta liikkumista harrastat tällä hetkellä"
+	},
+	"light_move": {
+		"id_1": "Kevyt liikkuminen",
+		"id_2": "Kevyttä liikkumista olet kertonut harrastavasi",
+		"id_3": "UKK:n suositusten mukaan lihaskuntoa ja liikkeenhallintaa kannattaa tehdä 2 kertaa viikossa hyvän terveyskunnon ylläpitämiseksi.",
+		"id_4": "Kevyttä liikuntaa harrastat tällä hetkellä"
+	},
+	"pauses": {
+		"id_1": "Tauot paikallaanoloon",
+		"id_2": "Liikunnan ohella tauot paikallaanoloon virkistävät mieltä ja kehoa. Olet kertonut pitäväsi taukoja",
+		"id_3": "UKK:n suositusten mukaan taukoja paikallaanoloon kannattaa pitää aina kun voi.",
+		"id_4": "Paikallaanolon tasapainoksi taukoja pidät tällä hetkellä"
+	},
+	"theme": {
+		"id_1": "Olet valinnut teeman myös kehitettäväksi osa-alueeksi liikkumisessasi. Tulevaisuudessa tavoitteenasi on liikkua",
+		"id_2": "ja tavoitteen saavutat"
+	},
+	"possible_outcomes": {
+		"id_2": "Aikasi nykyhetkellä",
+		"id_3": "Aikasi tulevaisuudessa",
+		"id_6": "mutta et ole asettanut muutoksen tavoitepäivän",
+		"id_7": "ja asettanut muutoksen tavoitepäiväksi",
+		"yes": {
+			"id_1": "Olet vastannut haluavasi muutosta siihen miten vuorokautesi tunnit jakautuvat työn, levon ja muun tekemisen välillä. Vaikka aikaa ei voi hallita, omaa ajankäyttöään voi suunnitella ja seurata. Näet alla rinnakkain, miten aikasi jakautuu nyt ja miten toivot, että se jakautuisi tulevaisuudessa.",
+			"id_4": "Todennäköisesti yllä olevissa kuvioissa on todella eroavaisuuksia. Sinulla on ehkä tarve levätä lisää, saada ajatukset irti työstä tekemällä jotain sinua ilahduttavaa tai viettää aikaa yhdessä muiden kanssa. Keinot muuttaa sitä, mihin aikasi kuluu voi olla vaikeaa mutta se kannattaa. Kirjoita itsellesi ylös MITÄ tuo kaipaamasi muutos ajankäytössä tarkoittaa käytännössä: Mitä tekemistä lisäät elämääsi ja mistä puolestaan vähennät. Ole konkreettinen ja rehellinen itsellesi.",
+			"id_5": "Olet vastannut, että haluat muutosta",
+			"id_8": "Mitä tämä tarkoittaa lyhyellä aikavälillä? Kirjaa ylös ensi askeleet muutokset tiellä ja listaa muutosta. Mitkä ovat ensimmäiset askeleet muutoksen tiellä ja mikä tai kuka tukee sinua muutoksessa. Oman etenemisen seurannassa on hyvä laittaa itselle välitavoitteita ja kiittää itseään etenemisestä."
+		},
+		"maybe": {
+			"id_1": "Sinussa kytee kiinnostus pohtia miten vuorokautesi tunnit jakautuvat työn, levon ja muun tekemisen välillä. Vaikka aikaa ei voi hallita, omaa ajankäyttöään voi suunnitella ja seurata. Näet alla rinnakkain, miten aikasi jakautuu nyt ja miten toivot, että se jakautuisi tulevaisuudessa",
+			"id_4": "Jos yllä olevissa kuvioissa on eroja, sinulla ehkä on tarve levätä lisää, saada ajatukset irti työstä tekemällä jotain sinua ilahduttavaa tai viettää aikaa yhdessä muiden kanssa. Kirjoita itsellesi ylös mitä tuo kaipaamasi muutos ajankäytössä tarkoittaa käytännössä: mitä tekemistä haluat enemmän elämääsi ja mitä haluat vähentää. Ole avoin omille ideoillesi ja kunnioita arvojasi.",
+			"id_5": "Vastasit, että olet kiinnostunut tavoittelemaan muutosta",
+			"id_8": "Ideoi ensi askeleita kohti muutosta, kartoita muutoksen hidasteet ja kirjaa ylös mikä tai kuka voisi tukea sinua muutoksen toteuttamisessa. Oman etenemisen seurannassa on hyvä laittaa itselle välitavoitteita ja kiittää itseään etenemisestä."
+		},
+		"no": {
+			"id_1": "Näin arvioit, että aikasi jakautuu tällä hetkellä työn, unen ja muun ajan välillä.",
+			"id_2": "Yleinen ajankäyttö",
+			"id_4": "Et halua muutosta, joten vaikuttaa sitä, että olet tyytyväinen nykytilanteeseen. Nyt on oikea aika kehua itseäsi: sinulla on homma hanskassa. Hienoa, että käytettävissä oleva aika menee oikeisiin asioihin, saat riittävästi aikaa itsellesi, työlle ja levolle."
+		}
+	},
+	"possible_outcomes_2": {
+		"id_2": "Nykyinen muu toiminta",
+		"id_3": "Tulevaisuuden muu toimintasi",
+		"id_10": "Hyödynnä sovelluksia, joissa voit ajastaa työtehtäviä. Näitä ovat muun muassa Todoist",
+		"id_11": "ja Keep My Notes",
+		"id_13": "Vastasit myös, että suunnittelet työtehtäviäsi tällä hetkellä näin",
+		"yes": {
+			"id_1": "Vastasit haluavasi muutosta myös siihen, kuinka aikasi jakautuu eri työtehtävien välillä. Alla näet vertailua siitä, miten työtehtäväsi jakautuvat tällä hetkellä ja miten toivoisit, että ne jakautuisivat.",
+			"id_4": "Nyt voisi olla priorisoinnin tai töiden uudelleen järjestämisen paikka. Mieti, keskitytkö yrityksen ja oman jaksamisesi kannalta oikeisiin asioihin – myös pitkällä tähtäimellä. Ovatko kaikki aikaa syövät tehtävät välttämättömiä? Voiko niitä siirtää, delegoida tai jättää tekemättä? Ehkä tuttavapiirissäsi on yrittäjiä, joilla on energiaa vaikka muille jakaa. Kysy häneltä, miten hän on aikansa järjestänyt. Tekeekö hän ehkä yhteistyötä toisen yrittäjän kanssa markkinoinnissa ja myynnissä? Ehkä hän ostaa joitain palveluja yrityksensä pyörittämisen tueksi.",
+			"id_5": "Olet vastannut, että haluat muutosta työtehtäviesi ajankäytössä",
+			"id_8": "Aloita kartoittamalla tilanne: kirjaa viikon aikana ylös, mihin kaikkeen käytät omaa aikaasi. Merkitse asiat mahdollisimman tarkasti ja totuudenmukaisesti. Viikon päättyessä tarkastele omaa ajankäyttöäsi: mihin kaikkeen käytät aikasi ja löydätkö listasta niin sanottuja aikavarkaita? Tarkastelun jälkeen suunnittele haluamasi muutokset.",
+			"id_9": "Aseta itsellesi välitavoitteita ja hyödynnä apuvälineitä. Ota käyttöön neljän kohdan tehtävälistan, joka viikoittain käytettynä säästää aikaasi ja parantaa töiden hallittavuutta",
+			"id_12": "Etsi myös itsellesi ‘ajanhallintakaveri’. Tämä voi olla ystävä tai hengenheimolainen, jolta saat vertaistukea, tai vaihtoehtoisesti kokeneempi ’coachi’, jolta saat kommentteja ja ideoita ajankäyttöösi.",
+			"id_14": "Kysy itseltäsi, onko tämä suunnittelun aikaväli riittävä ja tukeeko nykyinen tapasi suunnitella haluamaasi muutosta."
+		},
+		"maybe": {
+			"id_1": "Olet kiinnostunut pohtimaan sitä, miten aikasi kuluu eri työtehtäviin. Ehkä kaipaat siihen muutosta. Tarkastele alla olevan koostetta omista vastauksistasi.",
+			"id_4": "Nyt voi olla priorisoinnin tai töiden uudelleen järjestämisen paikka. Mieti, keskitytkö yrityksen ja oman jaksamisesi kannalta oikeisiin asioihin – myös pitkällä tähtäimellä. Keinot muuttaa sitä, mihin työtehtäviin aikasi kuluu voi olla vaikeaa etkä ole muutoksen tarpeellisuudesta täysin varma. Kartoita silti tilanne: ehkä tuttavapiirissäsi on yrittäjiä, joilla on energiaa vaikka muille jakaa. Kysy häneltä, miten hän on aikansa järjestänyt. Tekeekö hän ehkä yhteistyötä toisen yrittäjän kanssa markkinoinnissa ja myynnissä? Ehkä hän ostaa joitain palveluja yrityksensä pyörittämisen tueksi.",
+			"id_5": "Vastasit, että olet kiinnostunut tavoittelemaan muutosta työtehtävien ajankäytössä",
+			"id_8": "Seuraa viikon aikana sitä, mihin työaikasi kuluu. Merkitse asiat mahdollisimman tarkasti ja totuudenmukaisesti. Viikon päättyessä voit tarkastella omaa ajankäyttöäsi: mihin kaikkeen käytät aikaasi ja löydätkö listasta niin sanottuja aikavarkaita? Tarkastelun jälkeen sinun on parempi käsitys muutostarpeista.",
+			"id_9": "Välitavoitteiden asettaminen ja apuvälineiden käyttö tukee muutosta. Kokeile neljän kohdan tehtävälistaa, joka viikoittain käytettynä säästää aikaasi ja parantaa töiden hallittavuutta",
+			"id_12": "Juttele muiden samantapaista työtä tekevien kanssa siitä, miten he käyttävät työaikansa. Tämä voi olla ystävä tai hengenheimolainen, jolta saat vertaistukea, tai vaihtoehtoisesti kokeneempi ’coachi’, jolta saat kommentteja ja ideoita ajankäyttöösi.",
+			"id_14": "Kysy itseltäsi, onko tämä suunnittelun aikaväli sinulle ja pohtimallesi muutokselle sopiva."
+		},
+		"no": {
+			"id_1": "Näin arvioit, että aikasi jakautuu eri työtehtävien välillä",
+			"id_4": "Muutokset ja kausivaihtelut ovat yrittäjille hyvin tyyppilisiä. Nyt kun aika on hallinnassa, pohdi voisitko varautua näihin muutoksiin jo etukäteen, esimerkiksi kehittämällä uutta tai syventämällä jo olemassa olevia taitojasi. Lisäksi voit miettiä pitkän aikavälin ajanhallintaa.",
+			"id_14": "Kysy itseltäsi onko tämä mielestäsi toimiva ratkaisu tällä hetkellä ja pidemmällä aikavälillä. Pitkän aikavälin suunnittelu on hyvä palauttaa niihin tekijöihin, mitkä ovat elämässä tärkeitä ja mihin haluaisit panostaa enemmän."
+		}
+	}
+}

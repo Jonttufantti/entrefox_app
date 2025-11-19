@@ -1,0 +1,341 @@
+{
+	"questions": [
+	{
+		"id": 1,
+		"questions": [
+			{
+				"title": "Have you had an entrepreneur's development discussion with our tool before?",
+				"description": "If you have, please answer yes and answer the follow-up questions. If you have not, you will be directed to start a development discussion.",
+				"choices": [
+					{
+						"text": "Yes",
+						"id": 1
+					},
+					{
+						"text": "No",
+						"id": 2
+					}
+				],
+				"type": "radio",
+				"id": 1
+			}
+		]
+	},
+	{
+		"id": 2,
+		"questions": [
+			{
+				"title": "When was the last time you had a development discussion?",
+				"description": "",
+				"type": "date",
+				"id": 2
+			},
+			{
+				"title": "What kinds of goals and steps did you set yourself in the last development discussion?",
+				"description": "",
+				"fields": [
+					{
+						"text": "",
+						"id": 0
+					}
+				],
+				"type": "text",
+				"required": true,
+				"id": 3
+			},
+			{
+				"title": "How have the goals been achieved?",
+				"description": "",
+				"fields": [
+					{
+						"text": "",
+						"id": 0
+					}
+				],
+				"type": "text",
+				"id": 4
+			}
+		]
+	},
+	{
+		"id": 3,
+		"questions": [
+			{
+				"title": "At what level are your own resources as an entrepreneur at the moment?",
+				"description": "Resources are things that make you feel good and enthusiastic about your work, and which can be but are not necessarily connected to your work, such as a comfortable and functional home or workspace, networks, friends and personal skills and strengths.",
+				"choices": [
+					{
+						"text":"Excellent level",
+						"id": 1
+					},
+					{
+						"text": "Good level",
+						"id": 2
+					},
+					{
+						"text": "Adequate level",
+						"id": 3
+					},
+					{
+						"text": "Room for improvement",
+						"id": 4
+					},
+					{
+						"text": "Weak level",
+						"id": 5
+					}
+				],
+				"type": "radio",
+				"id": 5
+			},
+			{
+				"title": "What is the status of your own resources in relation to the requirements and opportunities offered by the future?",
+				"description": "Ability to work is the relationship between work requirements and human resources.",
+				"choices": [
+					{
+						"text":"Excellent level",
+						"id": 1
+					},
+					{
+						"text": "Good level",
+						"id": 2
+					},
+					{
+						"text": "Adequate level",
+						"id": 3
+					},
+					{
+						"text": "Room for improvement",
+						"id": 4
+					},
+					{
+						"text": "Weak level",
+						"id": 5
+					}
+				],
+				"type": "radio",
+				"id": 6
+			},
+			{
+				"title": "Let's assume that your ability to work has at its best received 10 points. How would you score your current ability to work? Select the option that best describes your experience.",
+				"description": "",
+				"choices": {
+					"min": 1,
+					"max": 10,
+					"id": 1
+				},
+				"marks": [
+					{
+						"value": 1,
+						"label": 1
+					},
+					{
+						"value": 2,
+						"label": 2
+					},
+					{
+						"value": 3,
+						"label": 3
+					},
+					{
+						"value": 4,
+						"label": 4
+					},
+					{
+						"value": 5,
+						"label": 5
+					},
+					{
+						"value": 6,
+						"label": 6
+					},
+					{
+						"value": 7,
+						"label": 7
+					},
+					{
+						"value": 8,
+						"label": 8
+					},
+					{
+						"value": 9,
+						"label": 9
+					},
+					{
+						"value": 10,
+						"label": 10
+					}
+				],
+				"step": 1,
+				"type": "range",
+				"id": 7
+			},
+			{
+				"title": "To what extent is work, leisure and rest in balance in your life?",
+				"description": "",
+				"choices": [
+					{
+						"text":"Excellent level",
+						"id": 1
+					},
+					{
+						"text": "Good level",
+						"id": 2
+					},
+					{
+						"text": "Adequate level",
+						"id": 3
+					},
+					{
+						"text": "Room for improvement",
+						"id": 4
+					},
+					{
+						"text": "Weak level",
+						"id": 5
+					}
+				],
+				"type": "radio",
+				"id": 8
+			},
+			{
+				"title": "How do you manage your tasks?",
+				"description": "",
+				"choices": [
+					{
+						"text":"I usually complete my tasks as they come along.",
+						"id": 1
+					},
+					{
+						"text": "I usually draft a work schedule that I try to follow.",
+						"id": 2
+					},
+					{
+						"text": "I regularly plan and prioritise my tasks, focusing on the essential.",
+						"id": 3
+					}
+				],
+				"type": "radio",
+				"id": 9
+			},
+			{
+				"title": "What is your current level of knowledge and skills related to your work?",
+				"description": "",
+				"fields": [
+					{
+						"text": "",
+						"id": 0
+					}
+				],
+				"type": "text",
+				"id": 10
+			},
+			{
+				"title": "How do you use digital tools in your work?",
+				"description": "",
+				"choices": [
+					{
+						"text": "I have no idea how to make use of digital tools (applications, programs, websites, etc.) in my company.",
+						"id": 1
+					},
+					{
+						"text": "I know what kinds of digital tools I could make use of in my company and have tried a few.",
+						"id": 2
+					},
+					{
+						"text": "I can use several digital tools and make use of their features.",
+						"id": 3
+					},
+					{
+						"text": "I actively monitor the development of various digital services and introduce new tools as needed.",
+						"id": 4
+					}
+				],
+				"type": "radio",
+				"id": 11
+			}
+		]
+	},
+	{
+		"id": 4,
+		"questions": [
+			{
+				"title": "Think about the review you have just made regarding your competence and well-being. What are you going to focus on in the next 6 months? Select max. 3 things.",
+				"description": "",
+				"fields": [
+					{
+						"id": 0,
+						"innerFields": [
+							{
+								"text": "Goal 1.",
+								"id": 0
+							},
+							{
+								"text": "Goal 1. is important because ",
+								"id": 1
+							},
+							{
+								"text": "Decide what are going to be your milestones for goal 1. What? When? Where? With whom?",
+								"id": 2
+							}
+						]
+					},
+					{
+						"id": 1,
+						"innerFields": [
+							{
+								"text": "Goal 2.",
+								"id": 0
+							},
+							{
+								"text": "Goal 2. is important because ",
+								"id": 1
+							},
+							{
+								"text": "Decide what are going to be your milestones for goal 2. What? When? Where? With whom?",
+								"id": 2
+							}
+						]
+					},
+					{
+						"id": 2,
+						"innerFields": [
+							{
+								"text": "Goal 3.",
+								"id": 0
+							},
+							{
+								"text": "Goal 3. is important because ",
+								"id": 1
+							},
+							{
+								"text": "Decide what are going to be your milestones for goal 3. What? When? Where? With whom?",
+								"id": 2
+							}
+						]
+					}
+				],
+				"type": "multiple-text",
+				"id": 12
+			}
+		]
+	},
+	{
+		"id": 5,
+		"questions": [
+			{
+				"title": "Praise yourself for completing this development discussion!",
+				"description": "",
+				"fields": [
+					{
+						"text": "",
+						"id": 0
+					}
+				],
+				"type": "text",
+				"id": 18
+			}
+		]
+	}
+]
+}

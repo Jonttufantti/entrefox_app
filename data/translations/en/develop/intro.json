@@ -1,0 +1,44 @@
+{
+	"main_screen": {
+		"image_1": "DevelopImage1",
+		"id_1": "Welcome to the entrepreneur's development path!",
+		"paragraph_1": {
+			"id_1": "The development path consists of four areas: development discussion, time management, competence and health fitness.",
+			"id_2": "The development discussion helps you increase your company's productivity and improve your well-being. What steps will you take next in the development of business activities? How best to balance your personal and business goals? The development discussion will lead you to learn more about your time management, well-being and the development of your competence.\n\n"
+		},
+		"id_2": "Invest in yourself - have a development discussion today!",
+		"paragraph_2": {
+			"id_1": "Please note that you must save the response report yourself on your own computer. Book adequate time to complete the survey. If you close the browser window in the middle of completing the query, you will lose all entered information.",
+			"id_2": "The technical and visual implementation was carried out at Turku University of Applied Sciences as practical training for students."
+		},
+		"image_2": "DevelopImage2",
+		"image_3": "DevelopImage3",
+		"video_1": "",
+		"links": {
+			"title": "Read more about development discussion",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Start development discussion",
+					"source": "develop"
+				},
+				{
+					"stack": "TimeStack",
+					"navigateTo": "TimeManagementScreen",
+					"buttonText": "Learn more about time management"
+				},
+				{
+					"stack": "HealthStack",
+					"navigateTo": "HealthConditionScreen",
+					"buttonText": "Read more about health management"
+				},
+				{
+					"stack": "SkillsStack",
+					"navigateTo": "KnowHowMappingScreen",
+					"buttonText": "Read more about the competence survey"
+				}
+			]
+		}
+	}
+}

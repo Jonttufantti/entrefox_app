@@ -1,0 +1,191 @@
+{
+	"main_screen": {
+		"image_1": "TimeImage1",
+		"id_1": "Hei yrittäjä!",
+		"paragraph_1": {
+			"id_1": "Tuntuuko sinusta, että on aina kiire? Koetko, että aika ei kunnolla riitä siihen, mitä haluaisit tai olisi tarpeen tehdä? Vaivaako riittämättömyyden tunne?\n\n",
+			"id_2": "Hyvä ajanhallinta vaikuttaa hyvinvointiisi työssä, edistää sinulle riittävän tuloksen saavuttamista ja auttaa hallitsemaan yritystoimintasi eri osa-alueita. Videolla käymme läpi yrittäjän ajanhallintaa – tule kuuntelemaan!\n\n",
+			"id_3": "Arvioi sitten mihin aikasi tällä hetkellä kuluu ja aseta muutostavoittaeita työkalumme avulla."
+		},
+		"video_1": "https://www.youtube.com/watch?v=5v9neMM6gfg",
+		"image_2": "TimeImage3",
+		"links": {
+			"title": "Lisää ajanhallinnasta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän ajanhallintakyselyyn",
+					"source": "time"
+				},
+				{
+					"navigateTo": "WeekdayTimeManagementScreen",
+					"buttonText": "Lue lisää arjen ajanhallinnasta"
+				},
+				{
+					"navigateTo": "ExtendedTimeManagementScreen",
+					"buttonText": "Lue lisää pitkän aikavälin ajanhallinnasta"
+				}
+			]
+		}
+	},
+	"extended_screen": {
+		"image_1": "TimeImage13",
+		"paragraph_1": {
+			"id_1": "Sekä pitkän- että lyhyen aikavälin ajankäytössä on kyse samasta asiasta: olemassa olevien aikaresurssien suhteuttamisesta elämän välttämättömyyksien, henkilökohtaisten tavoitteiden ja tärkeiden asioiden välillä. Pitkällä tähtäimellä, selkeytä itsellesi merkitykselliset tavoitteet. Pitkän aikatähtäimen ajankäytön suunnittelu on armollista: kun tavoitteet on asetettu pidemmälle, ja ne pysyvät kirkkaina mielessä, voi välillä ottaa rennommin."
+		},
+		"image_2": "TimeImage10",
+		"image_3": "TimeImage11",
+		"image_4": "TimeImage12",
+
+		"green_border_1": {
+			"id_1": {
+				"type": "bold",
+				"text": "Käytännöllisiä vinkkejä"
+			},
+			"id_2": "Selvitä, mitkä asiat ovat elämässäsi tärkeitä ja päätä, mihin haluat panostaa pitkällä tähtäimellä.",
+			"id_3": "Aseta välitavoitteita esim. puolen vuoden välein, jotta voit askel askeleelta seurata edistymistäsi ja muuttaa kurssia tarvittaessa.",
+			"id_4": "Matkan varrella tavoitteet usein muovautuvat ja keinot niiden saavuttamiseksi vaihtuvat toisiin. Kehu ja kannusta itseäsi jokaisella askeleella."
+		},
+		"green_border_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Hyödyllisiä linkkejä"
+			},
+			"id_2": {
+				"text": "Kasvukirja",
+				"link": "https://www.julkari.fi/handle/10024/137713"
+			},
+			"id_3": "auttaa jäsentämään ajatuksia ja kurottamaan kohti tavoitteita omat voimavarat tunnistaen ja huomioiden."
+		},
+		"links": {
+			"title": "Lisää ajanhallinnasta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän ajanhallintakyselyyn",
+					"source": "time"
+				},
+				{
+					"navigateTo": "WeekdayTimeManagementScreen",
+					"buttonText": "Lue lisää arjen ajanhallinnasta"
+				}
+			]
+		}
+	},
+	"extended_screen_2": {
+		"image_1": "TimeImage2",
+		"paragraph_1": {
+			"id_1": "Toisinaan arjen ajankäytön hallinta on haastavaa ja tasapainoilu töiden, levon ja muun ajan suhteen aiheuttaa paineita sekä uupumusta.\n\n",
+			"id_2": "Ajanhallinta helpottuu, kun töitä priorisoi, aikatauluttaa ja suunnittelee kalenteriin valmiiksi. Pelkän tehtävälistan avulla on vaikeaa hahmottaa, minkä verran aikaa kuhunkin työtehtävään menee ja siten kokonaisajanhallinta hankaloituu.\n\n",
+			"id_3": "Olemme koostaneet arkista töiden ajanhallintaa kokoavan neljän kohdan tehtävälistan, joka viikoittain käytettynä säästää aikaasi ja parantaa töiden hallittavuutta.\n\n",
+			"id_4": "Sivun alalaidasta löydät linkkejä, joiden avulla pääset syvemmälle arjen ajanhallinnassa."
+		},
+		"image_2": "TimeImage9",
+		"image_3": "TimeImage5",
+
+		"id_1": "Jokaisen viikon lopussa:",
+		"paragraph_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "1. Luokittele"
+			},
+			"id_2": "Täytä seuraavan viikon töistä Eisenhowerin matriisi, joka on esitelty alla olevassa kuvassa. Voit myös tehdä matriisin paperille tai ladata Word-dokumenttina olevan matriisin sivulta löytyvistä vinkeistä."
+		},
+		"image_4": "TimeImage4",
+
+		"paragraph_3": {
+			"id_1": {
+				"type": "bold",
+				"text": "2. Priorisoi ja arvioi kesto"
+			},
+			"id_2": "Kun työt on jaettu Eisenhowerin matriisin mukaisesti, on helpompaa keskittyä tärkeisiin ja kiireellisiin töihin. Mieti, mitkä ovat työsi kannalta tärkeimmät tehtävät, ja aloita niistä. Töiden priorisoinnin jälkeen arvioi eri työtehtävien kesto. Tämä helpottaa töiden aikataulutusta kalenteriin.\n\n",
+			"id_3": "Tee ainoastaan yhtä asiaa kerrallaan. Se nopeuttaa työtehtävien valmistumista. Keskittyminen lisää myös työn hallinnan tunnetta – katkokset ja usean tehtävän samanaikainen tekeminen ei ole yhtä tehokasta. Aina katkoksia ei kuitenkaan voi välttää. Pyri kuitenkin luomaan itsellesi tilaa keskittymiselle. Esimerkiksi Pomodoro-tekniikkaan perustuvalla työnteolla pyritään samaan aikaan paras mahdollinen keskittymisen ja tuottavuuden taso.\n\n"
+		},
+		"image_5": "TimeImage7",
+		"paragraph_4": {
+			"id_1": {
+				"type": "bold",
+				"text": "3. Aikatauluta"
+			},
+			"id_2": "Aikatauluta työsi ja tapaamisesi. Tee lista seuraavan työviikon aikana suoritettavista työtehtävistä. Töiden aikatauluttaminen on kuin palapelin kokoamista. Kun töiden kiireellisyys ja kesto on selvillä, on työt helppo koota seuraavan viikon kalenteriin.\n\n",
+			"id_3": "Kalenterin ajantasaisuus helpottaa työkuorman hallintaa. Huomioi myös mahdolliset siirtymiset paikasta toiseen.\n\n",
+			"id_4": "Aikataulutuksessa on tärkeää huomioida töiden kokonaisaika: paljon töitä saa tehtyä, kun tekee aamusta iltaan, mutta pitkässä juoksussa tämä harvoin on mielekästä. Lisäksi Eisenhowerin matriisista voi aikatauluttaa myös jo pidemmälle aikavälille kuin viikolle töitä, jotka ovat tärkeää hoitaa tiettyinä ajankohtina.\n\n"
+		},
+		"image_6": "TimeImage8",
+		"green_border_1": {
+			"id_1": "Suunnittele työpäivääsi myös taukoja. Säännölliset ruokatauot ovat tärkeitä ja pitävät virkeänä, kunhan ateriat eivät ole liian raskaita. Työpäivään on hyvä varata aikaa palauttaviin taukoihin. Myös taukojumppa ja muu liikunta työpäivän aikana tukevat hyvinvointia ja terveyttä. Hyödynnä ruuhkattomat ajankohdat esimerkiksi kuntosalilla, jos työtilanteesi sen sallii. Olemme koonneet",
+			"id_2": {
+				"text": "vinkkejä terveyskuntosi ylläpitämiseen ja kehittämiseen.",
+				"link": "https://www.entrefox.fi/terveyskunto-ja-sen-kehittaminen/"
+			}
+		},
+
+		"paragraph_5": {
+			"id_1": {
+				"type": "bold",
+				"text": "4. Jousta"
+			},
+			"id_2": "Kun seuraavan viikon työt on aikataulutettu kalenteriin, kannattaa kalenteriin vielä rakentaa joustovaraa. Tämä tehdään värikoodaamalla kalenteri liikkuvista ja ei-liikkuvista töistä. Esimerkiksi sovitut palaverit ja asiakastapaamiset eivät ole pääsääntöisesti joustavia, vaan ne tulee hoitaa juuri sovittuna ajankohtana. Kirjallisten töiden osalta osa on sellaisia, jotka tulee hoitaa juuri tiettynä ajankohtana. Toisaalta osa töistä on sellaisia, että ne voi tehdä tarpeen tullen toisenakin ajankohtana. Joustavat työt kannattaa värikoodata eri välillä kuin ei-joustavat työt. Mikäli viikon aikana tulee uusia työtehtäviä, jotka vaativat reagointia, on helpompaa katsoa kalenterista sopiva ajankohta tälle."
+		},
+		"image_7": "TimeImage7",
+		"green_border_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Käytännöllisiä vinkkejä"
+			},
+			"id_2": "Word-dokumenttina oleva",
+			"id_3": {
+				"text": "Eisenhowerin matriisi",
+				"link": "https://www.entrefox.fi/terveyskunto-ja-sen-kehittaminen/"
+			},
+			"id_4": "Blogitekstimme",
+			"id_5": {
+				"text": "Kyllä aikaa on",
+				"link": "https://www.entrefox.fi/blogit/kylla-aikaa-on/"
+			}
+		},
+		"green_border_3": {
+			"id_1": {
+				"type": "bold",
+				"text": "Hyödyllisiä linkkejä"
+			},
+			"id_2": "Lisätietoa",
+			"id_3": {
+				"text": "Eisenhowerin matriisista",
+				"link": "https://duunitori.fi/tyoelama/eisenhowerin-matriisi"
+			},
+			"id_4": {
+				"text": "Digitaalisia versioita",
+				"link": "https://www.eisenhower.me/"
+			},
+			"id_5": "Eisenhowerin matriisista",
+			"id_6": "Lue lisää",
+			"id_7": {
+				"text": "Pomodorosta",
+				"link": "https://www.koulutus.fi/artikkelit/pomodoro-tekniikka-on-toimiva-ajanhallintamenetelma-17172"
+			},
+			"id_8": "Työterveyslaitoksen työkalu,",
+			"id_9": {
+				"text": "Fokuskello",
+				"link": "https://www.ttl.fi/fokuskello/"
+			}
+		},
+		"links": {
+			"title": "Lisää ajanhallinnasta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän ajanhallintakyselyyn",
+					"source": "time"
+				},
+				{
+					"navigateTo": "ExtendedTimeManagementScreen",
+					"buttonText": "Lue lisää pitkän aikavälin ajanhallinnasta"
+				}
+			]
+		}
+	}
+}

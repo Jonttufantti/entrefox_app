@@ -1,0 +1,115 @@
+{
+	"main_title": "Survey for developing an entrepreneur's health fitness",
+	"description": "Fill in entrepreneur's  health assessment questionnaire",
+	"summary_title": {
+		"entrepreneur": "Entrepreneur",
+		"summary": "compilation of health fitness development"
+	},
+	"summary_description": {
+		"id_1": "You have assessed your current state of mobility and your future plans",
+		"id_2": "In the summary, you can view your current status of physical activity, the recommendations of the UKK and your future goal status. In addition, we have compiled tips and links for maintaining your health fitness",
+		"id_3": "To the EntreFox health fitness page."
+	},
+
+	"current": "Current state",
+	"recommendation": "Recommendation",
+	"times_per": {
+		"week": "[times/week]",
+		"minute": "[min/week]",
+		"week_text": "2 times a week",
+		"always_text": "Whenever you can",
+		"minutes_text": "150 min/week",
+		"half_minutes_text": "75 min/week"
+	},
+	"muscle": {
+		"id_1": "Muscle strength and motive fitness",
+		"id_2": "You have reported that you are engaging in strength and motive fitness training",
+		"id_3": "UKK:n suositusten mukaan lihaskuntoa ja liikkeenhallintaa kannattaa tehdä 2 times a week hyvän terveyskunnon ylläpitämiseksi.",
+		"id_4": "You currently maintain muscular strength and motive fitness",
+		"id_5": "You have also selected the theme as an area for development. In the future, your goal is to exercise",
+		"id_6": "and you will achieve your goal"
+	},
+
+	"strenuous_move": {
+		"id_1": "Strenuous exercise",
+		"id_2": "You have reported you are engaging in strenuous exercise",
+		"id_3": "According to the recommendations of the UKK, strenuous physical activity should be carried out 1 hour 15 minutes a week to maintain good health fitness.",
+		"id_4": "You are currently engaged in strenuous physical activity"
+	},
+
+	"brisk_move": {
+		"id_1": "Brisk exercise",
+		"id_2": "You have reported you are engaging in brisk exercise",
+		"id_3": "According to the recommendations of the UKK, brisk physical activity should be carried out 2 hours 30 minutes a week to maintain good health.fitness",
+		"id_4": "You are currently engaged in brisk physical activity"
+	},
+	"light_move": {
+		"id_1": "Light exercise",
+		"id_2": "You have reported you are engaging in light exercise",
+		"id_3": "UKK:n suositusten mukaan lihaskuntoa ja liikkeenhallintaa kannattaa tehdä 2 times a week hyvän terveyskunnon ylläpitämiseksi.",
+		"id_4": "You are currently engaging in light exercise"
+	},
+	"pauses": {
+		"id_1": "Breaks from staying still",
+		"id_2": "In addition to physical activity, breaks from staying still stimulate the mind and body. You have reported that you take breaks.",
+		"id_3": "According to the UKK's recommendations, it is recommended to take breaks when you can.",
+		"id_4": "You are currently taking breaks to balance staying still"
+	},
+	"theme": {
+		"id_1": "You have also selected the theme as an area for development. In the future, your goal is to exercise",
+		"id_2": "and you will achieve your goal"
+	},
+	"possible_outcomes": {
+		"id_2": "Your time at present",
+		"id_3": "Your time in the future",
+		"id_6": "but you have not set a target change date yet",
+		"id_7": "and set as the target date for the change",
+		"yes": {
+			"id_1": "You have responded that you want to change how you divide your hours during the day between work, rest and other activities. Although time cannot be managed, you can plan and monitor how you use your time. Below, you can see how your time is now distributed and how you hope it will be distributed in the future.",
+			"id_4": "There are likely to be differences in the above figures. You may need to rest more, get your thoughts off work by doing something that you find pleasant, or spend time with other people. It may be difficult to change how you distribute your time, but it will be worthwhile. Write down, for yourself, WHAT that change in time management means in practice: Which activity will you increase in your life and which will you reduce? Be concrete and honest with yourself.",
+			"id_5": "You have responded that you wish for change",
+			"id_8": "What does this mean in the short term? Record the first steps along the road to change and list the changes. What are the first steps in the path of change and who supports you in that change? When monitoring one's own progress, it is recommended to set milestones for yourself and congratulate yourself on your progress."
+		},
+		"maybe": {
+			"id_1": "You are curious to see how the hours of your day can be divided between work, rest and other activities. Although time cannot be managed, you can plan and monitor how you use your time. Below, you can see how your time is now distributed and how you hope it will be distributed in the future.",
+			"id_4": "If there are differences in the illustrations above, you might need to rest more, get your thoughts off work by doing something that you find pleasant, or spend time with other people. Write down what that change in time use means in practice: what you want to do more in your life and what you want to reduce. Be open to your ideas and respect your values.",
+			"id_5": "You replied that you are interested in seeking change",
+			"id_8": "Come up with ideas for the first steps towards change, map out anything that will slow down the implementation of change and write down what or who could support you in implementing that change. When monitoring one's own progress, it is recommended to set milestones for yourself and congratulate yourself on your progress."
+		},
+		"no": {
+			"id_1": "This is how you estimated how your time is currently divided between work, sleep and other activities.",
+			"id_2": "General time usage",
+			"id_4": "You don't want a change, so it seems you're happy with the current situation. Now is the time to praise yourself: you have things under control. It's great that the available time goes to the right things, ensuring you get enough time for yourself, work and rest."
+		}
+	},
+	"possible_outcomes_2": {
+		"id_2": "Current other activities",
+		"id_3": "Future other activities",
+		"id_10": "Make use of apps where you can schedule tasks. These include Todoist",
+		"id_11": "and Keep My Notes",
+		"id_13": "You also replied that you are currently planning your tasks in this way",
+		"yes": {
+			"id_1": "You also responded that you want to change how your time is divided between different tasks. Below you can see a comparison of how your tasks are currently distributed and how you would like them to be distributed.",
+			"id_4": "This could be an opportunity to prioritise or reorganise your work. Think about whether you are focusing on the right things for the company and your own coping - also in the long term. Are all time-consuming tasks necessary? Can they be postponed, delegated or left undone? Perhaps there are entrepreneurs in your circle of acquaintances who have energy to spare. Ask them how they have arranged their time. Do they maybe co-operate with another entrepreneur in marketing and sales? Maybe they buy some services to support the running of their company.",
+			"id_5": "You have responded that you wish for change työtehtäviesi ajankäytössä",
+			"id_8": "Start by mapping the situation: during one week, record what you spend your time on. Record things as accurately and truthfully as possible. At the end of the week, review your personal time management: what do you spend your time on and can you find any so-called time thieves? After the review, plan the desired changes.",
+			"id_9": "Set yourself milestones and use aids. Implement a four-point to-do list that, when used weekly, saves you time and improves job manageability",
+			"id_12": "Also find yourself a 'time management friend'. This can be a friend or a family member who provides peer support or, alternatively, a more experienced ‘coach’ who can give you feedback and ideas for time management.",
+			"id_14": "Ask yourself if this planning interval is sufficient and if your current way of planning supports the change you are aiming for."
+		},
+		"maybe": {
+			"id_1": "You are interested in considering how your time is spent on different tasks. Maybe you wish to make some changes. View the summary of your responses below.",
+			"id_4": "This could be an opportunity to prioritise or reorganise your work. Think about whether you are focusing on the right things for the company and your own coping - also in the long term. Changing which tasks take up your time may pose challenges and you may not be entirely sure that the change is necessary. However, take some time to map the situation: perhaps there are entrepreneurs in your circle of acquaintances who have energy to spare. Ask them how they have arranged their time. Do they maybe co-operate with another entrepreneur in marketing and sales? Maybe they buy some services to support the running of their company.",
+			"id_5": "You replied that you are interested in seeking change työtehtävien ajankäytössä",
+			"id_8": "Take a week to record how you spend your working hours. Record things as accurately and truthfully as possible. At the end of the week, you can review your personal time management: what do you spend your time on and can you find any so-called time thieves? After the review, you will have a better understanding of the need for change.",
+			"id_9": "Setting milestones and using aids will support the change. Try a four-point to-do list that, when used weekly, saves you time and improves job manageability",
+			"id_12": "Talk to other people who do similar work about how they spend their working hours. This can be a friend or a family member who provides peer support or, alternatively, a more experienced ‘coach’ who can give you feedback and ideas for time management.",
+			"id_14": "Ask yourself whether this planning interval is appropriate for you and the change you are considering."
+		},
+		"no": {
+			"id_1": "This is how you estimate the way your time is divided between different tasks",
+			"id_4": "Changes and seasonal variations are very typical for entrepreneurs. Now that you are in control of your time, consider whether you could prepare for these changes in advance, for example by developing new skills or deepening your existing skills. You can also think about long-term time management.",
+			"id_14": "Ask yourself if you think this is a workable solution in the current and longer term. Long-term planning should focus on factors that are important in life and which you would like to invest more in."
+		}
+	}
+}

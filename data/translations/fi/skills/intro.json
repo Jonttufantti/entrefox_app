@@ -1,0 +1,355 @@
+{
+	"main_screen": {
+		"image_1": "SkillsImage1",
+
+		"paragraph_1": {
+			"id_1": "Yrittäjän osaamiskartoitus on herättelevä ja kannustava itsearvioinnin väline, jonka avulla yrittäjä voi tunnistaa oman osaamisensa osa-alueita ja saada vinkkejä osaamisen kehittämiseen."
+		},
+		"image_2": "SkillsImage4",
+
+		"paragraph_2": {
+			"id_1": "Yrittäjyyden lisäksi olet myös jonkin sisällön tai toimialan ammattilainen. Yrittäjän osaaminen voidaankin karkeasti jakaa ammattiosaamiseen ja yrittäjyysosaamiseen. Tämä osaamiskartoitus koskee yrittäjyysosaamista eli niitä yleisiä taitoja, kykyjä, kokemuksia ja ominaisuuksia, joita yrityksesi tarvitsee. Muista, että voit myös ostaa palveluita – kaikkea ei tarvitse osata itse."
+		},
+		"paragraph_3": {
+			"id_1": "Osaamiskartoitus sisältää kuusi yrittäjälle olennaista osaamisaluetta. Voit otsikkoa klikkaamalla siirtyä suoraan valitsemaasi osaamisalueeseen tai halutessasi tehdä ne kaikki peräkkäin. Yhden osion tekemiseen kuluu aikaa noin viisi minuuttia. Jos teet kaikki peräkkäin, varaa aikaa puoli tuntia. Jokaisessa osaamisalueessa on 5-10 taitoa tai ominaisuutta, joihin saat ottaa kantaa."
+		},
+
+		"id_1": {
+			"type": "bold",
+			"text": "Osaamisalueet ovat:"
+		},
+		"id_2": "1. Myynti- ja markkinointiosaaminen",
+		"id_3": "2. Talousosaaminen",
+		"id_4": "3. Lakiosaaminen",
+		"id_5": "4. Liiketoiminnan kehittäminen",
+		"id_6": "5. Ihmisten johtaminen",
+		"id_7": "6. Oman työn johtaminen",
+
+		"paragraph_5": {
+			"id_1": "Kun olet arvioinut haluamasi osaamisalueet, saat yhteenvedon vastauksistasi. Halutessasi voit tallentaa vastausraportin PDF-tiedostona. Vastausraportissa on myös linkkejä ja lisätietoa osaamisen kehittämiseksi. Osaamiskartoituksen vastaukset pysyvät omalla laitteellasi, eikä niitä tallenneta mihinkään muualle."
+		},
+		"paragraph_6": {
+			"id_1": "Yrittäjän osaamiskartoitus perustuu yrittäjien tarpeisiin, jotka kävivät ilmi yhteistyössä EntreFox-hankkeeseen osallistuneiden yrittäjien kanssa. Osaamiskartoituksen kehitystyössä on hyödynnetty aikaisempia osaamisen tunnistamisen työkaluja, erityisesti EU-tason EntreComp: The Entrepreneurship Competence Framework ja Taidot työhön -hankkeessa tuotettu Kompetenssikartoitus."
+		},
+		"links": {
+			"title": "Lisää osaamiskartoituksesta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän osaamiskartoitukseen",
+					"source": "skills"
+				},
+				{
+					"navigateTo": "KnowledgeAreasScreen",
+					"buttonText": "Tutustu hyödyllisiin ideoihin ja vinkkeihin yrittäjän kuudella eri osaamisalueella"
+				}
+			]
+		}
+	},
+	"extended_screen": {
+		"image_1": "SkillsImage2",
+
+		"id_1": "Ideoita ja vinkkejä osaamisen kehittämiseen",
+		"paragraph_1": {
+			"id_1": "Monista erilaisista yritystoiminnan osa-alueista saat luotettavaa tietoa seuraavilta sivustoilta:",
+			"id_2": {
+				"link": "https://www.yrittajat.fi/",
+				"text": "Suomen Yrittäjien verkkosivut"
+			},
+			"id_3": {
+				"link": "https://www.suomi.fi/yritykselle",
+				"text": "Suomi.fi:n Yritykselle-tietopankki"
+			}
+		},
+
+		"id_2": "Myynti- ja markkinointiosaaminen",
+		"paragraph_2": {
+			"id_1": "Markkinointi voi tuntua vastenmieliseltä tyrkyttämiseltä. Markkinointi on kuitenkin myynnin edellytys. Markkinoida voi monin tavoin, esimerkiksi erilaisia digitaalisia kanavia hyödyntämällä tai sisältöjä tuottamalla. Maksuttomia neuvoja digitaaliseen markkinointiin löydät verkosta esimerkiksi MKollektiivin ja Myynnin ja markkinoinnin ammattilaiset MMA:n",
+			"id_2": {
+				"link": "https://www.mkollektiivi.fi/aiheet/markkinointiopas",
+				"text": "videosarjasta."
+			}
+		},
+		"green_border_1": {
+			"id_1": {
+				"id_1": "Apua markkinoinnin suunnitteluun",
+				"id_2": {
+					"link": "https://www.yrittajat.fi/tietopankki/markkinointi-ja-myynti/markkinoinnin-muistilista/",
+					"text": "Suomen Yrittäjien markkinoinnin muistilistasta ja Zonerin blogista."
+				}
+			},
+			"id_2": {
+				"id_1": "Miten valita sopivat markkinointikanavat? Lue lisää",
+				"id_2": {
+					"link": "https://kubla.fi/blogi/markkinointikanavat-miten-valitsen-oikeat-2/",
+					"text": "Kublan blogista."
+				}
+			},
+			"id_3": {
+				"id_1": "Miten asiakasymmärrys rakentuu? Lue lisää",
+				"id_2": {
+					"link": "https://proinno.fi/blogi/miten-asiakasymmarrys-rakentuu-viisi-teesia-sen-kehittamiseen",
+					"text": "Proinnon blogista."
+				}
+			},
+			"id_4": {
+				"id_1": "Mistä brändin rakentamisessa on kysymys? Lue lisää",
+				"id_2": {
+					"link": "https://www.digimarkkinointi.fi/blogi/brandin-rakentaminen-mista-kysymys",
+					"text": "Suomen Digimarkkinoinnin blogista"
+				},
+				"id_3": "ja tsekkaa",
+				"id_4": {
+					"link": "https://www.blinkhelsinki.fi/blogi/8-vinkkia-brandin-rakentamiseen",
+					"text": "Blink Helsingin vinkit."
+				}
+			},
+			"id_5": {
+				"id_1": "Digitaaliset työkalut myynnissä ja markkinoinnissa, lue lisää",
+				"id_2": {
+					"link": "https://www.yrittajat.fi/tutkimukset/digitaalisuudella-on-merkittava-yhteys-pk-yritysten-menestykseen/",
+					"text": "digitaalisuuden merkityksestä pk-yritysten menestykseen"
+				},
+				"id_3": "ja",
+				"id_4": {
+					"link": "https://www.yrittajat.fi/uutiset/testaa-tietosi-tunnetko-nama-digitaalisen-markkinoinnin-termit/",
+					"text": "testaa tietosi digitaalisen markkinoinnin termeistä"
+				},
+				"id_5": "Suomen Yrittäjien blogista."
+			},
+			"id_6": {
+				"id_1": "Sosiaalinen media myynnissä ja markkinoinnissa, lue Duunitorin Yrittäjän oppaasta",
+				"id_2": {
+					"link": "https://duunitori.fi/tyoelama/yrittajanopas/ideasta-liiketoiminnaksi/yrityksen-markkinointi",
+					"text": "yrityksen markkinoinnista"
+				},
+				"id_3": "ja",
+				"id_4": {
+					"link": "https://duunitori.fi/tyoelama/yrittajanopas/ideasta-liiketoiminnaksi/yritys-some",
+					"text": "somemarkkinoinnista,"
+				},
+				"id_5": "somen hyödyistä yritykselle",
+				"id_6": {
+					"link": "https://www.digimarkkinointi.fi/blogi/sosiaalisen-median-hyodyt-yritykselle",
+					"text": "Suomen Digimarkkinoinnin blogista,"
+				},
+				"id_7": "ja kohdennetusta markkinointiviestinnästä",
+				"id_8": {
+					"link": "https://www.lamkpub.fi/2019/06/14/markkinoinnin-automaatio-kohdennettu-markkinointiviestinta-myynnin-tukena/",
+					"text": "LAMK:n julkaisusta."
+				}
+			},
+			"id_7": {
+				"id_1": "Mitä tarkoittaa sisältömarkkinointi? Lue lisää",
+				"id_2": {
+					"link": "https://genero.fi/palvelut/design-viestinta/sisaltomarkkinointi/",
+					"text": "Generon sivuilta."
+				}
+			}
+		},
+
+		"id_3": "Talousosaaminen",
+		"paragraph_3": {
+			"id_1": "Talousosaaminen on yrittäjän osaamisen keskeinen rakennuspalikka. Suomen Yrittäjien ja Suomi.fi -palvelun sivuilla on kattavasti tietoa, kun tarvitset päivitystä taloustaidoissasi.",
+			"id_2": {
+				"link": "https://www.suomi.fi/yritykselle/talouden-hallinta-ja-verotus/yrityksen-taloushallinto",
+				"text": "Yrityksen taloushallinnon tietopankki"
+			},
+			"id_3": "löytyy Suomi.fi:stä.",
+			"id_4": {
+				"link": "https://www.yrittajat.fi/tietopankki/verot-ja-talous/",
+				"text": "Verotustiedon"
+			},
+			"id_5": "ja",
+			"id_6": {
+				"link": "https://www.yrittajat.fi/tietopankki/yrittajaksi-ryhtyminen/yrityksen-ostaminen-eli-omistajanvaihdos/arvon-maaritys/",
+				"text": "yrityksen arvon määrityksen"
+			},
+			"id_7": "osalta kannattaa perehtyä Suomen Yrittäjien aineistoihin."
+		},
+		"green_border_2": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_4": "Lakiosaaminen",
+		"paragraph_4": {
+			"id_1": "Miten laadin yritykseni sopimukset? Entä miten toteutan tietosuojaan ja tekijänoikeuksiin liittyviä lakeja? Onko yrityksen tietoturva ajan tasalla? Suomen Yrittäjien sivuilta löydät tietoa",
+			"id_2": {
+				"link": "https://www.yrittajat.fi/tietopankki/sopimukset-ja-oikeudet/",
+				"text": "sopimusten tekemisestä"
+			},
+			"id_3": "ja",
+			"id_4": {
+				"link": "https://www.yrittajat.fi/tietopankki/sopimukset-ja-oikeudet/immateriaalioikeudet/tekijanoikeus/",
+				"text": "tekijänoikeuksista."
+			},
+			"id_5": "Suosittelemme lataamaan omalle koneelle",
+			"id_6": {
+				"link": "https://www.yrittajat.fi/oppaat/tekijanoikeuksien-abc-aloittavalle-yrittajalle/",
+				"text": "Tekijänoikeuksien ABC -oppaan"
+			},
+			"id_7": "ja",
+			"id_8": {
+				"link": "https://www.yrittajat.fi/oppaat/yrittajan-tietosuojaopas/",
+				"text": "tietosuojaoppaan."
+			},
+			"id_9": "Myös GDPR-säännöt kannattaa erikseen lukaista läpi",
+			"id_10": {
+				"link": "https://tietosuoja.fi/gdpr",
+				"text": "EU:n tietosuoja-asetuksista."
+			},
+			"id_11": "Jos kaipaat tietoa yrityksen tietoturvan parantamisesta, tutustu Kyberturvallisuuskeskuksen",
+			"id_12": {
+				"link": "https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/publication/Pienyritysten_kyberturvallisuusopas_9_2020.pdf",
+				"text": "Pienyritysten kyberturvallisuusoppaaseen"
+			},
+			"id_13": "ja Kauppakamarin",
+			"id_14": {
+				"link": "https://kauppakamari.fi/wp-content/uploads/2020/06/tietoturvaopas-yrityksille.pdf",
+				"text": "Tietoturvaoppaaseen yrityksille!"
+			}
+		},
+		"green_border_3": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_5": "Liiketoiminnan kehittäminen",
+		"paragraph_5": {
+			"id_1": "Liiketoiminnan kehittämiselle jokaisen yrittäjän tulee varata aikaa. Suomen Yrittäjien sivuilta löydät vinkkejä",
+			"id_2": {
+				"link": "https://www.yrittajat.fi/tietopankki/kasvu-ja-kehitys/tuote-ja-palvelukehitys/",
+				"text": "tuote- ja palvelukehitykseen,"
+			},
+			"id_3": {
+				"link": "https://www.yrittajat.fi/tietopankki/yrittajaksi-ryhtyminen/liiketoimintasuunnitelma/",
+				"text": "liiketoimintasuunnitelman laatimiseen,"
+			},
+			"id_4": "sekä yrityksesi toiminnan",
+			"id_5": {
+				"link": "https://www.yrittajat.fi/tietopankki/liiketoiminta/yritysvastuu/",
+				"text": "vastuullisuuden kehittämiseen."
+			}
+		},
+		"paragraph_6": {
+			"id_1": "Myös erilaiset verkostot paitsi tukevat sinua arjessa, ja voivat olla oiva paikka, kun etsit apua ja tukea liiketoiminnan kehittämiseen.",
+			"id_2": {
+				"link": "https://www.ttl.fi/verkostot-pienyrittajan-tukena/",
+				"text": "Verkostot pienyrittäjän tukena -opas"
+			},
+			"id_3": "avaa aihetta enemmän! Ole matalalla kynnyksellä yhteydessä lähimpään",
+			"id_4": {
+				"link": "https://uusyrityskeskus.fi/",
+				"text": "Uusyrityskeskukseen"
+			},
+			"id_5": "ja",
+			"id_6": {
+				"link": "https://www.ely-keskus.fi/yrityksen-kehittaminen",
+				"text": "TE-toimistojen koordinoimaan palveluverkostoon."
+			}
+		},
+
+		"green_border_4": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_6": "Ihmisten johtaminen",
+		"paragraph_7": {
+			"id_1": "Jos yrityksessäsi on henkilökuntaa tai harkitset työntekijöiden palkkaamista, niin tutustu työnantajana toimimisen velvollisuuksiin. Jos luet vain yhden oppaan, lue",
+			"id_2": {
+				"link": "https://tyosuojelu.julkaisuverkossa.fi/opas_tyonantajuuteen/#/article/1/page/1",
+				"text": "lue Opas työnantajuuteen."
+			}
+		},
+		"paragraph_8": {
+			"id_1": "Lakisääteisten velvoitteiden lisäksi sinun on hyvä huolehtia siitä, että työporukkasi puhaltaa yhteen hiileen ja yrityksesi säilyy uudistumiskykyisenä. Kokeile",
+			"id_2": {
+				"link": "https://www.jamk.fi/globalassets/tutkimus-ja-kehitys--research-and-development/tki-projektien-lohkot-ja-tiedostot/osaava-pk/tyokirja-finale-_saavutettava-nettiin.pdf",
+				"text": "Onnistutaan yhdessä! -työkirjan"
+			},
+			"id_3": "vinkkejä ja harjoituksia, ja tutustu",
+			"id_4": {
+				"link": "https://www.ttl.fi/wp-content/uploads/2017/01/johtotahti-pdf.pdf",
+				"text": "työntekijälähtöisen kulttuurin luotsaamisen oppaaseen."
+			}
+		},
+		"green_border_5": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_7": "Oman työn johtaminen",
+		"paragraph_9": {
+			"id_1": "Oman työn johtaminen tarkoittaa esimerkiksi sitä, että laadit aikatauluja työllesi, mietit, mistä pienemmistä tehtävistä isot työkokonaisuudet koostuvat, ja laitat tehtäviä tärkeysjärjestykseen. Siihen kuuluu myös, että palkitset itseäsi tehdyistä töistä. Pidä huolta omasta työkyvystäsi siten, että panostat myös vapaa-ajan viettoon."
+		},
+		"paragraph_10": {
+			"id_1": "Esimerkiksi",
+			"id_2": {
+				"link": "https://www.ttl.fi/yrittajanaisen-kasvukirja/",
+				"text": "Yrittäjänaisen kasvukirjassa"
+			},
+			"id_3": "on työkaluja oman työn johtamiseen niin ajanhallinnan kuin tavoitteiden asettamisen näkökulmista. Kirja sopii erinomaisesti myös miehille!"
+		},
+		"paragraph_11": {
+			"id_1": "Älä kuitenkaan jää yksin yrityksesi kanssa. Itsensä johtaminen vaatii vahvoja tukea ja turvaverkkoja taakseen. Tutustu Mieli – Suomen Mielenterveys ry:n",
+			"id_2": {
+				"link": "https://mieli.fi/materiaalit-ja-koulutukset/tietoa-mielenterveyden-vahvistamisesta/tyoelamanmielenterveys/mieli-tyossa-palvelut/yrittajakilta/",
+				"text": "yrittäjän hyvinvointityöhön"
+			},
+			"id_3": "ja ole tarvittaessa yhteydessä",
+			"id_4": {
+				"link": "https://www.mielenterveysseurat.fi/yrittajankriisikeskus/",
+				"text": "Yrittäjän kriisikeskukseen."
+			},
+			"id_5": "Yrityskummit tarjoavat myös",
+			"id_6": {
+				"link": "https://www.yrityskummit.fi/fi/etusivu",
+				"text": "sparrausta ja mentorointia."
+			}
+		},
+		"green_border_6": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+
+		"links": {
+			"title": "Lisää osaamiskartoituksesta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän osaamiskartoitukseen",
+					"source": "skills"
+				},
+				{
+					"navigateTo": "KnowHowMappingScreen",
+					"buttonText": "Lue lisää osaamiskartoituksesta"
+				}
+			]
+		}
+	}
+}

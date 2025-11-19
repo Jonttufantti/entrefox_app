@@ -1,0 +1,38 @@
+{
+	"form_done_on": "You have had a development discussion",
+	"go_back": "Go back",
+	"previous": "Previous",
+	"im_ready": "I'm ready.",
+	"next": "Next",
+	"download_pdf": "Download PDF",
+	"end_form": "End survey",
+	"answer_all": "Please answer every question",
+	"executed_in_entrefox": "Implemented in the EntreFox project 2021",
+	"add_new_objective": "Add new goal",
+	"delete_new_objective": "Delete latest goal",
+	"give_date": "Enter date",
+	"wrong_date": "Incorrect date",
+	"idk_date": "I don't know the exact date",
+	"no_date": "I don't want to set a date",
+	"summary": "Conclusion",
+
+	"alert": "Alert!",
+	"over_24": "The sum of hours is already 24!",
+	"read_more": "Read more",
+
+	"months": [
+		"January",
+		"February",
+		"March",
+		"April",
+		"May",
+		"June",
+		"July",
+		"August",
+		"September",
+		"October",
+		"November",
+		"December"
+	],
+	"shortDays": ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"]
+}

@@ -1,0 +1,191 @@
+{
+	"main_screen": {
+		"image_1": "TimeImage1",
+		"id_1": "Entrepreneur!",
+		"paragraph_1": {
+			"id_1": "Do you feel like you're always in a hurry? Do you feel like you don’t have enough time to do what you want to do or should do? Are you feeling inadequate?\n\n",
+			"id_2": "Good time management affects your well-being at work, promotes the achievement of sufficient results, and helps you manage the different areas of your business. In the video, we go through the entrepreneur's time management - come and listen!\n\n",
+			"id_3": "Then estimate how you spend your time at present and set change goals with our tool."
+		},
+		"video_1": "",
+		"image_2": "TimeImage3",
+		"links": {
+			"title": "Read more about time management",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Go to the Entrepreneur's Time Management Assessment Tool",
+					"source": "time"
+				},
+				{
+					"navigateTo": "WeekdayTimeManagementScreen",
+					"buttonText": "Learn more about everyday time management"
+				},
+				{
+					"navigateTo": "ExtendedTimeManagementScreen",
+					"buttonText": "Read more about Long-term time management planning"
+				}
+			]
+		}
+	},
+	"extended_screen": {
+		"image_1": "TimeImage13",
+		"paragraph_1": {
+			"id_1": "Both the long-term and short-term time management is about the same thing: the relationship between existing time resources and necessities of life, personal goals and important issues. In the long run, clarify the goals that are relevant to you. Long-term time planning is merciful: once future goals have been set and they remain clear in your mind, you can relax at times."
+		},
+		"image_2": "TimeImage10",
+		"image_3": "TimeImage11",
+		"image_4": "TimeImage12",
+
+		"green_border_1": {
+			"id_1": {
+				"type": "bold",
+				"text": "Practical tips"
+			},
+			"id_2": "Find out what is important in your life and decide what you want to invest in the long term.",
+			"id_3": "Set milestones, for example, every six months, so that you can track your progress step by step and change the course if necessary.",
+			"id_4": "Along the way, the goals are often shaped and the means for achieving them change. Praise and encourage yourself with every step."
+		},
+		"green_border_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Useful links"
+			},
+			"id_2": {
+				"text": "Kasvukirja",
+				"link": "https://www.julkari.fi/handle/10024/137713"
+			},
+			"id_3": "auttaa jäsentämään ajatuksia ja kurottamaan kohti tavoitteita omat voimavarat tunnistaen ja huomioiden."
+		},
+		"links": {
+			"title": "Read more about time management",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Go to the Entrepreneur's Time Management Assessment Tool",
+					"source": "time"
+				},
+				{
+					"navigateTo": "WeekdayTimeManagementScreen",
+					"buttonText": "Learn more about everyday time management"
+				}
+			]
+		}
+	},
+	"extended_screen_2": {
+		"image_1": "TimeImage2",
+		"paragraph_1": {
+			"id_1": "At times, managing everyday time is challenging, and balancing work, rest and other times causes pressure and exhaustion.\n\n",
+			"id_2": "Time management is easier when you prioritise, schedule and plan your work in the calendar. The task list alone makes it difficult to perceive the amount of time required for each task, which makes overall time management more difficult.\n\n",
+			"id_3": "We have compiled a four-point task list for everyday work time management, which, when used weekly, saves you time and improves the manageability of your work.\n\n",
+			"id_4": "You can find links at the bottom of the page that will provide help for your everyday time management."
+		},
+		"image_2": "TimeImage9",
+		"image_3": "TimeImage5",
+
+		"id_1": "At the end of each week:",
+		"paragraph_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "1. Classify"
+			},
+			"id_2": "Fill in the Eisenhower matrix of the next week's work as shown in the figure below. You can also make a matrix on paper or download a matrix as a Word document from the tips on the page."
+		},
+		"image_4": "TimeImage4",
+
+		"paragraph_3": {
+			"id_1": {
+				"type": "bold",
+				"text": "2. Prioritise and estimate duration"
+			},
+			"id_2": "When tasks are divided according to the Eisenhower matrix, it is easier to focus on important and urgent jobs. Consider which tasks are most important and start with them. After prioritising the work, estimate the duration of the various tasks. This makes it easier to schedule your work in the calendar.\n\n",
+			"id_3": "Only do one task at a time. It speeds up the completion of tasks. Focusing also increases the sense of work management - interruptions and multitasking are less effective. However, interruptions cannot always be avoided. Try to create an environment for concentration. For example, working with the Pomodoro technique seeks to simultaneously find the best possible level of concentration and productivity."
+		},
+		"image_5": "TimeImage7",
+		"paragraph_4": {
+			"id_1": {
+				"type": "bold",
+				"text": "3. Create a schedule"
+			},
+			"id_2": "Schedule your work and appointments. List the tasks to be performed during the next working week. Scheduling work is like assembling a puzzle. Once the urgency and duration of the work is known, it is easy to put the work together in the next week's calendar.\n\n",
+			"id_3": "Keeping your calendar up to date helps you manage your workload. Also take into account possible transitions from one location to another.\n\n",
+			"id_4": "When scheduling, it is important to take into account the total time of the work: you can get a lot done if you work from dusk till dawn, but this usually isn’t pleasant in the long run. In addition, the Eisenhower matrix can also be used to schedule for a longer period of time tasks that need to be completed at certain times.\n\n"
+		},
+		"image_6": "TimeImage8",
+		"green_border_1": {
+			"id_1": "Also plan breaks for your working day. Regular food breaks are important and keep you alert as long as the meals are not too heavy. It is a good idea to reserve time for recurring breaks in the working day. Breaks for exercise and other physical activity during the working day also support well-being and health. Take advantage of off-peak times in the gym, for example, whenever your work situation permits this. We have collected",
+			"id_2": {
+				"text": "tips for maintaining and developing your health fitness.",
+				"link": "https://www.entrefox.fi/terveyskunto-ja-sen-kehittaminen/"
+			}
+		},
+
+		"paragraph_5": {
+			"id_1": {
+				"type": "bold",
+				"text": "4. Be flexible"
+			},
+			"id_2": "Once the next week's work has been scheduled in the calendar, build flexibility in the calendar. This is done by colour-coding the calendar for mobile and non-mobile jobs. For example, agreed meetings and customer meetings are not usually flexible; they should be handled at the agreed time. Certain paperwork needs to be completed at a specific time. On the other hand, some paperwork can also be rescheduled if necessary. Flexible tasks should be colour-coded differently than non-flexible jobs. If new tasks arise during the week, it is easier to find a suitable time slot for them in the calendar."
+		},
+		"image_7": "TimeImage7",
+		"green_border_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Practical tips"
+			},
+			"id_2": "as a Word document (in Finnish)",
+			"id_3": {
+				"text": "Eisenhower matrix",
+				"link": "https://www.entrefox.fi/terveyskunto-ja-sen-kehittaminen/"
+			},
+			"id_4": "Our blog text",
+			"id_5": {
+				"text": "There’s time (in Finnish)",
+				"link": "https://www.entrefox.fi/blogit/kylla-aikaa-on/"
+			}
+		},
+		"green_border_3": {
+			"id_1": {
+				"type": "bold",
+				"text": "Useful links"
+			},
+			"id_2": "Further information on the ",
+			"id_3": {
+				"text": "Eisenhower matrix (in Finnish)",
+				"link": "https://duunitori.fi/tyoelama/eisenhowerin-matriisi"
+			},
+			"id_4": {
+				"text": "Digital versions",
+				"link": "https://www.eisenhower.me/"
+			},
+			"id_5": "of the Eisenhower matrix",
+			"id_6": "Digital versions ",
+			"id_7": {
+				"text": "Pomodoro (in Finnish)",
+				"link": "https://www.koulutus.fi/artikkelit/pomodoro-tekniikka-on-toimiva-ajanhallintamenetelma-17172"
+			},
+			"id_8": "Finnish Institute of Occupational Health's tool,",
+			"id_9": {
+				"text": "Focus Clock (in Finnish)",
+				"link": "https://www.ttl.fi/fokuskello/"
+			}
+		},
+		"links": {
+			"title": "Read more about time management",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Go to the Entrepreneur's Time Management Assessment Tool",
+					"source": "time"
+				},
+				{
+					"navigateTo": "ExtendedTimeManagementScreen",
+					"buttonText": "Read more about Long-term time management planning"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,38 @@
+{
+	"main_screen": {
+		"image_1": "DevelopImage1",
+		"id_1": "Tervetuloa yrittäjän kehityskeskusteluun!",
+		"paragraph_1": {
+			"id_1": "Työstämme EntreFox-hankkeessa +55-vuotiaille yrittäjille kehityskeskustelua, joka antaa työkaluja, vinkkejä ja ratkaisuja oman osaamisen, ajanhallinnan ja hyvinvoinnin seuraamiseen ja kehittämiseen. Kehityskeskustelun ajatus on lähtenyt liikkeelle hankkeemme aikana käydyistä keskusteluista kohderyhmän yrittäjien kanssa. Keskusteluissa on noussut esiin muun muassa tarvetta pysähtyä pohtimaan oman osaamisen tasoa ja mahdollisia kehityskohteita, kuten myös omaa jaksamista ja hyvinvointia.\n\n Sijoita itseesi – käy kehityskeskustelu jo tänään!"
+		},
+		"image_2": "DevelopImage2",
+		"image_3": "DevelopImage3",
+		"video_1": "https://www.youtube.com/watch?v=Oc1yYyAbTnk",
+		"links": {
+			"title": "Lisää kehityskeskustelusta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Aloita kehityskeskustelu",
+					"source": "develop"
+				},
+				{
+					"stack": "TimeStack",
+					"navigateTo": "TimeManagementScreen",
+					"buttonText": "Lue lisää ajanhallinnasta"
+				},
+				{
+					"stack": "HealthStack",
+					"navigateTo": "HealthConditionScreen",
+					"buttonText": "Lue lisää terveyskunnosta"
+				},
+				{
+					"stack": "SkillsStack",
+					"navigateTo": "KnowHowMappingScreen",
+					"buttonText": "Lue lisää osaamiskartoituksesta"
+				}
+			]
+		}
+	}
+}

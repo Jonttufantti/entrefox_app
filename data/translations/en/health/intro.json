@@ -1,0 +1,198 @@
+{
+	"main_screen": {
+		"image_1": "HealthImage8",
+		"id_1": "Health fitness",
+		"paragraph_1": {
+			"id_1": "Health fitness supports well-being and coping at work. With sufficient health fitness, we manage our everyday activities without tiring ourselves excessively, while poor fitness exposes us to illnesses and restrictions. Physical activity can be described as a precision weapon that can be used to prevent and treat symptoms or illness, and with correct dosing it can have an beneficial effect on nearly all body functions. Physical activity is also linked to good stress management, whereas lack of exercise often leads to poor sleep quality and daily fatigue."
+		},
+		"image_2": "HealthImage3",
+
+		"links": {
+			"title": "Read more about health management",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän terveyskunnonkyselyyn",
+					"source": "health"
+				},
+				{
+					"navigateTo": "ExtendedHealthConditionDevelopmentScreen",
+					"buttonText": "Lue lisää terveyskunnosta"
+				}
+			]
+		}
+	},
+	"extended_screen": {
+		"image_1": "HealthImage1",
+		"id_1": "Four dimensions of health fitness",
+		"paragraph_1": {
+			"id_1": "The health fitness term covers the connection between physical fitness, physical exercise and health as a comprehensive starting point that takes into account the health and functional capacity of everyday life. The material on the page utilises the information provided by the UKK Institute and Current Care recommendations for physical activity."
+		},
+		"image_2": "HealthImage2",
+		"paragraph_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Endurance fitness"
+			},
+			"id_2": "Endurance fitness is the foundation of health fitness. For example, walking, running, swimming and various ball games are forms of endurance exercise. However, endurance can also be developed through everyday exercise, such as walking or cycling to work, or by opting for stairs instead of lifts. During endurance exercise, breathing becomes more frequent, the heart rate increases, and the blood flow and blood pressure of the muscles increase.",
+			"id_3": "The sustainability indicator is the maximum oxygen uptake capacity VO2max, which describes the respiratory and circulatory system's ability to transport oxygen and the muscles' ability to use it for energy production in the maximum performance. Sustainability is often also important in terms of ability to work, especially in physically demanding jobs. Regular physical activity can prevent many illnesses and problems that threaten and weaken the functional capacity and the ability to work."
+		},
+		"image_3": "HealthImage6",
+		"paragraph_3": {
+			"id_1": {
+				"type": "bold",
+				"text": "Musculoskeletal fitness"
+			},
+			"id_2": "Muscle strength and endurance, strength and flexibility of the skeletal system are included in the fitness of the musculoskeletal system. Muscle strength is an important factor in the health and general functional capacity of various joints, and muscle strength and endurance play an important role, especially in physically demanding work. Physical activities that develop muscle strength and endurance include gym exercise, gymnastics and skiing. Shovelling snow, strenuous gardening and thorough house cleaning also develop muscle strength and muscle resistance.",
+			"id_3": "Together with muscular strength and endurance, strong bones form part of the good foundation of the musculoskeletal system. Exercise can be used to strain and thus strengthen bones in order to prevent the deterioration of bones as they age. Various forms of physical activity, strength training and running that include jumps and changes of direction, as well as a brisk walk, put strain on the bones and strengthen them.",
+			"id_4": "In addition to physical activity, it is also important to conduct mobility training, which reduces muscle stiffness and increases flexibility. Mobility training can be included, for example, in warm-up exercises. When regularly carried out, mobility training and stretching improve joint mobility and the stretching of muscles and other tissues. Broomstick exercises, home gymnastics, yoga and dance are examples of forms of physical activity that increase mobility."
+		},
+		"image_4": "HealthImage4",
+		"paragraph_4": {
+			"id_1": {
+				"type": "bold",
+				"text": "Motive fitness"
+			},
+			"id_2": "Motive fitness includes balance, agility, coordination and position and movement control. Motive fitness skills are often learned during childhood through versatile exercise and physical activity, but balance and body control can and should be practised throughout life. For example, back problems can be caused by poor motive fitness. There are many sports that develop motive fitness. These include ball and bat games, yoga and Pilates, skiing, skating and roller skating, off-road walking and golf."
+		},
+		"image_5": "HealthImage7",
+		"paragraph_5": {
+			"id_1": {
+				"type": "bold",
+				"text": "Body composition"
+			},
+			"id_2": "The body consists of various ingredients, and the composition of the body indicates their distribution in relation to each other. When measuring body composition, the aim is usually to assess the body's muscle mass, fat mass and bones. The body mass is typically further divided into fat mass and non-fat mass. The fat mass of a woman with normal weight is about 25% and that of a man with normal weight about 15%.",
+			"id_3": "Excessive fat mass can have a negative effect on health, as it increases the risk of many diseases, for example. However, physical fitness also plays a major role in the magnitude of the risk. Exercise helps preserve bone and muscle mass and improves body composition by reducing and preventing excessive fatty tissue formation."
+		},
+		"image_6": "HealthImage5",
+		"paragraph_6": {
+			"id_1": {
+				"type": "bold",
+				"text": "SOURCES"
+			},
+			"id_2": "UKK Institute materials",
+			"id_3": "Heiskanen, J., Kärkkäinen, O-P., Hakonen, H., Lindholm, H., Eklund, J., Tammelin, T. and Havas, E. Suomalaisen työikäisen kestävyyskunto (Health fitness of Finnish working-age population). 2011. Current status and forecasts. Publications on physical activity and public health 247.",
+			"id_4": "Current care recommendation Physical activity. 2016."
+		},
+		"green_border_1": {
+			"id_1": {
+				"type": "bold",
+				"text": "Practical tips"
+			},
+			"id_2": {
+				"link": "https://selkakanava.fi/selkaliitto/liikkeen-liikkumisen-ja-liikunnan-lisaaminen/tilaa-maksuton-taukojumppamuistutus",
+				"text": "Order a free workplace workout reminder"
+			},
+			"id_3": {
+				"link": "https://www.youtube.com/watch?v=3gGpRiV09uU",
+				"text": "Easy 8-step workplace workout"
+			},
+			"id_4": {
+				"link": "https://www.youtube.com/watch?v=ghq9IynBiQA",
+				"text": "Half-hour body weight workout"
+			},
+			"id_5": {
+				"link": "https://www.youtube.com/watch?v=qaQP3N0dZwM",
+				"text": "Half-hour stretching video to improve mobility"
+			},
+			"id_6": {
+				"link": "https://ukkinstituutti.fi/liikkuminen/vinkkeja-liikkumiseen/lihasvoima-ja-tasapainojumppaa/",
+				"text": "Tips and videos for exercising muscle strength and balance"
+			},
+			"id_7": {
+				"link": "https://radiosun.fi/2020/01/08/sun-teemaviikot-liikkuminen-ja-hyvinvointi-liikkumisen-suositukset-aikuisvaestolle/",
+				"text": "Radio SUN podcast Liikkuminen ja hyvinvointi – Liikkumisen suositukset aikuisväestölle (Mobility and Well-being - recommendations for mobility for adults)"
+			},
+			"id_8": "Mobile apps for monitoring your health:",
+			"id_9": {
+				"link_android": "https://play.google.com/store/apps/details?id=com.stt.android&hl=fi&gl=US",
+				"link_iphone": "https://apps.apple.com/fi/app/sports-tracker-for-all-sports/id426684873?l=fi",
+				"text": "Sports Tracker"
+			},
+			"id_10": {
+				"link_android": "https://play.google.com/store/apps/details?id=com.google.android.apps.fitness&hl=fi&gl=US",
+				"link_iphone": "https://apps.apple.com/us/app/google-fit-activity-tracker/id1433864494",
+				"text": "Google Fit"
+			},
+			"id_11": {
+				"link_android": "https://play.google.com/store/apps/details?id=fi.trainerit.android&hl=fi&gl=US",
+				"link_iphone": "https://apps.apple.com/fi/app/syke-tribe/id971123784?l=fi",
+				"text": "SYKE Tribe"
+			}
+		},
+		"green_border_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Useful links"
+			},
+			"id_2": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/liikehallinta/",
+				"text": "Read more about motion management"
+			},
+			"id_3": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/liikkuvuus/",
+				"text": "Explore mobility"
+			},
+			"id_4": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/lihasvoima-ja-lihaskestavyys/",
+				"text": "More information about muscle strength"
+			},
+			"id_5": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/luuston-lujuus/",
+				"text": "Read more about bone strength"
+			},
+			"id_6": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/kehon-koostumus/",
+				"text": "Further information on body composition"
+			},
+			"id_7": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/kestavyyskunto/",
+				"text": "More information on endurance fitness"
+			},
+			"id_9": {
+				"id_1": "Read about nutrition and its subclasses on the",
+				"id_2": {
+					"link": "https://fineli.fi/fineli/fi/index",
+					"text": "Fineli website"
+				},
+				"id_3": "(National Food Composition Database), ",
+				"id_4": {
+					"link": "https://thl.fi/fi/web/elintavat-ja-ravitsemus",
+					"text": "the Finnish Institute for Health and Welfare website"
+				},
+				"id_5": "and the Finnish Consumer Association's",
+				"id_6": {
+					"link": "https://syohyvaa.fi/",
+					"text": "Syö hyvää project website (in Finnish)."
+				}
+			},
+			"id_10": {
+				"id_1": "You can read about sleep and recovery on the",
+				"id_2": {
+					"link": "https://www.ttl.fi/teemat/tyohyvinvointi-ja-tyokyky/elintavat/uni-ja-palautuminen",
+					"text": "website of the Finnish Institute of Occupational Health"
+				},
+				"id_3": "and",
+				"id_4": {
+					"link": "https://mieli.fi/vahvista-mielenterveyttasi/mielenterveys-ja-arjen-taidot/palauttava-uni/",
+					"text": "the website of MIELI Ry."
+				}
+			}
+		},
+		"links": {
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Go to the health fitness tool",
+					"source": "health"
+				},
+				{
+					"navigateTo": "HealthConditionScreen",
+					"buttonText": "Read more about health fitness"
+				}
+			]
+		}
+	}
+}

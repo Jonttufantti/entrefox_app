@@ -1,0 +1,1133 @@
+{
+	"questions": [
+		{
+			"id": 1,
+			"questions": [
+				{
+					"title": "Consider your professional competence. Professional competence refers to the core competence that is the foundation of your company.",
+					"description": "My most important professional competence is... Or you can think about: \n In what kinds of issues do people turn to you?\n What do you get praise for?\n What do you know a lot about?\n What are you good at?",
+					"fields": [
+						{
+							"text": "",
+							"id": 0
+						}
+					],
+					"type": "text",
+					"id": 1
+				},
+				{
+					"description": "What professional competence do I want to develop?",
+					"fields": [
+						{
+							"text": "",
+							"id": 0
+						}
+					],
+					"type": "text",
+					"id": 2
+				}
+			]
+		},
+		{
+			"id": 2,
+			"questions": [
+				{
+					"title": "Sales and marketing competence",
+					"description": "Marketing is used to keep in touch with both current and future customers. A successful sale reassures your current customers that it is beneficial to continue to do business with you. By answering the questions in this section, you can survey your sales and marketing skills.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Customer insight",
+					"choices": [
+						{
+							"text": "I collect information about my customers' wishes and modify my offering accordingly.",
+							"id": 1
+						},
+						{
+							"text": "I collect customer feedback and know why customers value my product or service.",
+							"id": 2
+						},
+						{
+							"text": "I know what kinds of customers are interested in my product or service.",
+							"id": 3
+						},
+						{
+							"text": "I do not know who is interested in my product or service.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Sales competence",
+					"choices": [
+						{
+							"text": "I can listen and serve various customers so well that everyone feels satisfied.",
+							"id": 1
+						},
+						{
+							"text": "I understand the importance of emotions, reason and customer benefit in sales.",
+							"id": 2
+						},
+						{
+							"text": "I know my product or service so well that I can tell the customer about it.",
+							"id": 3
+						},
+						{
+							"text": "I need more sales expertise.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Keeping in touch with existing customers",
+					"choices": [
+						{
+							"text": "I keep in touch with my existing customers to benefit both my company and my customers.",
+							"id": 1
+						},
+						{
+							"text": "I have found effective ways of communicating with my customers.",
+							"id": 2
+						},
+						{
+							"text": "I know who my clients are and how to reach them.",
+							"id": 3
+						},
+						{
+							"text": "I don't know how I can actively communicate with my customers.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Marketing planning",
+					"choices": [
+						{
+							"text": "I can monitor and measure the targeting of marketing and know how much effort one sales transaction requires.",
+							"id": 1
+						},
+						{
+							"text": "I can target and schedule marketing to the right customers.",
+							"id": 2
+						},
+						{
+							"text": "I know who are my current and potential future customers I wish to reach with marketing.",
+							"id": 3
+						},
+						{
+							"text": "My company does not have a marketing plan and/or I don’t know how to draft one.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Marketing channels",
+					"choices": [
+						{
+							"text": "I use various types of marketplace channels in an agile manner to reach my different customers.",
+							"id": 1
+						},
+						{
+							"text": "I can reach customers through the channels they use.",
+							"id": 2
+						},
+						{
+							"text": "I know which channels are suitable for marketing my product or service.",
+							"id": 3
+						},
+						{
+							"text": "I need more information about marketing channels.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Social media in marketing and sales",
+					"choices": [
+						{
+							"text": "I use social media in a goal-oriented manner to distribute content related to my company and strengthen the brand.",
+							"id": 1
+						},
+						{
+							"text": "I know how my company should be visible on social media.",
+							"id": 2
+						},
+						{
+							"text": "I know which social media channels are relevant to my company.",
+							"id": 3
+						},
+						{
+							"text": "I do not know what the benefits and disadvantages of using social media would be for my company.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Competitor understanding",
+					"choices": [
+						{
+							"text": "I can make use of my company's strengths and co-operate well with my competitors.",
+							"id": 1
+						},
+						{
+							"text": "I know the strengths of my company and how my company stands out from its competitors.",
+							"id": 2
+						},
+						{
+							"text": "I know who works in my field and in my region and who I compete with for the same customers.",
+							"id": 3
+						},
+						{
+							"text": "I need better information about how my product or service differs from my competitors.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				},
+				{
+					"title": "Image, awareness and reputation (brand competence)",
+					"choices": [
+						{
+							"text": "I can build my brand: I make choices to make my company reliable and attractive to my customers.",
+							"id": 1
+						},
+						{
+							"text": "I understand what kind of customer experience the customer appreciates when dealing with my company.",
+							"id": 2
+						},
+						{
+							"text": "I know what kind of a brand I'm working towards.",
+							"id": 3
+						},
+						{
+							"text": "I don't know how to build a brand for my company.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				}
+			]
+		},
+		{
+			"id": 3,
+			"questions": [
+				{
+					"title": "Financial competence",
+					"description": "For many small entrepreneurs, entrepreneurship is an opportunity to do work that is meaningful to themselves and customers. At the same time, entrepreneurs employ themselves and possibly others. This is facilitated by the company's key figures and financial planning.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Accounting",
+					"choices": [
+						{
+							"text": "I analyse and plan my company's operations through accounting, reporting and financial statements.",
+							"id": 1
+						},
+						{
+							"text": "I use accounting information to monitor the finances of my business.",
+							"id": 2
+						},
+						{
+							"text": "I know my statutory obligations in accounting. These include a tax return, the submission of financial statements to the Finnish Patent and Registration Office and employer obligations.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on accounting.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Financial indicators",
+					"choices": [
+						{
+							"text": "I use financial indicators to analyse and compare my company's performance.",
+							"id": 1
+						},
+						{
+							"text": "I have a good idea of the financial situation of my company and the financial indicators associated with it. Cash flow refers to how much the company has to spend. Turnover refers to the company's income from the sale of products and services, minus value added tax. Sales margin refers to the company's turnover minus variable costs. Profit is the difference between the company's income and expenses. The equity ratio refers to the proportion of the company's assets financed by equity.",
+							"id": 2
+						},
+						{
+							"text": "I regularly monitor the cash status.",
+							"id": 3
+						},
+						{
+							"text": "The economic indicators are unfamiliar to me.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Budgeting",
+					"choices": [
+						{
+							"text": "I predict my company's operations by means of budgeting, for example, per product or customer group.",
+							"id": 1
+						},
+						{
+							"text": "I prepare a budget for my company and monitor its implementation.",
+							"id": 2
+						},
+						{
+							"text": "I am familiar with the basics of budgeting, i.e. I can estimate my company's income and expenses.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on budgeting.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Digital financial administration",
+					"choices": [
+						{
+							"text": "I plan and monitor the company’s finances using electronic financial management systems and artificial intelligence.",
+							"id": 1
+						},
+						{
+							"text": "I use functional digital financial information systems for invoicing, posting, ledger, cash management or payroll.",
+							"id": 2
+						},
+						{
+							"text": "I know what kinds of digital tools I could make use of in the financial administration of my company and have tried a few.",
+							"id": 3
+						},
+						{
+							"text": "I need information about using digital tools in financial administration.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Taxation",
+					"choices": [
+						{
+							"text": "I know how to optimise my company's taxation.",
+							"id": 1
+						},
+						{
+							"text": "I can plan my company's taxation proactively so that my company can pay the taxes on time and there are sufficient funds.",
+							"id": 2
+						},
+						{
+							"text": "I know the taxes that are relevant to my company (including value-added tax, prepayments, customs duties, employer's declarations and fees).",
+							"id": 3
+						},
+						{
+							"text": "I need basic information on corporate taxation.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Financing",
+					"choices": [
+						{
+							"text": "I trust that in all situations I will find the most appropriate funding to secure the operations of my company.",
+							"id": 1
+						},
+						{
+							"text": "I know the procedures for planning and applying for corporate funding.",
+							"id": 2
+						},
+						{
+							"text": "I know where I could apply for more money for my company if I do not have enough internal funds. Internal funds refer to funding that exceeds the company's sales revenue after the expenditure has been deducted.",
+							"id": 3
+						},
+						{
+							"text": "I would like to know about funding.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Investments. Investment refers to, for example, investing money or time for starting or developing a business.",
+					"choices": [
+						{
+							"text": "My company's investments are realistic, successful and based on a long-term plan.",
+							"id": 1
+						},
+						{
+							"text": "I can assess the profitability and timeliness of an investment for my company.",
+							"id": 2
+						},
+						{
+							"text": "I have considered the need for various investments.",
+							"id": 3
+						},
+						{
+							"text": "I would like more tools for planning investments.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				}
+			]
+		},
+		{
+			"id": 4,
+			"questions": [
+				{
+					"title": "Legal competence",
+					"description": "In the Legal Competence section, you will review your company's agreements, how your company implements data protection and copyright laws, and how your company ensures security so that your and your customers' data is protected from potential security attacks.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Information security",
+					"choices": [
+						{
+							"text": "I regularly update my information security expertise and know how to prevent abuse using secure operating methods and information security tools.",
+							"id": 1
+						},
+						{
+							"text": "I know how to secure systems and their contents following instructions and how to reliably manage my passwords.",
+							"id": 2
+						},
+						{
+							"text": "I am familiar with general business security rules and guidelines.",
+							"id": 3
+						},
+						{
+							"text": "I am unsure about the information security of my company.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Customer data privacy. Data protection is a part of the constitution that legally safeguards the processing of personal data of individuals in organisations and companies.",
+					"choices": [
+						{
+							"text": "I can apply instructions on the data protection of customer data in different situations.",
+							"id": 1
+						},
+						{
+							"text": "I recognise risks related to the data protection of customer data and know how to prevent their realisation.",
+							"id": 2
+						},
+						{
+							"text": "I know the key data protection laws and guidelines related to customer information.",
+							"id": 3
+						},
+						{
+							"text": "I'm not sure if I follow the latest laws and guidelines on customer privacy in my business.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Rights of data subjects in the data protection register. A register of customers and their data that are protected by data protection maintained by the organisation, company, organisation or authority.",
+					"choices": [
+						{
+							"text": "I know what rights a person registered in my company's data protection register has and know how to fulfil my obligations as a controller.",
+							"id": 1
+						},
+						{
+							"text": "If necessary, I can implement the rights of a data subject.",
+							"id": 2
+						},
+						{
+							"text": "I know some of the rights of a data subject.",
+							"id": 3
+						},
+						{
+							"text": "I need more information about the rights of a data subject.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Copyright and license rules",
+					"choices": [
+						{
+							"text": "I can apply copyright and licensing rules in my field in different situations.",
+							"id": 1
+						},
+						{
+							"text": "I know how to comply with key copyright and licensing rules in my company.",
+							"id": 2
+						},
+						{
+							"text": "I know what copyright and licensing rules are like.",
+							"id": 3
+						},
+						{
+							"text": "I am not familiar with business copyrights and licensing rules.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Agreements and their preparation. General terms and conditions, i.e. YSEs, standard terms and conditions, which are drawn up for general use in different sectors to facilitate the creation of agreements.",
+					"choices": [
+						{
+							"text": "My company has several agreements for different situations and they have utilised both the general terms and conditions of my field and the individual terms and conditions applicable to my business activities.",
+							"id": 1
+						},
+						{
+							"text": "I have drawn up the most important contract templates for my company in general and am familiar with the general terms and conditions of my field.",
+							"id": 2
+						},
+						{
+							"text": "I have draft contract templates that apply to different purposes.",
+							"id": 3
+						},
+						{
+							"text": "I would like to hear more about various agreements and general terms and conditions.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				}
+			]
+		},
+		{
+			"id": 5,
+			"questions": [
+				{
+					"title": "Business development",
+					"description": "The world is changing, and companies must change with it. In this section, you will be able to consider different ways and areas of business development.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "From idea to service and product",
+					"choices": [
+						{
+							"text": "I can renew services and products in continuous interaction with the customer.",
+							"id": 1
+						},
+						{
+							"text": "I can renew my company's services and products.",
+							"id": 2
+						},
+						{
+							"text": "I have an idea of the need to develop my product or service at present.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on the development of services or products.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "My business model. The business model describes what the company does and what kinds of services it provides.",
+					"choices": [
+						{
+							"text": "I can develop my company's business models using the latest information and technology.",
+							"id": 1
+						},
+						{
+							"text": "If necessary, I can change my company's operating model or models.",
+							"id": 2
+						},
+						{
+							"text": "I am familiar with the key success factors of my business and alternative ways of getting my company to operate (pricing, distribution channels, marketing, etc.).",
+							"id": 3
+						},
+						{
+							"text": "I haven't thought about alternative business models.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Foresight and review of the operating environment",
+					"choices": [
+						{
+							"text": "I'm a pioneer in my field.",
+							"id": 1
+						},
+						{
+							"text": "I modify my company's operations based on my observations of the development in my field.",
+							"id": 2
+						},
+						{
+							"text": "I follow events and developments that are important to my company in my field, my city and the world.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on foresight and monitoring the operating environment.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Strategic thinking and strategy work",
+					"choices": [
+						{
+							"text": "My company's strategy brings value to customers by crystallising the key strengths and core competences of my company.",
+							"id": 1
+						},
+						{
+							"text": "Continuous strategy work helps my company clarify and communicate what my company does.",
+							"id": 2
+						},
+						{
+							"text": "I have a clear idea of what I want my company to do and choose my job accordingly.",
+							"id": 3
+						},
+						{
+							"text": "I would like to be able to make a good, constantly updated strategy.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Risk management",
+					"choices": [
+						{
+							"text": "I am prepared for identifiable risks.",
+							"id": 1
+						},
+						{
+							"text": "I have an assessment of the main risks to my business.",
+							"id": 2
+						},
+						{
+							"text": "I can imagine what kinds of undesirable events could take place that would hamper my business operations.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on risk anticipation.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Relinquishing the company",
+					"choices": [
+						{
+							"text": "I am well prepared to give up my company when it is time to do so.",
+							"id": 1
+						},
+						{
+							"text": "I have explored various options for giving up my company when it is time to do so.",
+							"id": 2
+						},
+						{
+							"text": "I am familiar with different options for giving up my company.",
+							"id": 3
+						},
+						{
+							"text": "I would like to know more about the options for giving up my business (such as selling or quitting a business).",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Networking skills",
+					"choices": [
+						{
+							"text": "I'm developing my business with my networks.",
+							"id": 1
+						},
+						{
+							"text": "I can create new contacts and make goal-oriented use of my existing networks as an entrepreneur.",
+							"id": 2
+						},
+						{
+							"text": "I have identified networks that are important for my business.",
+							"id": 3
+						},
+						{
+							"text": "I should network more.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				},
+				{
+					"title": "Environmental responsibility",
+					"choices": [
+						{
+							"text": "I constantly strive to find more environmentally friendly and energy-efficient solutions.",
+							"id": 1
+						},
+						{
+							"text": "I know the environmental impacts of my company and recognise the development needs of my company.",
+							"id": 2
+						},
+						{
+							"text": "I have familiarised myself to some extent with the themes of sustainable development and environmental responsibility.",
+							"id": 3
+						},
+						{
+							"text": "I would like to know how I could promote environmental issues in my business.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				},
+				{
+					"title": "Social and economic responsibility. Social and economic responsibility are part of responsible business. Social responsibility includes the well-being of personnel and good working conditions and operating practices. Financial responsibility includes ensuring the profitability and efficiency of business operations and managing risk management.",
+					"choices": [
+						{
+							"text": "I can act in such a way that my business also promotes general well-being.",
+							"id": 1
+						},
+						{
+							"text": "I have taken a few steps towards economically and socially responsible business.",
+							"id": 2
+						},
+						{
+							"text": "I have heard talk of corporate social and economic responsibility.",
+							"id": 3
+						},
+						{
+							"text": "I would like to know how I could promote economic and social responsibility in my business.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 9
+				},
+				{
+					"title": "Automation, robotics and artificial intelligence",
+					"choices": [
+						{
+							"text": "I actively develop my company using automation, robotics and/or artificial intelligence.",
+							"id": 1
+						},
+						{
+							"text": "I wonder how I could take advantage of these new technology opportunities to develop my business.",
+							"id": 2
+						},
+						{
+							"text": "I recognise how automation, robotisation and artificial intelligence affect my work and sector.",
+							"id": 3
+						},
+						{
+							"text": "I can't even imagine what opportunities automation, robotics and artificial intelligence could offer my company.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 10
+				}
+			]
+		},
+		{
+			"id": 6,
+			"questions": [
+				{
+					"title": "People management",
+					"description": "This section is intended for you if have trainees, hired employees, or if you are considering hiring the first employees for your company.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "All aboard!",
+					"choices": [
+						{
+							"text": "My company's success is based on our ability to combine the best expertise, professional skills, creativity, development ideas and customer understanding.",
+							"id": 1
+						},
+						{
+							"text": "I understand that everyone's expertise brings the team together and produces better results.",
+							"id": 2
+						},
+						{
+							"text": "I listen to ideas, give feedback and ask employees' opinions in everyday life.",
+							"id": 3
+						},
+						{
+							"text": "I would like to learn more about how I could involve people in reflecting on company issues.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Personnel planning",
+					"choices": [
+						{
+							"text": "The success of my company lies in the continuous development of shared work stages and working methods and the updating of people's competence.",
+							"id": 1
+						},
+						{
+							"text": "I have considered which personnel and expertise will help my company to succeed in the future and I have prepared for minor deviations.",
+							"id": 2
+						},
+						{
+							"text": "I can plan the staff's working hours, tasks and the skills required in them.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on personnel planning.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Well-being at work and the company's operating methods",
+					"choices": [
+						{
+							"text": "Our business is successful because our work community finds work meaningful and supports comprehensive life management.",
+							"id": 1
+						},
+						{
+							"text": "I can strengthen the well-being of my work community and staff. We openly discuss how we work together and how it affects our well-being.",
+							"id": 2
+						},
+						{
+							"text": "I know that feeling of safety, fairness, equal treatment, meaningful work tasks, opportunities for development in their work and good co-operation improve the well-being of the personnel.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on the development of well-being at work.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Occupational health and safety",
+					"choices": [
+						{
+							"text": "Our personnel feel safe to come to work and receive help and advice on occupational health and safety issues if they so wish.",
+							"id": 1
+						},
+						{
+							"text": "We regularly take care of risk assessment and anticipate problems and risks related to work ability together with the entire personnel.",
+							"id": 2
+						},
+						{
+							"text": "I have some information about occupational safety and health services.",
+							"id": 3
+						},
+						{
+							"text": "I would like information about the risks of our work, occupational safety and occupational health services.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Development discussion",
+					"choices": [
+						{
+							"text": "Development discussions/training discussions are a valuable way of obtaining information for the development of a company.",
+							"id": 1
+						},
+						{
+							"text": "In my company, everyone has the opportunity to receive coaching to develop their own work and competence.",
+							"id": 2
+						},
+						{
+							"text": "I know that it is a good idea to arrange regular stops for the development of each individual's own activities and for examining the operations of the company.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information about development discussions or other discussions.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Equality and non-discrimination",
+					"choices": [
+						{
+							"text": "I can promote equality and equitable treatment in my own activities, and I build the company's values on it.",
+							"id": 1
+						},
+						{
+							"text": "I can ensure that my company has good working conditions for everyone, regardless of age, gender, cultural background and political/religious belief.",
+							"id": 2
+						},
+						{
+							"text": "I know that, as an entrepreneur, I have a duty to treat my staff equally and to avoid discrimination on grounds such as age, gender, health, political or religious belief or birth.",
+							"id": 3
+						},
+						{
+							"text": "I would like more information on equality and non-discrimination.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Employer's rights and obligations",
+					"choices": [
+						{
+							"text": "I know how to comply with employer obligations.",
+							"id": 1
+						},
+						{
+							"text": "I am aware of the employer's statutory obligations under the Employment Contracts Act, the Working Hours Act, the Annual Holidays Act, the Occupational Health Care Act, the Occupational Safety and Health Act, etc., and any collective agreement concerning my field.",
+							"id": 2
+						},
+						{
+							"text": "I know some of the employer's rights and obligations.",
+							"id": 3
+						},
+						{
+							"text": "I need information about the employer's rights and obligations.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				}
+			]
+		},
+		{
+			"id": 7,
+			"questions": [
+				{
+					"title": "Managing your own work",
+					"description": "Management of your own work refers to the skills that the entrepreneur uses to consciously direct their activities to achieve their goals. It is about guiding yourself, taking responsibility, knowing yourself and influencing yourself.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Identification of competence",
+					"choices": [
+						{
+							"text": "I can build my business activities on my strengths.",
+							"id": 1
+						},
+						{
+							"text": "I understand how I can utilise my competence in my business activities.",
+							"id": 2
+						},
+						{
+							"text": "I recognise my own strengths and competences.",
+							"id": 3
+						},
+						{
+							"text": "I do not know my own strengths and competence.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Skills in motivating myself",
+					"choices": [
+						{
+							"text": "I can achieve the goals I have set for myself.",
+							"id": 1
+						},
+						{
+							"text": "I believe I can do what I need to do when I begin.",
+							"id": 2
+						},
+						{
+							"text": "I know what should be done.",
+							"id": 3
+						},
+						{
+							"text": "I don’t know how to motivate myself.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Need and means for developing your own competence",
+					"choices": [
+						{
+							"text": "I regularly examine my own needs to update knowledge and skills and develop my competence diversely.",
+							"id": 1
+						},
+						{
+							"text": "From time to time, I develop my competence by training or utilising the opportunities of on-the-job learning.",
+							"id": 2
+						},
+						{
+							"text": "I recognise the need for additional competence, but I do not know how to develop my competence.",
+							"id": 3
+						},
+						{
+							"text": "I do not feel any further training or other competence development is necessary.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Managing time and tasks",
+					"choices": [
+						{
+							"text": "My time management is so well under control that I have time to develop myself and my company.",
+							"id": 1
+						},
+						{
+							"text": "I can prioritise my work and assess my time use realistically.",
+							"id": 2
+						},
+						{
+							"text": "I know how my time is spent.",
+							"id": 3
+						},
+						{
+							"text": "I would like support in time management.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Stress management",
+					"choices": [
+						{
+							"text": "I manage stress by means of recovery and work modification that are suitable for me.",
+							"id": 1
+						},
+						{
+							"text": "I have tried different methods of stress management.",
+							"id": 2
+						},
+						{
+							"text": "I know some ways of managing stress.",
+							"id": 3
+						},
+						{
+							"text": "I can't control stress.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Problem solving",
+					"choices": [
+						{
+							"text": "I can make decisions when problems arise, after considering the consequences of different solutions.",
+							"id": 1
+						},
+						{
+							"text": "I usually find ways to discover solutions to the problems I encounter at work.",
+							"id": 2
+						},
+						{
+							"text": "I can usually identify the problems I have encountered in my work and their causes.",
+							"id": 3
+						},
+						{
+							"text": "Some things in the work seem so difficult to solve that the work comes to a halt.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Self-appreciation skills",
+					"choices": [
+						{
+							"text": "I appreciate myself as I am.",
+							"id": 1
+						},
+						{
+							"text": "I accept myself as I am.",
+							"id": 2
+						},
+						{
+							"text": "I know pretty well what kind of person I am.",
+							"id": 3
+						},
+						{
+							"text": "I don't know myself very well.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				},
+				{
+					"title": "Utilisation of services",
+					"choices": [
+						{
+							"text": "I can select high-quality service providers for tasks where I am not an expert.",
+							"id": 1
+						},
+						{
+							"text": "I can find the services I need if I want to.",
+							"id": 2
+						},
+						{
+							"text": "I know what I need help with.",
+							"id": 3
+						},
+						{
+							"text": "I don't buy services.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				}
+			]
+		}
+	]
+}

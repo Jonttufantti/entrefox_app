@@ -1,0 +1,355 @@
+{
+	"main_screen": {
+		"image_1": "SkillsImage1",
+
+		"paragraph_1": {
+			"id_1": "The entrepreneur's skills assessment is an awakening and encouraging self-assessment tool that allows the entrepreneur to identify areas of their expertise and receive tips for skill development."
+		},
+		"image_2": "SkillsImage4",
+
+		"paragraph_2": {
+			"id_1": "In addition to entrepreneurship, you're also an expert in a certain content or industry. Entrepreneurial expertise can be broadly divided into professional expertise and entrepreneurial expertise. This skills assessment pertains to entrepreneurial expertise, which includes the general skills, abilities, experiences, and qualities that your business requires. Remember that you can also purchase services – you don't need to know everything yourself."
+		},
+		"paragraph_3": {
+			"id_1": "The skills assessment consists of six essential areas of expertise for entrepreneurs. By clicking on a section title, you can directly navigate to the chosen area of expertise, or if you prefer, you can complete them all in sequence. It takes approximately five minutes to complete one section. If you complete all of them in sequence, allocate around half an hour. Each expertise area contains 5-10 skills or qualities for you to assess."
+		},
+
+		"id_1": {
+			"type": "bold",
+			"text": "The areas of expertise are:"
+		},
+		"id_2": "1. Sales and marketing expertise",
+		"id_3": "2. Financial expertise",
+		"id_4": "3. Legal expertise",
+		"id_5": "4. Business development",
+		"id_6": "5. People management",
+		"id_7": "6. Self-management",
+
+		"paragraph_5": {
+			"id_1": "Once you've assessed the desired areas of expertise, you will receive a summary of your answers. If you wish, you can save the response report as a PDF file. The response report also includes links and additional information for skill development. Your skills assessment responses remain on your own device and are not stored anywhere else."
+		},
+		"paragraph_6": {
+			"id_1": "The entrepreneur's skills assessment is based on the needs of entrepreneurs that emerged through collaboration with entrepreneurs participating in the EntreFox project. The development of the skills assessment has drawn upon previous tools for identifying skills, particularly the EU-level EntreComp: The Entrepreneurship Competence Framework, and the Competence Mapping produced in the Skills to Work project."
+		},
+		"links": {
+			"title": "More about the skills assessment",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Navigate to the entrepreneur's skills assessment",
+					"source": "skills"
+				},
+				{
+					"navigateTo": "KnowledgeAreasScreen",
+					"buttonText": "Explore useful ideas and tips in the six different areas of expertise for entrepreneurs"
+				}
+			]
+		}
+	},
+	"extended_screen": {
+		"image_1": "SkillsImage2",
+
+		"id_1": "Ideas and tips for skill development",
+		"paragraph_1": {
+			"id_1": "You can find reliable information on various aspects of business operations from the following websites:",
+			"id_2": {
+				"link": "https://www.yrittajat.fi/",
+				"text": "The website of Suomen Yrittäjät (Finnish Entrepreneurs"
+			},
+			"id_3": {
+				"link": "https://www.suomi.fi/yritykselle",
+				"text": "The Yritykselle (For Businesses) information hub on Suomi.fi"
+			}
+		},
+
+		"id_2": "Sales and Marketing Expertise",
+		"paragraph_2": {
+			"id_1": "Marketing might feel like pushiness, but it's a prerequisite for sales. Marketing can be done in various ways, such as utilizing different digital channels or creating content. You can find free advice for digital marketing online, for example, from MKollektiivi and Myynnin ja markkinoinnin ammattilaiset MMA",
+			"id_2": {
+				"link": "https://www.mkollektiivi.fi/aiheet/markkinointiopas",
+				"text": "video series."
+			}
+		},
+		"green_border_1": {
+			"id_1": {
+				"id_1": "Apua markkinoinnin suunnitteluun",
+				"id_2": {
+					"link": "https://www.yrittajat.fi/tietopankki/markkinointi-ja-myynti/markkinoinnin-muistilista/",
+					"text": "Suomen Yrittäjien markkinoinnin muistilistasta ja Zonerin blogista."
+				}
+			},
+			"id_2": {
+				"id_1": "Miten valita sopivat markkinointikanavat? Lue lisää",
+				"id_2": {
+					"link": "https://kubla.fi/blogi/markkinointikanavat-miten-valitsen-oikeat-2/",
+					"text": "Kublan blogista."
+				}
+			},
+			"id_3": {
+				"id_1": "Miten asiakasymmärrys rakentuu? Lue lisää",
+				"id_2": {
+					"link": "https://proinno.fi/blogi/miten-asiakasymmarrys-rakentuu-viisi-teesia-sen-kehittamiseen",
+					"text": "Proinnon blogista."
+				}
+			},
+			"id_4": {
+				"id_1": "Mistä brändin rakentamisessa on kysymys? Lue lisää",
+				"id_2": {
+					"link": "https://www.digimarkkinointi.fi/blogi/brandin-rakentaminen-mista-kysymys",
+					"text": "Suomen Digimarkkinoinnin blogista"
+				},
+				"id_3": "ja tsekkaa",
+				"id_4": {
+					"link": "https://www.blinkhelsinki.fi/blogi/8-vinkkia-brandin-rakentamiseen",
+					"text": "Blink Helsingin vinkit."
+				}
+			},
+			"id_5": {
+				"id_1": "Digitaaliset työkalut myynnissä ja markkinoinnissa, lue lisää",
+				"id_2": {
+					"link": "https://www.yrittajat.fi/tutkimukset/digitaalisuudella-on-merkittava-yhteys-pk-yritysten-menestykseen/",
+					"text": "digitaalisuuden merkityksestä pk-yritysten menestykseen"
+				},
+				"id_3": "ja",
+				"id_4": {
+					"link": "https://www.yrittajat.fi/uutiset/testaa-tietosi-tunnetko-nama-digitaalisen-markkinoinnin-termit/",
+					"text": "testaa tietosi digitaalisen markkinoinnin termeistä"
+				},
+				"id_5": "Suomen Yrittäjien blogista."
+			},
+			"id_6": {
+				"id_1": "Sosiaalinen media myynnissä ja markkinoinnissa, lue Duunitorin Yrittäjän oppaasta",
+				"id_2": {
+					"link": "https://duunitori.fi/tyoelama/yrittajanopas/ideasta-liiketoiminnaksi/yrityksen-markkinointi",
+					"text": "yrityksen markkinoinnista"
+				},
+				"id_3": "ja",
+				"id_4": {
+					"link": "https://duunitori.fi/tyoelama/yrittajanopas/ideasta-liiketoiminnaksi/yritys-some",
+					"text": "somemarkkinoinnista,"
+				},
+				"id_5": "somen hyödyistä yritykselle",
+				"id_6": {
+					"link": "https://www.digimarkkinointi.fi/blogi/sosiaalisen-median-hyodyt-yritykselle",
+					"text": "Suomen Digimarkkinoinnin blogista,"
+				},
+				"id_7": "ja kohdennetusta markkinointiviestinnästä",
+				"id_8": {
+					"link": "https://www.lamkpub.fi/2019/06/14/markkinoinnin-automaatio-kohdennettu-markkinointiviestinta-myynnin-tukena/",
+					"text": "LAMK:n julkaisusta."
+				}
+			},
+			"id_7": {
+				"id_1": "Mitä tarkoittaa sisältömarkkinointi? Lue lisää",
+				"id_2": {
+					"link": "https://genero.fi/palvelut/design-viestinta/sisaltomarkkinointi/",
+					"text": "Generon sivuilta."
+				}
+			}
+		},
+
+		"id_3": "Financial Expertise",
+		"paragraph_3": {
+			"id_1": "Financial expertise is a central building block of an entrepreneur's skills. For comprehensive information on financial skills, visit the websites of the Finnish Entrepreneurs and Suomi.fi service when you need to update your financial skills.",
+			"id_2": {
+				"link": "https://www.suomi.fi/yritykselle/talouden-hallinta-ja-verotus/yrityksen-taloushallinto",
+				"text": "Business Financial Management Knowledge Base"
+			},
+			"id_3": "can be found on Suomi.fi.",
+			"id_4": {
+				"link": "https://www.yrittajat.fi/tietopankki/verot-ja-talous/",
+				"text": "Tax Information"
+			},
+			"id_5": "and",
+			"id_6": {
+				"link": "https://www.yrittajat.fi/tietopankki/yrittajaksi-ryhtyminen/yrityksen-ostaminen-eli-omistajanvaihdos/arvon-maaritys/",
+				"text": "valuation of a company's worth"
+			},
+			"id_7": "is worth exploring in the materials provided by Finnish Entrepreneurs."
+		},
+		"green_border_2": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_4": "Legal Expertise",
+		"paragraph_4": {
+			"id_1": "How do I draft contracts for my business? And how do I implement laws related to data protection and copyrights? Is my company's data security up-to-date? You can find information from the Finnish Entrepreneurs' website about",
+			"id_2": {
+				"link": "https://www.yrittajat.fi/tietopankki/sopimukset-ja-oikeudet/",
+				"text": "making contracts"
+			},
+			"id_3": "and",
+			"id_4": {
+				"link": "https://www.yrittajat.fi/tietopankki/sopimukset-ja-oikeudet/immateriaalioikeudet/tekijanoikeus/",
+				"text": "copyrights."
+			},
+			"id_5": "We recommend downloading",
+			"id_6": {
+				"link": "https://www.yrittajat.fi/oppaat/tekijanoikeuksien-abc-aloittavalle-yrittajalle/",
+				"text": "Copyrights ABC guide"
+			},
+			"id_7": "and",
+			"id_8": {
+				"link": "https://www.yrittajat.fi/oppaat/yrittajan-tietosuojaopas/",
+				"text": "data protection guide."
+			},
+			"id_9": "It's also a good idea to take a look at GDPR regulations",
+			"id_10": {
+				"link": "https://tietosuoja.fi/gdpr",
+				"text": "EU's data protection regulations."
+			},
+			"id_11": "If you need information about improving your company's data security, take a look at the",
+			"id_12": {
+				"link": "https://www.kyberturvallisuuskeskus.fi/sites/default/files/media/publication/Pienyritysten_kyberturvallisuusopas_9_2020.pdf",
+				"text": "Small Business Cybersecurity Guide"
+			},
+			"id_13": "and the Chamber of Commerce's",
+			"id_14": {
+				"link": "https://kauppakamari.fi/wp-content/uploads/2020/06/tietoturvaopas-yrityksille.pdf",
+				"text": "Data Security Guide for Businesses!"
+			}
+		},
+		"green_border_3": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_5": "Business Development",
+		"paragraph_5": {
+			"id_1": "Every entrepreneur should allocate time for business development. You can find tips from the Finnish Entrepreneurs' website for",
+			"id_2": {
+				"link": "https://www.yrittajat.fi/tietopankki/kasvu-ja-kehitys/tuote-ja-palvelukehitys/",
+				"text": "product and service development,"
+			},
+			"id_3": {
+				"link": "https://www.yrittajat.fi/tietopankki/yrittajaksi-ryhtyminen/liiketoimintasuunnitelma/",
+				"text": "creating a business plan,"
+			},
+			"id_4": "as well as enhancing your company's",
+			"id_5": {
+				"link": "https://www.yrittajat.fi/tietopankki/liiketoiminta/yritysvastuu/",
+				"text": "responsibility."
+			}
+		},
+		"paragraph_6": {
+			"id_1": "Different networks not only support you in your daily life but can also be an excellent place to seek help and support for business development.",
+			"id_2": {
+				"link": "https://www.ttl.fi/verkostot-pienyrittajan-tukena/",
+				"text": "\"Verkostot pienyrittäjän tukena\" -guide."
+			},
+			"id_3": "provides more information on this topic! Don't hesitate to get in touch with your nearest",
+			"id_4": {
+				"link": "https://uusyrityskeskus.fi/",
+				"text": "Enterprise Center"
+			},
+			"id_5": "and",
+			"id_6": {
+				"link": "https://www.ely-keskus.fi/yrityksen-kehittaminen",
+				"text": "TE Office's coordinated service network."
+			}
+		},
+
+		"green_border_4": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_6": "Management of people ",
+		"paragraph_7": {
+			"id_1": "If you have personnel in your company or are considering hiring employees, take a look at the obligations of acting as an employer. If you read only one guide, read",
+			"id_2": {
+				"link": "https://tyosuojelu.julkaisuverkossa.fi/opas_tyonantajuuteen/#/article/1/page/1",
+				"text": "the Guide to Being an Employer."
+			}
+		},
+		"paragraph_8": {
+			"id_1": "In addition to legal obligations, it's important to ensure that your team works together cohesively and that your company remains adaptable. Try the",
+			"id_2": {
+				"link": "https://www.jamk.fi/globalassets/tutkimus-ja-kehitys--research-and-development/tki-projektien-lohkot-ja-tiedostot/osaava-pk/tyokirja-finale-_saavutettava-nettiin.pdf",
+				"text": "\"Onnistutaan yhdessä!\" -workbook"
+			},
+			"id_3": "for tips and exercises, and explore",
+			"id_4": {
+				"link": "https://www.ttl.fi/wp-content/uploads/2017/01/johtotahti-pdf.pdf",
+				"text": "the guide to leading a employee-centered culture."
+			}
+		},
+		"green_border_5": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+		"id_7": "Managing Your Own Work",
+		"paragraph_9": {
+			"id_1": "Managing your own work means, for example, creating schedules for your tasks, breaking down larger workloads into smaller tasks, and prioritizing tasks by importance. It also involves rewarding yourself for completed tasks. Take care of your work capacity by investing in leisure time."
+		},
+		"paragraph_10": {
+			"id_1": "For example in",
+			"id_2": {
+				"link": "https://www.ttl.fi/yrittajanaisen-kasvukirja/",
+				"text": "\"Yrittäjänaisen kasvukirja\""
+			},
+			"id_3": "there are tools for managing your own work from both the perspectives of time management and goal setting. The book is also highly suitable for men!"
+		},
+		"paragraph_11": {
+			"id_1": "However, don't stay alone with your business. Self-management requires strong support and safety nets behind it. Explore Mieli – Suomen Mielenterveys ry's resources.",
+			"id_2": {
+				"link": "https://mieli.fi/materiaalit-ja-koulutukset/tietoa-mielenterveyden-vahvistamisesta/tyoelamanmielenterveys/mieli-tyossa-palvelut/yrittajakilta/",
+				"text": "entrepreneur's well-being work"
+			},
+			"id_3": "and don't hesitate to get in touch",
+			"id_4": {
+				"link": "https://www.mielenterveysseurat.fi/yrittajankriisikeskus/",
+				"text": "to the Entrepreneur's Crisis Center."
+			},
+			"id_5": "Business mentors also provide",
+			"id_6": {
+				"link": "https://www.yrityskummit.fi/fi/etusivu",
+				"text": "guidance and mentoring."
+			}
+		},
+		"green_border_6": {
+			"id_1": {
+				"id_1": "",
+				"id_2": {
+					"link": "",
+					"text": ""
+				}
+			}
+		},
+
+		"links": {
+			"title": "More about the skills assessment",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Proceed to the entrepreneur's skills assessment",
+					"source": "skills"
+				},
+				{
+					"navigateTo": "KnowHowMappingScreen",
+					"buttonText": "Read more about the skills assessment"
+				}
+			]
+		}
+	}
+}

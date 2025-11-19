@@ -1,0 +1,38 @@
+{
+	"answer_all": "Jokaiseen kysymykseen tulee vastata",
+	"go_back": "Palaa takaisin",
+	"previous": "Edellinen",
+	"im_ready": "Olen valmis",
+	"end_form": "Päätä kysely",
+	"download_pdf": "Lataa PDF",
+	"next": "Seuraava",
+	"executed_in_entrefox": "Toteutettu EntreFox hankkeessa 2021",
+	"form_done_on": "Olet käynyt kehityskeskustelun",
+	"add_new_objective": "Lisää uusi tavoite",
+	"delete_new_objective": "Poista uusin tavoite",
+	"give_date": "Syötä päivämäärä",
+	"wrong_date": "Väärä päivämäärä",
+	"idk_date": "En tiedä tarkkaa päivämäärää",
+	"no_date": "En halua asettaa päivämäärää",
+	"summary": "Yhteenveto",
+
+	"alert": "Huomio!",
+	"over_24": "Tuntien yhteismäärä on jo 24!",
+	"read_more": "Lue lisää",
+
+	"months": [
+		"Tammikuu",
+		"Helmikuu",
+		"Maaliskuu",
+		"Huhtikuu",
+		"Toukokuu",
+		"Kesäkuu",
+		"Heinäkuu",
+		"Elokuu",
+		"Syyskuu",
+		"Lokakuu",
+		"Marraskuu",
+		"Joulukuu"
+	],
+	"shortDays": ["Ma", "Ti", "Ke", "To", "Pe", "La", "Su"]
+}

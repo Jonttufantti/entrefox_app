@@ -1,0 +1,279 @@
+{
+	"summary": [
+		{
+			"id": 1,
+			"title": "Tietoisuus nykyhetkellä",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Arvioit voimavarojesi olevan yrittäjänä",
+							"answer": [3, 5]
+						},
+						{ "id": 2, "text": "ja voimavaroissa olevan", "answer": [3, 6] },
+						{
+							"id": 3,
+							"text": "suhteessa tulevaisuuden tarjoamiin vaatimuksiin ja mahdollisuuksiin."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "chart-bar",
+					"choices": [
+						{
+							"text": "Erinomaisella tasolla",
+							"id": 1
+						},
+						{
+							"text": "Hyvällä tasolla",
+							"id": 2
+						},
+						{
+							"text": "Riittävällä tasolla",
+							"id": 3
+						},
+						{
+							"text": "Kehitettävää on",
+							"id": 4
+						},
+						{
+							"text": "Heikolla tasolla",
+							"id": 5
+						}
+					],
+					"colors": [
+						{
+							"text": "Voimavarat nykyhetkellä",
+							"background": "#ffeb3b"
+						},
+						{
+							"text": "Voimavarat suhteessa tulevaisuuteen",
+							"background": "#cddc39"
+						}
+					],
+					"content": [
+						{ "id": 1, "answer": [3, 5] },
+						{ "id": 2, "answer": [3, 6] }
+					]
+				},
+				{
+					"id": 3,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Arvioit työkykysi olevan asteikolla 1-10 tasolla",
+							"answer": [3, 7]
+						},
+						{
+							"id": 2,
+							"text": "Yrittäjän on tärkeää pitää huolta yrityksen pyörittämisen lisäksi myös itsestään, sillä hyvinvoiva yritys lähtee hyvinvoivasta yrittäjästä. Olemme koonneet"
+						},
+						{
+							"id": 3,
+							"text": "tietoa terveyskunnosta,",
+							"link": "https://www.entrefox.fi/terveyskunto-ja-sen-kehittaminen/"
+						},
+						{
+							"id": 4,
+							"text": "käy halutessasi hakemassa vinkkejä hyvinvointisi kehittämiseen ja ylläpitämiseen."
+						}
+					]
+				},
+				{
+					"id": 4,
+					"type": "number-gauge",
+					"title": "Työkyky",
+					"content": [
+						{
+							"id": 1,
+							"answer": [3, 7]
+						}
+					]
+				},
+				{
+					"id": 5,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Arviosi mukaan työ, vapaa-aika ja lepo ovat tasapainossa elämässäsi",
+							"answer": [3, 8]
+						},
+						{ "id": 2, "text": "tavalla." },
+						{
+							"id": 3,
+							"answer": [3, 9],
+							"outcomes": [
+								"Hoidat työtehtäväsi sitä mukaa, kun niitä ilmestyy.",
+								"Teet töistäsi aikataulun, jota pyrit noudattamaan.",
+								"Suunnittelet ja priorisoit säännöllisesti työtehtäväsi keskittyen olennaiseen."
+							]
+						},
+						{
+							"id": 4,
+							"text": "Voit syventyä ajankäyttöösi ja tutustua vinkkeihimme"
+						},
+						{
+							"id": 5,
+							"text": "ajanhallinnan teemassa",
+							"link": "https://www.entrefox.fi/ajanhallinta/"
+						}
+					]
+				},
+				{
+					"id": 6,
+					"type": "text-gauge",
+					"title": "Työn, vapaa-ajan ja levon suhde elämässäsi",
+					"content": [
+						{
+							"id": 1,
+							"answer": [3, 8]
+						}
+					]
+				},
+				{
+					"id": 7,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Digitaalisten työkalujen osalta",
+							"answer": [3, 11],
+							"outcomes": [
+								"et tiedä lainkaan, kuinka hyödyntää digitaalisia työkaluja (esim. sovelluksia, ohjelmia, verkkosivuja) yrityksessäsi.",
+								"tiedät, millaisia digitaalisia työkaluja voisit hyödyntää yrityksessäsi ja olet kokeillut muutamia.",
+								"osaat käyttää useita digitaalisia työkaluja sekä hyödyntää niiden ominaisuuksia.",
+								"seuraat aktiivisesti erilaisten digitaalisten palvelujen kehittymistä ja otat uusia työkaluja käyttöön tarpeen mukaan."
+							]
+						},
+						{
+							"id": 2,
+							"text": "Osaamisen teemassamme",
+							"link": "https://www.entrefox.fi/yrittajan-osaamiskartoitus/"
+						},
+						{
+							"id": 3,
+							"text": "on käsitelty yrittäjän monipuolisia osaamisalueita."
+						}
+					]
+				},
+				{
+					"id": 8,
+					"type": "sticky-note",
+					"content": [
+						{
+							"id": 1,
+							"text": "Työhösi liittyvistä tiedoista ja taidoista kerroit seuraavasti:",
+							"answer": [3, 10]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 2,
+			"title": "Tehdyt valinnat",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Valitsit seuraavat asiat, joihin haluat panostaa tulevan puolen vuoden aikana osaamisesi ja/tai hyvinvointisi kehittämiseksi."
+						}
+					]
+				},
+				{
+					"id": 2,
+					"type": "goals-paper",
+					"content": [
+						{ "id": 1, "answer": [4, 12] },
+						{
+							"id": 2,
+							"text": "Tavoite"
+						},
+						{
+							"id": 3,
+							"text": "Tavoite on tärkeä, koska"
+						},
+						{
+							"id": 4,
+							"text": "Askelmerkit tavoitteen saavuttamiseksi"
+						},
+						{
+							"id": 5,
+							"text": "Askelmerkit tavoitteen saavuttamiseksi"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 3,
+			"title": "Seuraa tilannettasi ja muuta kurssia tarvittaessa",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Seuraa kehittymistäsi, mutta muista kuunnella itseäsi matkan varrella. Onko tavoitteet edelleen oikeat, vai tarvitseeko kurssia muuttaa?"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 4,
+			"title": "Edellinen kehityskeskustelu",
+			"components": [
+				{
+					"id": 1,
+					"type": "text",
+					"content": [
+						{
+							"id": 1,
+							"text": "Olet edellisen kerran tehnyt kehityskeskustelun",
+							"no_answer": "Olet ennen tehnyt kehityskeskustelun, mutta tarkka päivämäärä ei ole tiedossa",
+							"answer": [2, 2]
+						},
+						{
+							"id": 2,
+							"text": "Edellisellä kerralla asetit itsellesi nämä tavoitteet ja askelmerkit",
+							"answer": [2, 3]
+						},
+
+						{
+							"id": 4,
+							"text": "Tavoitteesi toteutuivat",
+							"answer": [2, 4]
+						}
+					]
+				}
+			]
+		}
+	],
+
+	"main_title": "Yrittäjän kehityskeskustelu",
+	"description": "Täytä yrittäjän ajanhallinnankysely",
+	"summary_title": {
+		"entrepreneur": "Yrittäjän",
+		"summary": "kehityskeskustelun koonti"
+	},
+	"summary_description": "Lähde rohkeasti kohti muutosta! Voit seurata edistymistäsi arvioimalla ajankäyttöäsi uudestaan vaikka puolen vuoden kuluttua. Tee tästä muistutus itsellesi.",
+	
+	"grading": {
+		"id_1": "Heikolla tasolla",
+		"id_2": "Kehitettävää on",
+		"id_3": "Riittävällä tasolla",
+		"id_4": "Hyvällä tasolla",
+		"id_5": "Erinomaisella tasolla"
+	}
+}

@@ -1,0 +1,413 @@
+{
+	"questions": [
+		{
+			"id": 1,
+			"questions": [
+				{
+					"title": "How would you estimate your time to be divided between different areas of life during the day? (max. 24h)",
+					"subtitle": "Time used for various areas of life",
+					"description": "",
+					"sliders": [
+						{
+							"text": "Work",
+							"id": 1
+						},
+						{
+							"text": "Sleep",
+							"id": 2
+						},
+						{
+							"text": "Other time [e.g. family, hobbies, rest, housework]",
+							"id": 3
+						}
+					],
+					"type": "pieslider",
+					"id": 1
+				}
+			]
+		},
+		{
+			"id": 2,
+			"questions": [
+				{
+					"title": "Do you want to change how you use your time?",
+					"description": "",
+					"choices": [
+						{
+							"text": "Yes, I do",
+							"condition": "YES",
+							"id": 1
+						},
+						{
+							"text": "Maybe, I'm ready to think about it",
+							"condition": "MAYBE",
+							"id": 2
+						},
+						{
+							"text": "No, I’m happy with the way things are at the moment",
+							"condition": "NO",
+							"id": 3
+						}
+					],
+					"type": "radio",
+					"id": 2
+				}
+			]
+		},
+		{
+			"id": 3,
+			"questions": [
+				{
+					"title": "First, think about the time period in which you want the change to take place?",
+					"description": "",
+					"choices": [
+						{
+							"text": "In the coming months or earlier",
+							"id": 1
+						},
+						{
+							"text": "In a few years",
+							"id": 2
+						},
+						{
+							"text": "In about five years",
+							"id": 3
+						},
+						{
+							"text": "After 5 years",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "You can set yourself a target date for implementing the changes",
+					"description": "",
+					"type": "date",
+					"id": 4
+				},
+				{
+					"title": "How would you like your time to be divided between different areas during the day in the future? (max. 24h)",
+					"description": "",
+					"sliders": [
+						{
+							"text": "Work",
+							"id": 1
+						},
+						{
+							"text": "Sleep",
+							"id": 2
+						},
+						{
+							"text": "Other time [e.g. family, hobbies, rest, housework]",
+							"id": 3
+						}
+					],
+					"type": "pieslider",
+					"id": 5
+				},
+				{
+					"title": "How are your working hours distributed on a standard working day at the moment?",
+					"subtitle": "Time used between tasks",
+					"description": "* Fields marked with an asterisk are required",
+					"columns": [
+						{
+							"text": "No time spent",
+							"id": 1
+						},
+						{
+							"text": "Less than 1 hour",
+							"id": 2
+						},
+						{
+							"text": "1-2 hours",
+							"id": 3
+						},
+						{
+							"text": "3-4 hours",
+							"id": 4
+						},
+						{
+							"text": "5-6 hours",
+							"id": 5
+						},
+						{
+							"text": "more than 6 hours",
+							"id": 6
+						}
+					],
+					"rows": [
+						{
+							"text": "Customer work *",
+							"id": 1
+						},
+						{
+							"text": "Administrative work *",
+							"id": 2
+						},
+						{
+							"text": "Sales & Marketing *",
+							"id": 3
+						},
+						{
+							"text": "Competence development *",
+							"id": 4
+						},
+						{
+							"text": "Planning your own work *",
+							"id": 5
+						},
+						{
+							"text": "Transitions and/or interruptions between tasks *",
+							"id": 6
+						},
+						{
+							"text": "Breaks and recovery (e.g. lunch break, coffee break, social media break, exercise) *",
+							"id": 7
+						},
+						{
+							"text": "Other activities",
+							"id": 8
+						}
+					],
+					"type": "tableradiobox",
+					"id": 6
+				}
+			]
+		},
+		{
+			"id": 4,
+			"questions": [
+				{
+					"title": "How are your working hours distributed on a standard working day at the moment?",
+					"subtitle": "Time used between tasks",
+					"description": "* Fields marked with an asterisk are required",
+					"columns": [
+						{
+							"text": "No time spent",
+							"id": 1
+						},
+						{
+							"text": "Less than 1 hour",
+							"id": 2
+						},
+						{
+							"text": "1-2 hours",
+							"id": 3
+						},
+						{
+							"text": "3-4 hours",
+							"id": 4
+						},
+						{
+							"text": "5-6 hours",
+							"id": 5
+						},
+						{
+							"text": "more than 6 hours",
+							"id": 6
+						}
+					],
+					"rows": [
+						{
+							"text": "Customer work *",
+							"id": 1
+						},
+						{
+							"text": "Administrative work *",
+							"id": 2
+						},
+						{
+							"text": "Sales & Marketing *",
+							"id": 3
+						},
+						{
+							"text": "Competence development *",
+							"id": 4
+						},
+						{
+							"text": "Planning your own work *",
+							"id": 5
+						},
+						{
+							"text": "Transitions and/or interruptions between tasks *",
+							"id": 6
+						},
+						{
+							"text": "Breaks and recovery (e.g. lunch break, coffee break, social media break, exercise) *",
+							"id": 7
+						},
+						{
+							"text": "Other activities",
+							"id": 8
+						}
+					],
+					"type": "tableradiobox",
+					"id": 6
+				},
+				{
+					"title": "Do you want to change how you use your time for work tasks?",
+					"description": "",
+					"choices": [
+						{
+							"text": "Yes, I do",
+							"condition": "YES",
+							"id": 1
+						},
+						{
+							"text": "Maybe, I'm ready to think about it",
+							"condition": "MAYBE",
+							"id": 2
+						},
+						{
+							"text": "No, I’m happy with the way things are at the moment",
+							"condition": "NO",
+							"id": 3
+						}
+					],
+					"type": "radio",
+					"id": 7
+				}
+			]
+		},
+		{
+			"id": 5,
+			"questions": [
+				{
+					"title": "First, think about the time period in which you want the change to take place?",
+					"description": "",
+					"choices": [
+						{
+							"text": "In the coming months or earlier",
+							"id": 1
+						},
+						{
+							"text": "In a few years",
+							"id": 2
+						},
+						{
+							"text": "In about five years",
+							"id": 3
+						},
+						{
+							"text": "After 5 years",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				},
+				{
+					"title": "You can set yourself a target date for implementing the changes",
+					"description": "",
+					"type": "date",
+					"id": 9
+				}
+			]
+		},
+		{
+			"id": 6,
+			"questions": [
+				{
+					"title": "How would you like your tasks to be distributed in the future?",
+					"description": "* Fields marked with an asterisk are required",
+					"columns": [
+						{
+							"text": "No time spent",
+							"id": 1
+						},
+						{
+							"text": "Less than 1 hour",
+							"id": 2
+						},
+						{
+							"text": "1-2 hours",
+							"id": 3
+						},
+						{
+							"text": "3-4 hours",
+							"id": 4
+						},
+						{
+							"text": "5-6 hours",
+							"id": 5
+						},
+						{
+							"text": "more than 6 hours",
+							"id": 6
+						}
+					],
+					"rows": [
+						{
+							"text": "Customer work *",
+							"id": 1
+						},
+						{
+							"text": "Administrative work *",
+							"id": 2
+						},
+						{
+							"text": "Sales & Marketing *",
+							"id": 3
+						},
+						{
+							"text": "Competence development *",
+							"id": 4
+						},
+						{
+							"text": "Planning your own work *",
+							"id": 5
+						},
+						{
+							"text": "Transitions and/or interruptions between tasks *",
+							"id": 6
+						},
+						{
+							"text": "Breaks and recovery (e.g. lunch break, coffee break, social media break, exercise) *",
+							"id": 7
+						},
+						{
+							"text": "Other activities",
+							"id": 8
+						}
+					],
+					"type": "tableradiobox",
+					"id": 10
+				},
+				{
+					"title": "At what level do you plan your time management in your work? You can select one or more options.",
+					"description": "",
+					"choices": [
+						{
+							"text": "A day at a time",
+							"id": 1
+						},
+						{
+							"text": "A week at a time",
+							"id": 2
+						},
+						{
+							"text": "A quarter of a year at a time",
+							"id": 3
+						},
+						{
+							"text": "On a yearly basis",
+							"id": 4
+						},
+						{
+							"text": "I plan my work according to my mood",
+							"id": 5
+						},
+						{
+							"text": "I don’t plan my work. I perform tasks as they come along",
+							"id": 6
+						}
+					],
+					"type": "checkbox",
+					"id": 11
+				}
+			]
+		}
+	]
+}

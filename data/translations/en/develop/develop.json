@@ -1,0 +1,91 @@
+{
+	"main_title": "Entrepreneur development discussion",
+	"description": "Fill in the entrepreneur's development questionnaire",
+	"summary_title": {
+		"entrepreneur": "Entrepreneur",
+		"summary": "development discussion compilation"
+	},
+	"summary_description": "Boldly move towards change! You can track your progress by reassessing your time management again in, for example, six months. Create a reminder for yourself here.",
+
+	"grading": {
+		"id_1": "Weak level",
+		"id_2": "Room for improvement",
+		"id_3": "Adequate level",
+		"id_4": "Good level",
+		"id_5": "Excellent level"
+	},
+	"life_ratio": "Time divided between work, leisure and rest in your life",
+	"work_ability": "Ability to work",
+	"objective_important": "The goal is important because",
+	"steps_to_objective": "Steps to reach goal",
+	"img_alt": "Steps and lime coloured flag",
+	"resources_now": "Resources at present",
+	"resources_future": "Resources in relation to the future",
+
+	"previously_done": {
+		"id_1": "You last had a development discussion",
+		"id_2": "You have previously had a development discussion, but the exact date is not known"
+	},
+	"questionNine": {
+		"id_1": "I usually complete my tasks as they come along.",
+		"id_2": "You perform your tasks as they come along.",
+		"id_3": "I usually draft a work schedule that I try to follow.",
+		"id_4": "You draft a work schedule that you try to follow.",
+		"id_5": "I regularly plan and prioritise my tasks, focusing on the essential.",
+		"id_6": "You regularly plan and prioritise your tasks, focusing on the essential."
+	},
+	"questionEleven": {
+		"id_1": "I have no idea how to make use of digital tools (applications, programs, websites, etc.) in my company.",
+		"id_2": "You have no idea how to make use of digital tools (applications, programs, web pages, etc.) in your company.",
+		"id_3": "I know what kinds of digital tools I could make use of in my company and have tried a few.",
+		"id_4": "You know what kinds of digital tools you could make use of in your company and have tried a few.",
+		"id_5": "I can use several digital tools and make use of their features.",
+		"id_6": "You can use several digital tools and make use of their features.",
+		"id_7": "I actively monitor the development of various digital services and introduce new tools as needed.",
+		"id_8": "You actively monitor the development of various digital services and introduce new tools as needed.",
+		"id_9": "I usually draft a work schedule that I try to follow.",
+		"id_10": "You usually draft a work schedule that you try to follow."
+	},
+
+	"answers": {
+		"page_3": {
+			"id_1": "Awareness at present",
+			"id_2": "You estimate that your resources as an entrepreneur are",
+			"id_3": "and the resources to be",
+			"id_4": "in proportion to future requirements and opportunities.",
+			"question_7": {
+				"id_1": "You estimate that your work ability is on a scale of 1–10",
+				"id_2": "Entrepreneur on tärkeää pitää huolta yrityksen pyörittämisen lisäksi myös itsestään, sillä hyvinvoiva yritys lähtee hyvinvoivasta yrittäjästä. Olemme koonneet",
+				"id_3": "information on health conditions",
+				"id_4": "you can visit us for tips on developing and maintaining your well-being."
+			},
+			"question_8_9": {
+				"id_1": "According to your assessment, work, leisure and rest are in balance in your life",
+				"id_2": "in a way",
+				"id_3": "You can review your time management and check our tips",
+				"id_4": "in the theme of time management"
+			},
+			"question_11": {
+				"id_1": "For digital tools",
+				"id_2": "In our competence theme",
+				"id_3": "the versatile competence areas of entrepreneurs have been discussed.",
+				"id_4": "You explained the knowledge and skills related to your work as follows:"
+			}
+		},
+		"page_4": {
+			"id_1": "Selections made",
+			"id_2": "You selected the following items that you would like to focus on in the coming six months to improve your competence and/or well-being.",
+			"no_questions": {
+				"id_1": "Track your situation and change course if necessary",
+				"id_2": "Follow your development, but remember to listen to yourself along the way. Are the goals still correct or does the course need changing?",
+				"id_3": "Image of course tracking"
+			}
+		},
+		"page_2": {
+			"id_1": "Yes",
+			"id_2": "Previous development discussion",
+			"id_3": "The last time you set yourself these goals and steps",
+			"id_4": "Your goals were met"
+		}
+	}
+}

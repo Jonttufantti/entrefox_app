@@ -1,0 +1,50 @@
+{
+	"previous": "Previous",
+	"im_ready": "I'm ready.",
+	"next": "Next",
+
+	"main_title": "Entrepreneur's competence mapping",
+	"description": "Fill in entrepreneur's competence mapping questionnaire",
+	"summary_title": {
+		"entrepreneur": "Compilation",
+		"summary": "of the entrepreneur’s competence survey"
+	},
+	"summary_description": "Competence is everyone's unique combination of abilities, skills and qualities that can be learned and developed. Mapping, maintaining and developing competence is important for ensuring well-being at work, that you achieve sufficient results and that you master the different areas of your business. In the summary, you can view your competence in relation to the different competence areas of the entrepreneur. If you feel that you do not have time to maintain your competence, read the EntreFox website on time management and try the entrepreneur's time management assessment tool.",
+	"skills_summary": "Compilation of competence",
+	"professional_skills": "Professional competence",
+
+	"grading": {
+		"many_strengths": "Plenty of strengths",
+		"strengths": "Plenty of strengths",
+		"improve": "Room for improvement",
+		"lots_to_improve": "Plenty to develop"
+	},
+	"my_best_skills": "My most important professional competence is...",
+	"skills_to_improve": "What professional competence do I want to develop?",
+
+	"max_points": "Your total score",
+	"marketing": {
+		"title": "Sales and marketing",
+		"id_1": "Marketing"
+	},
+	"economic": {
+		"title": "Financial competence",
+		"id_1": "Finance"
+	},
+	"legal": {
+		"title": "Legal competence",
+		"id_1": "Law"
+	},
+	"development": {
+		"title": "Business development",
+		"id_1": "Business"
+	},
+	"leadership": {
+		"title": "People management",
+		"id_1": "People"
+	},
+	"selfInspection": {
+		"title": "Managing your own work",
+		"id_1": "Own work"
+	}
+}

@@ -1,0 +1,198 @@
+{
+	"main_screen": {
+		"image_1": "HealthImage8",
+		"id_1": "Terveyskunto",
+		"paragraph_1": {
+			"id_1": "Terveyskunto tukee hyvinvointia ja työssäjaksamista. Riittävällä terveyskunnolla selviydymme arkipäivän toiminnoista liikaa väsymättä, kun taas huono kunto altistaa sairauksille ja toiminnan rajoituksille. Liikuntaa voi kuvata täsmäaseeksi, jolla voidaan ehkäistä ja hoitaa oireita tai sairautta ja oikealla annostelulla sillä voidaan vaikuttaa edullisesti lähes kaikkiin elimistön toimintoihin. Fyysinen aktiivisuus on myös yhteydessä hyvään stressinhallintaan, kun taas liikunnan puute usein johtaa huonoon unen laatuun ja päiväaikaiseen väsymykseen."
+		},
+		"image_2": "HealthImage3",
+
+		"links": {
+			"title": "Lisää terveyskunnosta",
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän terveyskunnonkyselyyn",
+					"source": "health"
+				},
+				{
+					"navigateTo": "ExtendedHealthConditionDevelopmentScreen",
+					"buttonText": "Lue lisää terveyskunnosta"
+				}
+			]
+		}
+	},
+	"extended_screen": {
+		"image_1": "HealthImage1",
+		"id_1": "Terveyskunnon neljä ulottuvuutta",
+		"paragraph_1": {
+			"id_1": "Terveyskunto terminä kattaa fyysisen kunnon, liikunnan ja terveyden välisen yhteyden kokonaisvaltaiseksi lähtökohdaksi, jossa huomioidaan arkielämän terveys ja toimintakyky. Sivun materiaalissa on hyödynnetty UKK:n tarjoamaan tietoa sekä Käypä Hoidon liikunnallisia suosituksia."
+		},
+		"image_2": "HealthImage2",
+		"paragraph_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Kestävyyskunto"
+			},
+			"id_2": "Kestävyyskunto on terveyskunnon perusta. Esimerkiksi kävely, juoksu, uinti ja erilaiset pallopelit ovat kestävyysliikunnan muotoja. Kestävyyttä voi kuitenkin kehittää myös arkiliikunnalla, kuten kävelemällä tai pyöräilemällä töihin, tai valitsemalla portaat hissin sijaan. Kestävyysliikunnan aikana hengitys tihenee, syke nousee ja lihasten verivirtaus sekä verenpaine nousevat.",
+			"id_3": "Kestävyyskunnon mittari on maksimaalinen hapenottokyky VO2max, joka kuvaa hengitys- ja verenkiertoelimistön kykyä kuljettaa happea, sekä lihasten kykyä käyttää sitä energiantuotantoon maksimaalisessa suorituksessa. Kestävyyskunnolla on usein merkitystä myös työkyvyn kannalta, etenkin fyysisesti raskaissa töissä. Säännöllisellä fyysisellä aktiivisuudella voidaan ehkäistä monia työ- ja toimintakykyä uhkaavia ja heikentäviä sairauksia ja vaivoja."
+		},
+		"image_3": "HealthImage6",
+		"paragraph_3": {
+			"id_1": {
+				"type": "bold",
+				"text": "Tuki- ja liikuntaelinten kunto"
+			},
+			"id_2": "Tuki- ja liikuntaelimistön kuntoon kuuluvat lihasvoima ja -kestävyys, luuston lujuus ja notkeus. Lihasvoima on tärkeä osatekijä eri nivelten terveyden ja yleisen toimintakyvyn kannalta, ja lihasvoimalla ja -kestävyydellä on tärkeä rooli etenkin fyysisesti raskaissa töissä. Lihasvoimaa ja -kestävyyttä harjoittavia liikuntamuotoja ovat muun muassa kuntosaliharjoittelu, kotivoimistelu ja hiihto. Myös lumityöt, raskaat pihatyöt ja suursiivous kehittävät lihasvoimaa ja lihaskestävyyttä.",
+			"id_3": "Vahva luusto on yhdessä lihasvoiman- ja kestävyyden kanssa osa tuki- ja liikuntaelimistön hyvää perustaa. Liikunnalla voidaan kuormittaa ja näin vahvistaa luustoa, jotta voidaan ehkäistä luiden heikentymistä ikääntyessä. Erilaisia hyppyjä ja suunnanmuutoksia sisältävät liikuntamuodot, voimaharjoittelu ja juoksu, sekä reipas kävely kuormittavat ja vahvistavat luustoa.",
+			"id_4": "Liikunnan ohella on tärkeää tehdä myös liikkuvuusharjoittelua, joka vähentää lihasjäykkyyttä ja lisää notkeutta. Liikkuvuusharjoittelu voi olla osa esimerkiksi alkulämmittelyä. Säännöllisesti toteutettuna liikkuvuusharjoittelu ja venyttely parantavat nivelten liikkuvuutta, sekä lihasten ja muiden kudosten venyvyyttä. Keppijumppa, kotivoimistelu, jooga ja tanssi ovat esimerkkejä liikkuvuutta lisäävistä liikuntamuodoista."
+		},
+		"image_4": "HealthImage4",
+		"paragraph_4": {
+			"id_1": {
+				"type": "bold",
+				"text": "Liikehallinta eli motorinen kunto"
+			},
+			"id_2": "Liikehallintakykyihin lukeutuvat tasapaino, ketteryys, koordinaatio ja asennon ja liikkeen hallinta. Liikehallintataidot opitaan usein lapsuusiässä monipuolisen liikunnan ja liikkumisen kautta, mutta tasapainoa ja kehon hallintaa voi ja kannattaa harjoitella läpi koko elämän. Esimerkiksi selkävaivat voivat johtua heikosta liikehallintakyvystä. Lajeja, jotka kehittävät liikehallintaa on monia, mutta niitä ovat esimerkiksi pallo- ja mailapelit, jooga ja pilates, laskettelu, luistelu ja rullaluistelu, maastokävely ja golf."
+		},
+		"image_5": "HealthImage7",
+		"paragraph_5": {
+			"id_1": {
+				"type": "bold",
+				"text": "Kehonkoostumus"
+			},
+			"id_2": "Keho koostuu erilaisista ainesosista, ja kehon koostumus kertoo niiden jakautumisesta suhteessa toisiinsa. Kehon koostumusta mitatessa pyritään arvioimaan yleensä kehon lihasmassa, rasvamassa ja luusto. Kehon massa jaetaan tyypillisesti vielä rasvamassaan ja rasvattomaan massaan. Normaalipainoisen naisen rasvaprosentti on noin 25% ja normaalipainoisen miehen noin 15%.",
+			"id_3": "Liian suuri rasvamassa voi vaikuttaa terveyteen negatiivisesti, sillä se lisää esimerkiksi monien sairauksien riskiä. Fyysisellä kunnolla on kuitenkin myös suuri merkitys riskin suuruudessa. Liikunta auttaa säilyttämään luu- ja lihasmassaa ja parantamaan kehonkoostumusta, sillä se vähentää rasvakudosta ja ehkäisee sen liiallista muodostumista."
+		},
+		"image_6": "HealthImage5",
+		"paragraph_6": {
+			"id_1": {
+				"type": "bold",
+				"text": "LÄHTEET"
+			},
+			"id_2": "UKK-instituutin materiaalit",
+			"id_3": "Heiskanen, J., Kärkkäinen, O-P., Hakonen, H., Lindholm, H., Eklund, J., Tammelin, T. ja Havas, E. Suomalaisen työikäisen kestävyyskunto. 2011. Nykyhetken tilanne ja ennusteita. Liikunnan ja kansanterveyden julkaisuja 247.",
+			"id_4": "Käypä hoito -suositus Liikunta. 2016."
+		},
+		"green_border_1": {
+			"id_1": {
+				"type": "bold",
+				"text": "Käytännöllisiä vinkkejä"
+			},
+			"id_2": {
+				"link": "https://selkakanava.fi/selkaliitto/liikkeen-liikkumisen-ja-liikunnan-lisaaminen/tilaa-maksuton-taukojumppamuistutus",
+				"text": "Tilaa maksuton taukojumppamuistutus"
+			},
+			"id_3": {
+				"link": "https://www.youtube.com/watch?v=3gGpRiV09uU",
+				"text": "Helppo kahdeksan liikkeen taukojumppa"
+			},
+			"id_4": {
+				"link": "https://www.youtube.com/watch?v=ghq9IynBiQA",
+				"text": "Puolen tunnin kehonpainotreeni"
+			},
+			"id_5": {
+				"link": "https://www.youtube.com/watch?v=qaQP3N0dZwM",
+				"text": "Puolen tunnin venyttelyvideo liikkuvuuden parantamiseksi"
+			},
+			"id_6": {
+				"link": "https://ukkinstituutti.fi/liikkuminen/vinkkeja-liikkumiseen/lihasvoima-ja-tasapainojumppaa/",
+				"text": "Vinkkejä ja videoita lihasvoiman ja tasapainon harjoittamiseen"
+			},
+			"id_7": {
+				"link": "https://radiosun.fi/2020/01/08/sun-teemaviikot-liikkuminen-ja-hyvinvointi-liikkumisen-suositukset-aikuisvaestolle/",
+				"text": "Radio SUNin Liikkuminen ja hyvinvointi – Liikkumisen suositukset aikuisväestölle -podcast"
+			},
+			"id_8": "Terveyskunnon seurantaan sopivia sovelluksia kännykkään:",
+			"id_9": {
+				"link_android": "https://play.google.com/store/apps/details?id=com.stt.android&hl=fi&gl=US",
+				"link_iphone": "https://apps.apple.com/fi/app/sports-tracker-for-all-sports/id426684873?l=fi",
+				"text": "Sports Tracker"
+			},
+			"id_10": {
+				"link_android": "https://play.google.com/store/apps/details?id=com.google.android.apps.fitness&hl=fi&gl=US",
+				"link_iphone": "https://apps.apple.com/us/app/google-fit-activity-tracker/id1433864494",
+				"text": "Google Fit"
+			},
+			"id_11": {
+				"link_android": "https://play.google.com/store/apps/details?id=fi.trainerit.android&hl=fi&gl=US",
+				"link_iphone": "https://apps.apple.com/fi/app/syke-tribe/id971123784?l=fi",
+				"text": "SYKE Tribe"
+			}
+		},
+		"green_border_2": {
+			"id_1": {
+				"type": "bold",
+				"text": "Hyödyllisiä linkkejä"
+			},
+			"id_2": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/liikehallinta/",
+				"text": "Lue lisää liikehallinnasta"
+			},
+			"id_3": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/liikkuvuus/",
+				"text": "Tutustu liikkuvuuteen"
+			},
+			"id_4": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/lihasvoima-ja-lihaskestavyys/",
+				"text": "Lisätietoa lihasvoimasta"
+			},
+			"id_5": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/luuston-lujuus/",
+				"text": "Lue lisää luuston lujuudesta"
+			},
+			"id_6": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/kehon-koostumus/",
+				"text": "Tutustu kehon koostumukseen"
+			},
+			"id_7": {
+				"link": "https://ukkinstituutti.fi/fyysinen-kunto/kunnon-osa-alueet/kestavyyskunto/",
+				"text": "Lisätietoa kestävyyskunnosta"
+			},
+			"id_9": {
+				"id_1": "Lue ravitsemuksesta ja sen osa-alueista",
+				"id_2": {
+					"link": "https://fineli.fi/fineli/fi/index",
+					"text": "Finelin sivuilta"
+				},
+				"id_3": "(kansallinen elintarvikkeiden koostumustietopankki), ",
+				"id_4": {
+					"link": "https://thl.fi/fi/web/elintavat-ja-ravitsemus",
+					"text": "Terveyden ja hyvinvoinnin laitoksen sivuilta"
+				},
+				"id_5": "ja Kuluttajaliiton",
+				"id_6": {
+					"link": "https://syohyvaa.fi/",
+					"text": "Syö hyvää -hankkeen sivuilta."
+				}
+			},
+			"id_10": {
+				"id_1": "Unesta ja palautumisesta voit lukea",
+				"id_2": {
+					"link": "https://www.ttl.fi/teemat/tyohyvinvointi-ja-tyokyky/elintavat/uni-ja-palautuminen",
+					"text": "Työterveyslaitoksen sivuilta"
+				},
+				"id_3": "ja",
+				"id_4": {
+					"link": "https://mieli.fi/vahvista-mielenterveyttasi/mielenterveys-ja-arjen-taidot/palauttava-uni/",
+					"text": "MIELI Ry:n sivuilta."
+				}
+			}
+		},
+		"links": {
+			"data": [
+				{
+					"surveyButton": true,
+					"navigateTo": "SurveyScreen",
+					"buttonText": "Siirry yrittäjän terveyskunnonkyselyyn",
+					"source": "health"
+				},
+				{
+					"navigateTo": "HealthConditionScreen",
+					"buttonText": "Lue lisää terveyskunnosta"
+				}
+			]
+		}
+	}
+}

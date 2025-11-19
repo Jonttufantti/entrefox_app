@@ -1,0 +1,1135 @@
+{
+	"questions": [
+		{
+			"id": 1,
+			"questions": [
+				{
+					"title": "Pohdi omaa ammattiosaamistasi. Ammattiosaaminen tarkoittaa sitä ydinosaamista, joka on yrityksesi kivijalka.",
+					"description": "Tärkeintä ammattiosaamistani on… Tai voit miettiä: \n Missä asioissa ihmiset kääntyvät puoleesi? \n Mistä saat kiitosta? \n Mistä tiedät paljon? \n Missä olet taitava?",
+					"fields": [
+						{
+							"text": "",
+							"id": 0
+						}
+					],
+					"type": "text",
+					"id": 1
+				},
+				{
+					"description": "Mitä ammattiosaamista haluan vielä kehittää?",
+					"fields": [
+						{
+							"text": "",
+							"id": 0
+						}
+					],
+					"type": "text",
+					"id": 2
+				}
+			]
+		},
+		{
+			"id": 2,
+			"questions": [
+				{
+					"title": "Myynti- ja markkinointiosaaminen",
+					"description": "Markkinoinnin avulla pidetään yhteyttä sekä nykyisiin että tuleviin asiakkaisiin. Onnistunut myynti vakuuttaa nykyiset asiakkaasi siitä, että kanssasi kannattaa asioida jatkossakin. Tämän osion kysymyksiin vastaamalla pääset kartoittamaan myynnin ja markkinoinnin osaamistasi.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Asiakasymmärrys",
+					"choices": [
+						{
+							"text": "Kerään tietoa asiakkaideni toiveista ja muokkaan omaa tarjontaani niiden mukaisesti.",
+							"id": 1
+						},
+						{
+							"text": "Kerään asiakaspalautetta ja tiedän, miksi asiakkaat arvostavat tuotettani tai palveluani.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, millaiset asiakkaat ovat kiinnostuneita tuotteestani tai palvelustani.",
+							"id": 3
+						},
+						{
+							"text": "En tiedä, kuka on kiinnostunut tuotteestani tai palvelustani.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Myyntiosaaminen",
+					"choices": [
+						{
+							"text": "Osaan kuunnella ja palvella erilaisia asiakkaita niin hyvin, että jokainen tuntee itsensä tyytyväiseksi.",
+							"id": 1
+						},
+						{
+							"text": "Ymmärrän tunteiden, järjen ja asiakkaan saaman hyödyn merkityksen myynnissä.",
+							"id": 2
+						},
+						{
+							"text": "Tunnen tuotteeni tai palveluni niin hyvin, että osaan kertoa siitä asiakkaalle.",
+							"id": 3
+						},
+						{
+							"text": "Tarvitsen lisää myyntiosaamista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+
+				{
+					"title": "Yhteydenpito nykyisiin asiakkaisiin",
+					"choices": [
+						{
+							"text": "Pidän yhteyttä nykyisiin asiakkaisiini siten, että siitä on hyötyä sekä yritykselleni että asiakkailleni.",
+							"id": 1
+						},
+						{
+							"text": "Olen löytänyt toimivia yhteydenpitotapoja asiakkaisiini. ",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, keitä asiakkaani ovat ja miten heidät tavoittaa.",
+							"id": 3
+						},
+						{
+							"text": "En tiedä, kuinka voisin olla aktiivisesti yhteydessä asiakkaisiini.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Markkinointisuunnittelu",
+					"choices": [
+						{
+							"text": "Osaan seurata ja mitata markkinoinnin kohdentumista ja tiedän, kuinka paljon panostusta yksi myyntitapahtuma vaatii.",
+							"id": 1
+						},
+						{
+							"text": "Osaan kohdentaa ja aikatauluttaa markkinointia oikeille asiakkaille.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, ketkä ovat ne nykyiset ja mahdolliset tulevat asiakkaat, jotka haluan markkinoinnilla tavoittaa.",
+							"id": 3
+						},
+						{
+							"text": "Yritykselläni ei ole markkinointisuunitelmaa ja/tai en osaa tehdä sellaista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Markkinoinnin kanavat",
+					"choices": [
+						{
+							"text": "Käytän ketterästi erityyppisiä markkinontikanavia erilaisten asiakkaitteni tavoittamiseen.",
+							"id": 1
+						},
+						{
+							"text": "Osaan tavoittaa asiakkaat heidän suosimissaan kanavissa.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, mitkä kanavat sopivat tuotteeni tai palveluni markkinointiin.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaan lisää tietoa markkinoinnin kanavista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Sosiaalinen media markkinoinnissa ja myynnissä",
+					"choices": [
+						{
+							"text": "Käytän sosiaalista mediaa tavoitteellisesti yritykseeni liittyvien sisältöjen levittämiseen ja brändin vahvistamiseen.",
+							"id": 1
+						},
+						{
+							"text": "Tiedän, miten yritykseni kannattaa näkyä sosiaalisessa mediassa.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, mitä yritykseni kannalta oleellisia sosiaalisen median kanavia on.",
+							"id": 3
+						},
+						{
+							"text": "En tiedä, mitä hyötyjä ja haittoja sosiaalisen median käytöstä olisi yritykselleni.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Kilpailijaymmärrys",
+					"choices": [
+						{
+							"text": "Osaan hyödyntää yritykseni vahvuuksia ja tehdä hyvää yhteistyötä kilpailijoideni kanssa.",
+							"id": 1
+						},
+						{
+							"text": "Tunnen oman yritykseni vahvuudet ja sen, millä tavoin yritykseni erottuu kilpailijoista.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, ketkä alallani ja alueellani toimivat ja keiden kanssa kilpailen samoista asiakkaista.",
+							"id": 3
+						},
+						{
+							"text": "Tarvitsen parempaa tietoa siitä, miten tuotteeni tai palveluni eroaa kilpailijoista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				},
+				{
+					"title": "Mielikuva, tunnettuus ja maine (brändiosaaminen)",
+					"choices": [
+						{
+							"text": "Osaan rakentaa brändiäni: teen valintoja, jotta yritykseni on luotettava ja houkutteleva asiakkaitteni keskuudessa.",
+							"id": 1
+						},
+						{
+							"text": "Ymmärrän, minkälaista asiakaskokemusta asiakas arvostaa, kun asioi yritykseni kanssa. ",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, minkälaista brändiä tavoittelen.",
+							"id": 3
+						},
+						{
+							"text": "En tiedä, kuinka rakentaisin brändiä yritykselleni.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				}
+			]
+		},
+		{
+			"id": 3,
+			"questions": [
+				{
+					"title": "Talousosaaminen",
+					"description": "Monelle pienyrittäjälle yrittäjyys on mahdollisuus tehdä itselle ja asiakkaille merkityksellistä työtä. Samalla yrittäjä työllistää itsensä ja mahdollisesti muita. Tämä helpottuu, kun yrityksen keskeiset luvut ja talouden suunnittelu on hallussa.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Kirjanpito",
+					"choices": [
+						{
+							"text": "Analysoin ja suunnittelen yritykseni toimintaa kirjanpidon, raportoinnin ja tilipäätöksen avulla.",
+							"id": 1
+						},
+						{
+							"text": "Hyödynnän kirjanpitotietoa talouden seurannassa.",
+							"id": 2
+						},
+						{
+							"text": "Tunnen lakisääteiset velvoitteeni kirjanpidossa. Niitä ovat muun muassa veroilmoitus, tilinpäätöksen toimittaminen Patentti- ja rekisterihallitukseen sekä työnantajavelvoitteet.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa kirjanpidosta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Taloudelliset tunnusluvut",
+					"choices": [
+						{
+							"text": "Analysoin ja kykenen vertailemaan yritykseni suorituskykyä talouden tunnuslukujen avulla.",
+							"id": 1
+						},
+						{
+							"text": "Minulla on hyvä käsitys yritykseni taloudellisesta tilanteesta ja siihen liittyvistä taloudellisista tunnusluvuista. Kassavirta tarkoittaa, paljonko yrityksellä on rahaa käytettäväksi menoihin. Liikevaihto tarkoittaa yrityksen tuotteiden ja palveluiden myynnistä saamia tuottoja, joista on vähennetty arvonlisävero. Myyntikate tarkoittaa yrityksen liikevaihtoa, josta on vähennetty muuttuvat kulut. Tulos tarkoittaa yrityksen tulojen ja menojen erotusta. Omavaraisuusaste tarkoittaa sitä, kuinka suuri osa yrityksen varallisuudesta on rahoitettu omalla pääomalla.",
+							"id": 2
+						},
+						{
+							"text": "Seuraan säännöllisesti kassatilannetta.",
+							"id": 3
+						},
+						{
+							"text": "Talouden tunnusluvut ovat minulle vieraita.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Budjetointi",
+					"choices": [
+						{
+							"text": "Ennakoin yritykseni toimintaa budjetoinnin keinoin esimerkiksi tuote- tai asiakasryhmäkohtaisesti.",
+							"id": 1
+						},
+						{
+							"text": "Laadin yritykselleni budjetin ja seuraan sen toteutumista.",
+							"id": 2
+						},
+						{
+							"text": "Tunnen budjetoinnin tekemisen perusteet, eli osaan arvioida yritykseni tulot ja menot.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa budjetoinnista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Digitaalinen taloushallinto",
+					"choices": [
+						{
+							"text": "Suunnittelen ja seuraan taloutta sähköisen taloushallinnnon järjestelmien ja tekoälyn avulla.",
+							"id": 1
+						},
+						{
+							"text": "Käytän toimivia digitaalisia taloushallinnon tietojärjestelmiä esimerkiksi laskutukseen, tiliöintiin, reskontraan, kassahallintaan tai palkanmaksuun.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, millaisia digitaalisia työkaluja voisin hyödyntää yritykseni taloushallinnossa ja olen kokeillut muutamia.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaan tietoa digitaalisten työkalujen hyödyntämisestä taloushallinnossa.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Verotus",
+					"choices": [
+						{
+							"text": "Osaan optimoida yritykseni verotuksen.",
+							"id": 1
+						},
+						{
+							"text": "Osaan suunnitella yritykseni verotusta ennakoivasti, jotta yritykseni pystyy maksamaan verot ajallaan ja kassa riittää.",
+							"id": 2
+						},
+						{
+							"text": "Tunnen yritykseni kannalta oleelliset verot (mukaan lukien arvonlisävero, ennakkovero, tullit, työnantajan ilmoitukset ja maksut).",
+							"id": 3
+						},
+						{
+							"text": "Tarvitsen perustietoa yritysverotuksesta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Rahoitus",
+					"choices": [
+						{
+							"text": "Luotan siihen, että kaikissa tilanteissa löydän tarkoituksenmukaisimman rahoituksen yritykseni toiminnan turvaamiseksi.",
+							"id": 1
+						},
+						{
+							"text": "Hallitsen yritysrahoituksen suunnitteluun ja hakemiseen liittyvät menettelyt.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, mistä voisin hakea yritykselleni lisää rahaa, jos tulorahoitus ei riitä. Tulorahoituksella tarkoitetaan yrityksen myyntituloista menojen vähentämisen jälkeen yli jäävää rahoitusta.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin tietoa rahoituksesta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Investoinnit. Investointi tarkoittaa esimerkiksi rahan tai ajan sijoittamista yritystoiminnan aloittamiseksi tai kehittämiseksi.",
+					"choices": [
+						{
+							"text": "Yritykseni investoinnit ovat realistisia, onnistuneita ja pitkäjänteisen suunnitelman mukaan tehtyjä.",
+							"id": 1
+						},
+						{
+							"text": "Osaan arvioida jonkin investoinnin kannattavuutta ja oikea-aikaisuutta yritykselleni.",
+							"id": 2
+						},
+						{
+							"text": "Olen miettinyt eri investointien tarpeellisuutta.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää työkaluja investointien suunnitteluun.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				}
+			]
+		},
+		{
+			"id": 4,
+			"questions": [
+				{
+					"title": "Lakiosaaminen",
+					"description": "Lakiosaaminen-osiossa käyt läpi yrityksesi sopimusten laatimista, miten yrityksessäsi toteutetaan tietosuojaan ja tekijänoikeuksiin liittyviä lakeja sekä miten yrityksessäsi varmistetaan tietoturva, jotta sinun ja asiakkaidesi tiedot pysyvät turvassa mahdollisilta tietoturvahyökkäyksiltä.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Tietoturva",
+					"choices": [
+						{
+							"text": "Päivitän säännöllisesti tietoturvaosaamistani ja osaan ehkäistä väärinkäyttöä tietoturvallisten toimintatapojen sekä tietoturvatyökalujen avulla.",
+							"id": 1
+						},
+						{
+							"text": "Tiedän, kuinka turvata järjestelmät ja niiden sisällöt ohjeiden mukaisesti sekä hallinnoida salasanojani luotettavasti.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän yleiset yritystoimintaan liittyvät tietoturvasäännöt ja -ohjeet.",
+							"id": 3
+						},
+						{
+							"text": "Olen epävarma yritykseni tietoturvasta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Asiakastietojen tietosuoja. Tietosuoja on perustuslain osa, jolla turvataan lainmukaisesti yksilön henkilötietojen käsittelyä organisaatioissa ja yrityksissä.",
+					"choices": [
+						{
+							"text": "Osaan soveltaa asiakastiedon tietosuojaa koskevia ohjeita eri tilanteissa.",
+							"id": 1
+						},
+						{
+							"text": "Tunnistan asiakastiedon tietosuojaan liittyviä riskejä ja osaan ehkäistä niiden toteutumista.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän asiakastietoon liittyvät keskeiset tietosuojaa koskevat lait ja ohjeet.",
+							"id": 3
+						},
+						{
+							"text": "En ole varma, noudatanko yritystoiminnassani uusimpia asiakastietosuojaa koskevia lakeja ja ohjeita.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Tietosuojarekisteriin rekisteröidyt oikeudet. Organisaation, yrityksen, yhteisön tai viranomaisen ylläpitämä rekisteri asiakkaistaan ja heidän tiedoistaan, jotka on suojattu tietosuojalla.",
+					"choices": [
+						{
+							"text": "Tiedän, mitä oikeuksia yritykseni tietosuojarekisteriin rekisteröidyllä henkilöllä on ja osaan täyttää velvollisuuteni rekisterinpitäjänä.",
+							"id": 1
+						},
+						{
+							"text": "Pystyn tarvittaessa toteuttamaan tietosuojarekisteriin rekisteröidyn henkilön oikeuksia.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän joitakin tietosuojarekisteriin rekisteröidyn henkilön oikeuksia.",
+							"id": 3
+						},
+						{
+							"text": "Tarvitsen lisää tietoa tietosuojarekisteriin rekisteröidyn henkilön oikeuksista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+
+				{
+					"title": "Tekijänoikeudet ja lisenssisäännöt",
+					"choices": [
+						{
+							"text": "Osaan soveltaa alani tekijänoikeus- ja lisenssisääntöjä erilaisissa tilanteissa.",
+							"id": 1
+						},
+						{
+							"text": "Osaan noudattaa keskeisiä tekijänoikeus- ja lisenssisääntöjä yrityksessäni.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, minkälaisia tekijänoikeus- ja lisenssisäännöt ovat.",
+							"id": 3
+						},
+						{
+							"text": "En tunne yritystoimintaan liittyviä tekijänoikeuksia ja lisenssisääntöjä.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Sopimukset ja niiden laatiminen",
+					"choices": [
+						{
+							"text": "Yritykselläni on käytössä useita sopimuksia erilaisiin tilanteisiin ja niissä on hyödynnetty sekä alani yleisiä sopimusehtoja, että yritystoimintaani soveltuvia yksilöllisiä ehtoja. Yleiset sopimusehdot eli YSE:t, vakiosopimusehdot, jotka on laadittu yleisesti käytettäviksi eri aloille helpottamaan sopimusten luomista.",
+							"id": 1
+						},
+						{
+							"text": "Olen laatinut yritykselleni yleisesti tärkeimmät sopimuspohjat ja tunnen alani yleiset sopimusehdot.",
+							"id": 2
+						},
+						{
+							"text": "Käytössäni on valmissopimuspohjia, joita sovelletaan eri tarkoituksiin.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa erilaisista sopimuksista ja yleisistä sopimusehdoista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				}
+			]
+		},
+		{
+			"id": 5,
+			"questions": [
+				{
+					"title": "Liiketoiminnan kehittäminen",
+					"description": "Maailma muuttuu ja yritysten on muututtava sen mukana. Tässä osiossa pääset pohtimaan erilaisia yritystoiminnan kehittämisen tapoja ja osa-alueita.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Ideasta palveluksi ja tuotteeksi",
+					"choices": [
+						{
+							"text": "Osaan uudistaa palveluja ja tuotteita jatkuvassa vuorovaikutuksessa asiakkaan kanssa.",
+							"id": 1
+						},
+						{
+							"text": "Osaan uudistaa yritykseni palveluja ja tuotteita.",
+							"id": 2
+						},
+						{
+							"text": "Minulla on käsitys tuotteeni tai palveluni kehittämistarpeesta tällä hetkellä.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa palvelujen tai tuotteiden kehittämisestä.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Oma liiketoimintamalli. Liiketoimintamalli kuvaa, mitä yritys tekee ja millaisia palveluita se tuottaa.",
+					"choices": [
+						{
+							"text": "Pystyn kehittämään oman yritykseni liiketoimintamalleja uusinta tietoa ja teknologiaa hyödyntäen.",
+							"id": 1
+						},
+						{
+							"text": "Tarvittaessa osaan vaihtaa yritykseni toimintamallia tai -malleja.",
+							"id": 2
+						},
+						{
+							"text": "Tunnen keskeiset liiketoimintani menestystekijät sekä vaihtoehtoisia tapoja saada yritykseni toimimaan (hinnoittelu, jakelukanavat, markkinointi, jne.).",
+							"id": 3
+						},
+						{
+							"text": "En ole miettinyt vaihtoehtoisia liiketoimintamalleja.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Ennakointi ja toimintaymäpäristön tarkastelu",
+					"choices": [
+						{
+							"text": "Olen suunnannäyttäjä alallani.",
+							"id": 1
+						},
+						{
+							"text": "Muokkaan yritykseni toimintaa alani kehityksestä tekemieni havaintojen perusteella.",
+							"id": 2
+						},
+						{
+							"text": "Seuraan yritykseni kannalta tärkeitä tapahtumia ja kehitystä alallani, paikkakunnallani ja maailmassa.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa ennakoinnista ja toimintaympäristön seuraamisesta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Strateginen ajattelu ja strategiatyö",
+					"choices": [
+						{
+							"text": "Yritykseni strategia tuottaa asiakkaille arvoa kiteyttämällä yritykseni keskeiset vahvuudet ja ydinosaamiset.",
+							"id": 1
+						},
+						{
+							"text": "Jatkuva strategiatyö auttaa yritystäni selkiyttämään ja viestimään, mitä yritykseni tekee.",
+							"id": 2
+						},
+						{
+							"text": "Minulla on selkeä käsitys siitä, mitä haluan, että yritykseni tekee ja valitsen sen mukaan työni.",
+							"id": 3
+						},
+						{
+							"text": "Haluaisin osata tehdä hyvän, jatkuvasti päivittyvän strategian.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Riskienhallinta",
+					"choices": [
+						{
+							"text": "Olen varautunut tunnistettavissa oleviin riskeihin.",
+							"id": 1
+						},
+						{
+							"text": "Minulla on arvio siitä, mitkä ovat yritystoimintaani kohdistuvat keskeiset riskit.",
+							"id": 2
+						},
+						{
+							"text": "Osaan kuvitella, mitä kaikkea epätoivottavaa, yritykseni toimintaa haittaavaa voisi tapahtua.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa riskien ennakoinnista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Yrityksestä luopuminen",
+					"choices": [
+						{
+							"text": "Olen valmistautunut hyvin yrityksestäni luopumiseen, sitten kun se on ajankohtaista.",
+							"id": 1
+						},
+						{
+							"text": "Olen kartoittanut erilaisia vaihtoehtoja yrityksestäni luopumiseen, kun se on ajankohtaista.",
+							"id": 2
+						},
+						{
+							"text": "Tunnen erilaisia vaihtoehtoja yrityksestä luopumiseen.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa yrityksestä luopumiseen liittyvistä vaihtoehdoista (kuten myynti tai yritystoiminnan lopettaminen).",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Verkostoitumistaidot",
+					"choices": [
+						{
+							"text": "Kehitän liiketoimintaani verkostojeni kanssa.",
+							"id": 1
+						},
+						{
+							"text": "Osaan luoda uusia kontakteja ja hyödyntää olemassaolevia verkostojani tavoitteellisesti yrittäjänä.",
+							"id": 2
+						},
+						{
+							"text": "Olen tunnistanut yritystoimintani kannalta tärkeitä verkostoja.",
+							"id": 3
+						},
+						{
+							"text": "Minun pitäisi verkostoitua lisää.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				},
+				{
+					"title": "Ympäristövastuu",
+					"choices": [
+						{
+							"text": "Pyrin jatkuvasti löytämään ympäristöystävällisempiä ja energiatehokkaampia ratkaisuja.",
+							"id": 1
+						},
+						{
+							"text": "Tunnen oman yritykseni ympäristövaikutukset sekä tunnistan yritykseni kehitystarpeet.",
+							"id": 2
+						},
+						{
+							"text": "Olen jonkin verran tutustunut kestävän kehityksen ja ympäristövastuun teemoihin.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin tietoa siitä, miten voisin yritystoiminnassani edistää ympäristöasioita.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				},
+				{
+					"title": "Sosiaalinen ja taloudellinen vastuu. Sosiaalinen ja taloudellinen vastuu kuuluvat vastuulliseen liiketoimintaan. Sosiaaliseen vastuuseen liittyvät muun muassa henkilöstön hyvinvointi sekä hyvät työolosuhteet ja toimintatavat. Taloudelliseen vastuuseen kuuluu esimerkiksi liiketoiminnan kannattavuudesta ja tehokkuudesta huolehtiminen sekä riskienhallinnan hoitaminen.",
+					"choices": [
+						{
+							"text": "Osaan toimia niin, että yritystoimintani edistää myös yhteistä hyvinvointia.",
+							"id": 1
+						},
+						{
+							"text": "Olen ottanut muutamia askeleita kohti taloudellisesti ja sosiaalisesti vastuullista liiketoimintaa.",
+							"id": 2
+						},
+						{
+							"text": "Olen kuullut puhuttavan yritysten sosiaalisesta ja taloudellisesta vastuusta.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin tietoa siitä, miten voisin yritystoiminnassani edistää taloudellista ja sosiaalista vastuullisuutta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 9
+				},
+				{
+					"title": "Automatiikka, robotiikka ja tekoäly",
+					"choices": [
+						{
+							"text": "Kehitän aktiivisesti yritystäni automatiikan, robotiikan ja/tai tekoälyn avulla.",
+							"id": 1
+						},
+						{
+							"text": "Pohdin, kuinka voisin hyödyntää näitä uuden teknologian mahdollisuuksia liiketoimintani kehittämisessä.",
+							"id": 2
+						},
+						{
+							"text": "Tunnistan, kuinka automatisaatio, robotisaatio ja tekoäly vaikuttavat työhöni ja toimialaani.",
+							"id": 3
+						},
+						{
+							"text": "En osaa edes kuvitella, mitä mahdollisuuksia automatiikka, robotiikka ja tekoäly voisivat tarjota yritykselleni.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 10
+				}
+			]
+		},
+		{
+			"id": 6,
+			"questions": [
+				{
+					"title": "Ihmisten johtaminen",
+					"description": "Tämä osio on tarkoitettu sinulle, jolla on yrityksessäsi harjoittelijoita, palkattuja työntekijöitä tai harkitset ensimmäisten työntekijöiden palkkaamista.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Kaikki mukaan!",
+					"choices": [
+						{
+							"text": "Yritykseni menestys perustuu kykyymme yhdistää kaikkien paras osaaminen, ammattitaito, luovuus, kehitysideat ja asiakasymmärrys.",
+							"id": 1
+						},
+						{
+							"text": "Ymmärrän, että kaikkien osaaminen hioo työporukkaa yhteen ja tuottaa parempia tuloksia.",
+							"id": 2
+						},
+						{
+							"text": "Kuuntelen ideoita, annan palautetta ja kysyn työntekijöiden mielipiteitä arjessa.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa siitä, miten voisin osallistaa ihmisiä yrityksen asioiden pohtimiseen.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Henkilöstösuunnittelu",
+					"choices": [
+						{
+							"text": "Yritykseni menestyksen takana on yhteisten työvaiheiden ja työtapojen jatkuva kehittäminen ja ihmisten osaamisen päivittyminen.",
+							"id": 1
+						},
+						{
+							"text": "Olen pohtinut, millä henkilöstöllä ja osaamisella yritykseni menestyy tulevaisuudessa ja olen varautunut pieniin poikkeamiin.",
+							"id": 2
+						},
+						{
+							"text": "Osaan suunnitella henkilöstön työaikoja, työtehtäviä ja niissä tarvittavaa osaamista.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa henkilöstösuunnittelusta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Työhyvinvointi ja yrityksen toimintatavat",
+					"choices": [
+						{
+							"text": "Liiketoimintamme on menestyksekästä, koska työyhteisössämme koetaan työ mielekkääksi ja työ tukee kokonaisvaltaista elämänhallintaa.",
+							"id": 1
+						},
+						{
+							"text": "Osaan vahvistaa työyhteisöni ja henkilöstöni hyvinvointia. Keskustelemme avoimesti tavastamme työskennellä yhdessä sekä siitä, miten se vaikuttaa hyvinvointiimme.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, että turvallisuuden tunne, oikeudenmukaisuus, tasa-arvoinen kohtelu, mielekkäät työtehtävät, mahdollisuus kehittyä työssään ja hyvä yhteistyö parantavat henkilöstön hyvinvointia.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa työhyvinvoinnin kehittämisestä.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Työturvallisuus ja työterveys",
+					"choices": [
+						{
+							"text": "Henkilöstöllämme on turvallinen olo tulla töihin, ja he saavat halutessaan apua ja neuvoa työterveyteen ja työturvallisuuteen liittyvissä kysymyksissään.",
+							"id": 1
+						},
+						{
+							"text": "Huolehdimme säännöllisesti riskien arvioinnista ja ennakoimme työkykyyn liittyviä pulmatilanteita ja riskejä yhdessä koko henkilöstön kanssa.",
+							"id": 2
+						},
+						{
+							"text": "Minulla on jonkin verran tietoa työturvallisuudesta ja työterveyshuollon palveluista.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin tietoa työmme riskeistä, työturvallisuudesta ja työterveyshuollon toiminnasta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Kehityskeskustelu",
+					"choices": [
+						{
+							"text": "Kehityskeskustelut/sparrauskeskustelut ovat arvokas keino saada tietoa yrityksen kehittämiseen.",
+							"id": 1
+						},
+						{
+							"text": "Yrityksessäni jokaisella on mahdollisuus halutessaan saada sparrausta oman työnsä ja osaamisensa kehittämiseen.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, että kannattaa järjestää säännöllisiä pysähtymisen paikkoja jokaisen oman toiminnan kehittämiseen ja yrityksen toiminnan tarkasteluun.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa kehityskeskusteluista tai muista sparraavista keskusteluista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Tasa-arvo ja yhdenvertaisuus",
+					"choices": [
+						{
+							"text": "Osaan edistää omalla toiminnallani tasa-arvoa ja yhdenvertaisuutta, ja rakennan yrityksen arvomaailman sen pohjalle.",
+							"id": 1
+						},
+						{
+							"text": "Osaan toimia niin, että yrityksessäni on hyvät työskentelyolosuhteet kaikille iästä, sukupuolesta, kulttuurisesta taustasta ja poliittisesta/uskonnollisesta vakaumuksesta riippumatta.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, että yrittäjänä minulla on velvollisuus kohdella henkilöstöäni tasa-arvoisesti ja välttää syrjintää esim. iän, sukupuolen, terveydentilan, poliittisen tai uskonnollisen vakaumuksen tai syntyperän perusteella.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin lisää tietoa tasa-arvosta ja yhdenvertaisuudesta.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Työnantajan oikeudet ja velvollisuudet",
+					"choices": [
+						{
+							"text": "Osaan noudattaa työnantajavelvoitteita.",
+							"id": 1
+						},
+						{
+							"text": "Olen tietoinen työnantajan lakisääteisistä velvollisuuksista, jotka perustuvat muun muassa työsopimuslakiin, työaikalakiin, vuosilomalakiin, lakiin työterveyshuollosta, työturvallisuuslakiin jne. sekä alaani mahdollisesti koskevaan työehtosopimukseen.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän joitakin työnantajan oikeuksia ja velvollisuuksia.",
+							"id": 3
+						},
+						{
+							"text": "Tarvitsen tietoa työnantajan oikeuksista ja velvollisuuksista.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				}
+			]
+		},
+		{
+			"id": 7,
+			"questions": [
+				{
+					"title": "Oman työn johtaminen",
+					"description": "Oman työn johtamisella tarkoitetaan niitä taitoja, joiden avulla yrittäjä tietoisesti suuntaa toimintaansa tavoitteidensa saavuttamiseksi. Kyse on itsensä ohjaamisesta, vastuunottamisesta, itsensä tuntemisesta ja itseensä vaikuttamisesta.",
+					"type": "title",
+					"id": 0
+				},
+				{
+					"title": "Osaamisen tunnistaminen",
+					"choices": [
+						{
+							"text": "Osaan rakentaa yritystoimintaani vahvuuksieni varaan.",
+							"id": 1
+						},
+						{
+							"text": "Ymmärrän, miten voin hyödyntää osaamistani yritystoiminnassani.",
+							"id": 2
+						},
+						{
+							"text": "Tunnistan omat vahvuuteni ja osaamiseni.",
+							"id": 3
+						},
+						{
+							"text": "En tunne omia vahvuuksiani ja osaamistani.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 1
+				},
+				{
+					"title": "Itseni motivoimisen taidot",
+					"choices": [
+						{
+							"text": "Osaan saavuttaa itselleni asettamani tavoitteet.",
+							"id": 1
+						},
+						{
+							"text": "Uskon, että saan aikaiseksi sen, mitä pitää, kun vain ryhdyn.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, mitä pitäisi saada aikaiseksi.",
+							"id": 3
+						},
+						{
+							"text": "En osaa motivoida itseäni.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 2
+				},
+				{
+					"title": "Oman osaamisen kehittämisen tarve ja keinot",
+					"choices": [
+						{
+							"text": "Tarkastelen säännöllisesti omia tietojen ja taitojen päivitystarpeitani ja kehitän osaamistani monipuolisesti.",
+							"id": 1
+						},
+						{
+							"text": "Kehitän aika ajoin osaamistani kouluttautumalla tai hyödynnän työssä oppimisen mahdollisuuksia.",
+							"id": 2
+						},
+						{
+							"text": "Tunnistan lisäosaamisen tarpeen, mutta en oikein tiedä, miten kehittäisin osaamistani.",
+							"id": 3
+						},
+						{
+							"text": "En tunne tarvetta lisäkouluttautumiselle tai muulle osaamisen kehittämiselle.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 3
+				},
+				{
+					"title": "Ajan ja tehtävien hallinta",
+					"choices": [
+						{
+							"text": "Ajankäyttöni on niin hyvin hallinnassa, että minulla jää aikaa itseni ja yritykseni kehittämiseen.",
+							"id": 1
+						},
+						{
+							"text": "Osaan priorisoida töitäni ja arvioida ajankäyttöäni realistisesti.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, mihin aikani kuluu.",
+							"id": 3
+						},
+						{
+							"text": "Kaipaisin tukea ajankäytön hallintaan.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 4
+				},
+				{
+					"title": "Stressinhallinta",
+					"choices": [
+						{
+							"text": "Hallitsen stressiä itselleni soveltuvin palautumisen ja työn muokkauksen keinoin.",
+							"id": 1
+						},
+						{
+							"text": "Olen kokeillut erilaisia stressinhallinnan keinoja.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän joitakin stressinhallinnan keinoja.",
+							"id": 3
+						},
+						{
+							"text": "En pysty hallitsemaan stressiä.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 5
+				},
+				{
+					"title": "Ongelmanratkaisu",
+					"choices": [
+						{
+							"text": "Osaan tehdä päätöksiä ongelmatilanteissa punnittuani eri ratkaisuvaihtoehtojen seurauksia.",
+							"id": 1
+						},
+						{
+							"text": "Keksin yleensä keinoja löytää ratkaisuja työssä kohtaamiini ongelmiin.",
+							"id": 2
+						},
+						{
+							"text": "Osaan yleensä tunnistaa työssäni kohtaamiani ongelmia ja niiden syitä.",
+							"id": 3
+						},
+						{
+							"text": "Jotkut asiat työssä tuntuvat niin vaikeilta ratkaista, että työt eivät etene.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 6
+				},
+				{
+					"title": "Itsensä arvostamisen taito",
+					"choices": [
+						{
+							"text": "Arvostan itseäni sellaisena kuin olen.",
+							"id": 1
+						},
+						{
+							"text": "Hyväksyn itseni sellaisena kuin olen.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän suurin piirtein, millainen ihminen olen.",
+							"id": 3
+						},
+						{
+							"text": "En tunne itseäni kovin hyvin.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 7
+				},
+				{
+					"title": "Palveluiden hyödyntäminen",
+					"choices": [
+						{
+							"text": "Osaan valita laadukkaat palveluntuottajat niihin tehtäviin, joissa en ole itse asiantuntija.",
+							"id": 1
+						},
+						{
+							"text": "Osaan halutessani löytää tarvitsemani palvelut.",
+							"id": 2
+						},
+						{
+							"text": "Tiedän, missä asioissa tarvitsisin apua.",
+							"id": 3
+						},
+						{
+							"text": "En osta palveluja.",
+							"id": 4
+						}
+					],
+					"type": "radio",
+					"id": 8
+				}
+			]
+		}
+	]
+}

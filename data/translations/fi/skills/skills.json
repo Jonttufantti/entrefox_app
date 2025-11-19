@@ -1,0 +1,206 @@
+{
+	"summary": [
+		{
+			"id": 1,
+			"title": "Ammattiosaaminen",
+			"components": [
+				{
+					"id": 1,
+					"type": "skills-paper",
+					"content": [
+						{
+							"id": 1,
+							"text": "Tärkeintä ammattiosaamistani on...",
+							"answer": [1, 1]
+						},
+						{
+							"id": 2,
+							"text": "Mitä ammattiosaamista haluan vielä kehittää?",
+							"answer": [1, 2]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 2,
+			"title": "Myynti ja markkinointi",
+			"components": [
+				{
+					"id": 1,
+					"text": "",
+					"answer": "f_marketing"
+				},
+				{
+					"id": 2,
+					"type": "skills-gauge",
+					"title": "Myynti ja markkinointi",
+					"content": [{ "id": 1, "answer": "p_marketing" }]
+				}
+			]
+		},
+		{
+			"id": 3,
+			"title": "Talousosaaminen",
+			"components": [
+				{
+					"id": 1,
+					"text": "",
+					"answer": "f_economic"
+				},
+				{
+					"id": 2,
+					"type": "skills-gauge",
+					"title": "Talousosaaminen",
+					"content": [{ "id": 1, "answer": "p_economic" }]
+				}
+			]
+		},
+		{
+			"id": 4,
+			"title": "Lakiosaaminen",
+			"components": [
+				{
+					"id": 1,
+					"text": "",
+					"answer": "f_legal"
+				},
+				{
+					"id": 2,
+					"type": "skills-gauge",
+					"title": "Lakiosaaminen",
+					"content": [{ "id": 1, "answer": "p_legal" }]
+				}
+			]
+		},
+		{
+			"id": 5,
+			"title": "Liiketoiminnan kehittäminen",
+			"components": [
+				{
+					"id": 1,
+					"text": "",
+					"answer": "f_development"
+				},
+				{
+					"id": 2,
+					"type": "skills-gauge",
+					"title": "Liiketoiminnan kehittäminen",
+					"content": [{ "id": 1, "answer": "p_development" }]
+				}
+			]
+		},
+		{
+			"id": 6,
+			"title": "Ihmisten johtaminen",
+			"components": [
+				{
+					"id": 1,
+					"text": "",
+					"answer": "f_leadership"
+				},
+				{
+					"id": 2,
+					"type": "skills-gauge",
+					"title": "Ihmisten johtaminen",
+					"content": [{ "id": 1, "answer": "p_leadership" }]
+				}
+			]
+		},
+		{
+			"id": 7,
+			"title": "Oman työn johtaminen",
+			"components": [
+				{
+					"id": 1,
+					"text": "",
+					"answer": "f_selfInspection"
+				},
+				{
+					"id": 2,
+					"type": "skills-gauge",
+					"title": "Oman työn johtaminen",
+					"content": [{ "id": 1, "answer": "p_selfInspection" }]
+				}
+			]
+		},
+		{
+			"id": 8,
+			"title": "Osaamisen koonti",
+			"components": [
+				{
+					"id": 1,
+					"type": "radar-chart",
+					"title": "Yhteenveto",
+					"content": [
+						{
+							"id": 1,
+							"text": "Myynti- ja markkinointiosaaminen",
+							"answer": "p_marketing"
+						},
+						{ "id": 1, "text": "Talousosaaminen", "answer": "p_economic" },
+						{ "id": 1, "text": "Lakiosaaminen", "answer": "p_legal" },
+						{
+							"id": 1,
+							"text": "Liiketoiminnan kehittäminen",
+							"answer": "p_development"
+						},
+						{
+							"id": 1,
+							"text": "Ihmisten johtaminen",
+							"answer": "p_leadership"
+						},
+						{
+							"id": 1,
+							"text": "Oman työn johtaminen",
+							"answer": "p_selfInspection"
+						},
+						{ "id": 1, "text": "Kokonaispistemääräsi" }
+					]
+				}
+			]
+		}
+	],
+
+	"main_title": "Yrittäjän osaamiskartoitus",
+	"description": "Täytä yrittäjän osaamiskartoituskysely",
+	"summary_title": {
+		"entrepreneur": "Yrittäjän",
+		"summary": "osaamiskartoituksen koonti"
+	},
+	"summary_description": "Osaaminen on jokaisen ainutlaatuinen yhdistelmä kykyjä, taitoja ja ominaisuuksia, joita voi oppia ja kehittää. Osaamisen kartoittaminen, ylläpitäminen ja kehittäminen on tärkeää, jotta voit hyvin työssäsi, teet sinulle riittävää tulosta ja hallitset yritystoimintasi eri osa-alueita. Yhteenvedosta voit tarkastella osaamistasi suhteessa yrittäjän eri osaamisalueisiin. Jos tuntuu, ettei ole aikaa ylläpitää osaamista, lue EntreFoxin sivuilta ajankäytön hallinnasta ja kokeile yrittäjän ajankäytön arviointityökalua.",
+	"skills_summary": "Osaamisen koonti",
+
+	"grading": {
+		"many_strengths": "Paljon vahvuuksia",
+		"strengths": "Vahvuuksia",
+		"improve": "Kehitettävää",
+		"lots_to_improve": "Paljon kehitettävää"
+	},
+
+	"max_points": "Kokonaispistemääräsi",
+	"marketing": {
+		"title": "Myynti ja markkinointi",
+		"id_1": "Markkinointi"
+	},
+	"economic": {
+		"title": "Talousosaaminen",
+		"id_1": "Talous"
+	},
+	"legal": {
+		"title": "Lakiosaaminen",
+		"id_1": "Laki"
+	},
+	"development": {
+		"title": "Liiketoiminnan kehittäminen",
+		"id_1": "Liiketoiminta"
+	},
+	"leadership": {
+		"title": "Ihmisten johtaminen",
+		"id_1": "Ihmiset"
+	},
+	"selfInspection": {
+		"title": "Oman työn johtaminen",
+		"id_1": "Oma työ"
+	}
+}

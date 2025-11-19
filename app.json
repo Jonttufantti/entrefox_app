@@ -1,0 +1,31 @@
+{
+	"expo": {
+		"name": "Entrefox",
+		"slug": "Entrefox",
+		"privacy": "public",
+		"platforms": ["ios", "android"],
+		"version": "1.1.0",
+		"orientation": "portrait",
+		"icon": "./assets/Entrefox_logo_square.png",
+		"scheme": "myapp",
+		"splash": {
+			"image": "./assets/Entrefox_logo_square.png",
+			"resizeMode": "contain",
+			"backgroundColor": "#ffffff"
+		},
+		"updates": {
+			"fallbackToCacheTimeout": 0
+		},
+		"assetBundlePatterns": ["**/*"],
+		"ios": {
+			"supportsTablet": true
+		},
+		"android": {
+			"package": "com.entrefox.entreapp",
+			"adaptiveIcon": {
+				"foregroundImage": "./assets/Entrefox_logo_square.png",
+				"backgroundColor": "#FFFFFF"
+			}
+		}
+	}
+}
